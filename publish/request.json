@@ -2,13 +2,13 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-11/2026-11-28_week7",
-   "caption": "captions/2026-11-28_week7.txt",
+   "media": "cards/2026-11/2026-11-29_science-brief",
+   "caption": "captions/2026-11-29_science.txt",
    "dry_run": "false",
-   "is_ai": "false",
+   "is_ai": "true",
    "review": "required"
   }
  ]
 ,
- "note": "11/28 토 06:00 '이번 주 숫자'(11/23~27) 캐러셀 9장. card-visual-reviewer 실물 JPG·캡션 1회차 FAIL 3(지난 '오늘' 표현 2건·캡션 5대 2) → 11/24·25·26 cn-s 수정·재굽기 → 2회차 PASS. 토요일 릴스 없음. 11/27 항목은 지난 날짜라 정리."
+ "note": "11/29 일 06:00 우주·과학 캐러셀 7장(카시오페이아 A 껍질 병합). 카드 2단계 4회(3회차 FAIL 수정 확인 1회) PASS, card-visual-reviewer 실물 JPG·캡션 PASS(WARN 4). 릴스는 publish/evening/2026-11-29_science.json(21:07). 11/28 항목은 지난 날짜라 정리."
 }
