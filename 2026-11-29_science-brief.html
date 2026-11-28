@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="우주·과학 브리프 — 2026.11.29">
+<meta property="og:description" content="제임스 웹이 본 카시오페이아 A의 먼지 — 폭발 직전 별 속 탄소층·산소층이 섞였다는 '껍질 병합'의 흔적을 다섯 장으로 따라갑니다.">
+<meta property="og:type" content="article">
+<title>Science Brief — 2026.11.29</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+KR:wght@600;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#3d4a7c; --accent-soft:#eceef5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  .photo{margin:4px 0 18px}
+  .photo img{display:block;width:100%;height:auto;min-height:140px;border-radius:10px;
+        background:#0d1020;color:#8f96b3;font-size:12px}
+  .photo figcaption{padding:10px 2px 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .photo .credit{display:block;margin-top:5px;font-size:11px;color:var(--faint)}
+  .photo .credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;
+        text-decoration-color:var(--line)}
+
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+</head>
+<body><div class="wrap">
+
+
+  <header>
+    <div class="kicker">Long-read · 우주·과학</div>
+    <h1>먼지가 기억한 폭발 직전 — 제임스 웹이 카시오페이아 A에서 찾은 '껍질 병합'의 흔적</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 11월 29일 일요일</span>
+      <span class="count">One Topic · 롱리드</span>
+    </div>
+    <p class="lede">ESA/Webb와 NASA가 11월 23일 초신성 잔해 <strong>카시오페이아 A</strong>(Cas A)를 제임스 웹 우주망원경으로 본 새 결과를 발표했습니다. 태양계만 한 먼지 덩어리마다 성분이 달랐고, 그 차이는 별이 터지기 직전 안쪽의 탄소층과 산소층이 섞였다는 '껍질 병합' 해석을 뒷받침합니다. 논문은 같은 날 천체물리학 저널 레터스(ApJL)에 실렸습니다. 대상의 스펙, 관측 방법, 왜 놀라운지, 2025년 X선 위성 XRISM이 먼저 남긴 단서까지 다섯 장으로 따라갑니다. 병합은 연구진이 가장 잘 맞는다고 본 해석이고, 확정이 아니라 증거가 하나 더 쌓인 단계라는 점도 함께 적었습니다.</p>
+  </header>
+
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>11월 29일 일요일, 우주·과학 브리프입니다. 오늘은 별이 터지기 직전의 몇 시간을 수백 년 뒤의 먼지로 읽어 낸 이야기입니다.</p>
+    <p>별이 폭발하고 수백 년이 지났는데, 그 별의 마지막 몇 시간을 알아낼 수 있을까요. 제임스 웹 우주망원경이 초신성 잔해 카시오페이아 A의 먼지를 중적외선으로 자세히 봤습니다. 먼지 성분은 별이 폭발하기 직전에 안쪽 층들이 서로 섞였다는 시나리오, 이른바 껍질 병합을 뒷받침합니다. 찬드라와 XRISM의 X선 자료와 함께 보면, 병합은 폭발 아주 직전에 진행 중이었다고 연구팀은 봅니다. 연구에 참여한 퍼듀대의 댄 밀리사블례비치는 수백 년 뒤에도 폭발을 원래 별의 구성과 연결할 수 있다고 말했습니다. 논문은 11월 23일 천체물리학 저널 레터스에 실렸고, 제1저자는 컬럼비아대의 티아 테밈입니다.</p>
+    <p>카시오페이아 A는 카시오페이아자리 방향으로 약 1만 1,000광년 떨어져 있고, 지름은 약 10광년입니다. 폭발의 빛은 지구에서 보기에 약 340년 전에 닿았습니다. 다만 그 빛이 이곳까지 오는 데 1만 1,000년쯤 걸렸으니, 실제 폭발은 그보다 훨씬 오래전 일입니다. 정확한 관측 연도는 확인 가능한 역사 기록이 없습니다. 잔해 한가운데에는 중성자별이 남아 있습니다.</p>
+    <p>관측은 두 단계로 이뤄졌습니다. 먼저 은퇴한 스피처 우주망원경의 자료로 살펴볼 곳 세 군데를 골랐습니다. 스피처는 해상도가 낮아 세부를 볼 수 없었습니다. 이어 웹의 중적외선 분광기로 태양계만 한 먼지 덩어리를 하나씩 갈라 봤습니다. 역충격을 받은 두 영역 가운데 한 곳은 실리카 먼지가, 다른 한 곳은 탄소 먼지가 많았습니다. 세 번째 영역인 그린 몬스터에는 마그네슘 규산염이 많았는데, 이것은 폭발로 튀어나온 물질이 아니라 별이 폭발 전에 벗어 던진 물질입니다. 그린 몬스터라는 이름은 보스턴 펜웨이 파크를 기려 붙였습니다.</p>
+    <p>왜 놀라운 결과일까요. 무거운 별의 안쪽은 양파처럼 여러 겹의 껍질로 돼 있고, 껍질마다 태우는 원소가 다릅니다. 제1저자 테밈은 대표적인 예로 산소를 태우는 껍질과 탄소를 태우는 껍질이 합쳐지는 경우를 들었습니다. 껍질 속 물질이 휘젓고 돌면서 껍질들이 합쳐질 수 있고, 그러면 별의 구조와 튀어나오는 물질의 성분이 크게 달라집니다. 연구팀은 먼지로 추정한 원소량을 1차원 폭발 모형과 견줬고, 탄소와 산소 껍질이 병합한 별의 모형이 가장 잘 맞았습니다. 병합의 흔적은 잔해 곳곳에 넓게 퍼져 있었습니다.</p>
+    <p>이 단서는 처음이 아닙니다. 2025년 12월, X선 위성 XRISM 팀은 카시오페이아 A에서 염소와 칼륨을 처음으로 뚜렷하게 검출했다고 발표했습니다. 교토대에 따르면 지금의 모형은 우주에서 관측되는 염소와 칼륨의 약 10분의 1만 만들 수 있다고 봅니다. 그 차이를 설명할 후보로 빠른 자전, 쌍성 상호작용, 껍질 병합이 거론됐습니다. 칼륨 신호는 남동쪽과 북쪽에서 강하고 서쪽에서 약해, 폭발 전부터 별이 고르지 않았을 가능성도 보입니다. X선은 기체를, 적외선은 먼지를 봅니다. 서로 다른 두 눈이 같은 방향을 가리키기 시작한 셈입니다.</p>
+    <p>정리하면, 확인된 것은 먼지 덩어리마다 성분이 다르다는 관측입니다. 껍질 병합은 그 성분을 가장 잘 설명하는 연구진의 해석이고, 비교에 쓴 모형은 1차원 모형입니다. XRISM 팀은 다른 잔해도 관측해 이런 일이 흔한지, 카시오페이아 A만의 일인지 확인할 계획입니다. 논문은 같은 방법으로 멀리 다른 은하에서 터진 초신성의 빛도 해석할 수 있다고 봅니다.</p>
+    <p>이상 우주·과학 브리프였습니다. 좋은 한 주 보내세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Finding — 먼지의 기록</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">塵</span>
+    <div class="card-top"><span class="topic">웹 MIRI 관측</span></div>
+    <h2>웹이 본 카시오페이아 A의 먼지 — 폭발 직전 별 안쪽 층들이 섞이고 있었다는 '껍질 병합'의 흔적</h2>
+    <div class="summary">
+      <p>ESA/Webb와 NASA는 23일 제임스 웹 우주망원경이 초신성 잔해 카시오페이아 A(Cas A)의 먼지를 고해상도 중적외선으로 관측한 결과를 발표했다. 먼지 성분은 별이 폭발하기 직전 내부가 크게 바뀌었다는 시나리오, 곧 별 안쪽 층들이 섞이는 <strong>'껍질 병합(shell merger)'</strong>을 뒷받침한다. 찬드라·XRISM의 X선 자료와 함께 보면 병합은 "폭발 아주 직전에 진행 중이었다"(ESA/Webb).</p>
+      <p>연구에 참여한 퍼듀대 댄 밀리사블례비치는 "수백 년이 지난 뒤에도 폭발을 원래 별의 구성과 연결할 수 있다"고 말했다(ESA/Webb·NASA). 논문은 같은 날 『천체물리학 저널 레터스(ApJL)』 1012권 L26에 실렸고, 제1저자는 컬럼비아대 티아 테밈이다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">대상</span><span>초신성 잔해 카시오페이아 A(Cas A)</span></li>
+      <li><span class="k">관측</span><span>제임스 웹 MIRI 중적외선 · 먼지 성분 분석</span></li>
+      <li><span class="k">해석</span><span>껍질 병합 — 폭발 아주 직전에 진행 중(X선 자료와 종합)</span></li>
+      <li><span class="k">논문</span><span>Temim 외, ApJL 1012, L26 (2026-11-23) · DOI 10.3847/2041-8213/aea901</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>폭발 '뒤에' 생긴 먼지가 폭발 '전' 별의 속을 담고 있다. 수백 년 동안 흩어진 잔해가 일종의 블랙박스 노릇을 한 셈이다. 다만 연구진도 '그렇게 본다'는 표현을 썼다 — 직접 본 것은 먼지의 성분이고, 병합은 그 해석이다.</p>
+    </div>
+    <a class="source" href="https://esawebb.org/news/weic2624/">ESA/Webb — weic2624 보도자료</a>  <a class="source" href="https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/">NASA — 발표</a>
+    <span class="ref-note">ESA/Webb weic2624(2026-11-23)·NASA(2026-11-23) · 논문 서지는 IOP 논문 페이지 기준 (확인 2026-11-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">별이 터지기 직전,<br>먼지가 기록해 뒀다</p>
+      <p class="cn-s">제임스 웹이 초신성 잔해 카시오페이아 A의 먼지를 자세히 봤어요. 먼지 성분은 폭발 직전 별 안쪽 층들이 섞였다는 '껍질 병합' 해석을 뒷받침해요. 그림은 AI 개념도예요.</p>
+      <p class="cn-steps" data-now="3">먼지 성분 측정|X선 자료와 대조|껍질 병합 해석</p>
+      <p class="cn-note">직접 본 것은 먼지 성분 / 병합은 연구진의 해석</p>
+      <p class="cn-img">Close-up of tiny cosmic dust grains of several different colors and textures drifting in dark space, softly lit by a distant warm reddish glow, no star visible, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Profile — 대상</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">殘</span>
+    <div class="card-top"><span class="topic">카시오페이아자리</span></div>
+    <h2>지구에서 보기에 약 340년 전 터진 별 — 지름 10광년으로 퍼진 잔해, 한가운데엔 중성자별</h2>
+    <div class="summary">
+      <p>카시오페이아 A는 카시오페이아자리 방향으로 약 <strong>1만 1,000광년</strong> 떨어져 있고, 잔해의 지름은 약 10광년이다(NASA 2023·Sci.News). 폭발의 빛은 지구에서 보기에 약 340년 전에 닿았다(NASA 2023). 잔해 중심에는 중성자별이 있다(NASA XRISM 발표).</p>
+      <p>Sci.News는 이 폭발을 확인할 역사 기록은 없다고 썼다. 다른 이름은 SNR G111.7-02.1, NRAO 711이다(Sci.News).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">거리</span><span>약 1만 1,000광년 · 카시오페이아자리</span></li>
+      <li><span class="k">크기</span><span>지름 약 10광년</span></li>
+      <li><span class="k">나이</span><span>지구에서 보기에 약 340년 전(관측 연도 기록 없음)</span></li>
+      <li><span class="k">중심</span><span>중성자별</span></li>
+      <li><span class="k">다른 이름</span><span>SNR G111.7-02.1 · NRAO 711</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>'340년 전'은 빛이 지구에 닿은 때를 기준으로 한 말이다. 그 빛이 1만 1,000광년을 건너왔으니, 실제 폭발은 그보다 훨씬 오래전에 일어났다. 우리가 보는 잔해의 모습도 그만큼 옛날 모습이다.</p>
+    </div>
+    <a class="source" href="https://science.nasa.gov/missions/webb/webb-reveals-never-before-seen-details-in-cassiopeia-a/">NASA — 2023년 웹 Cas A</a>  <a class="source" href="https://www.sci.news/astronomy/cassiopeia-a-dust-fingerprints-15221.html">Sci.News — 거리·이름</a>  <a class="source" href="https://science.nasa.gov/missions/xrism/nasa-jaxa-xrism-finds-elemental-bounty-in-supernova-remnant">NASA — XRISM(중성자별)</a>
+    <span class="ref-note">NASA(2023-04-07)·Sci.News(2026-11-27)·NASA XRISM(2025-12-04) · 거리 세 곳·지름 두 곳 일치 · 폭발 연도는 매체별로 1667년·1680년 무렵 등 엇갈려 쓰지 않음 · 중성자별은 NASA XRISM 단일 (확인 2026-11-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">340년 전 빛이 닿은 별,<br>지름 10광년 잔해로</p>
+      <p class="cn-s">카시오페이아 A는 카시오페이아자리 방향에 있어요. 폭발의 빛은 지구에서 보기에 약 340년 전에 닿았고, 한가운데엔 중성자별이 남았어요. 그림은 AI 개념도예요.</p>
+      <p class="cn-num">1만 1,000광년|지구에서 떨어진 거리</p>
+      <p class="cn-img">A roughly spherical expanding shell of glowing gas and tangled dust filaments in deep space, a dark mostly empty interior with only one tiny faint point of light at the exact center, no bright starburst, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Method — 관측</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">析</span>
+    <div class="card-top"><span class="topic">그린 몬스터</span></div>
+    <h2>은퇴한 스피처가 고르고 웹이 쪼갰다 — 태양계만 한 먼지 덩어리마다 실리카·탄소·마그네슘 규산염</h2>
+    <div class="summary">
+      <p>연구팀은 해상도가 낮아 세부를 볼 수 없던 은퇴한 스피처 우주망원경 자료로 먼저 표적 세 곳을 골랐다. 그런 다음 웹 MIRI의 중분해능 분광기(MRS)로 <strong>태양계만 한</strong> 개별 먼지 덩어리를 갈라 봤다(phys.org·Universe Today). 역충격(reverse shock)을 받은 분출물 두 영역 가운데 한 곳은 실리카(SiO₂) 먼지가, 다른 한 곳은 탄소 먼지가 우세했다(phys.org). Sci.News에 따르면 아르곤이 많은 분출물은 실리카가, 네온과 일산화탄소가 많은 분출물은 비정질 탄소가 우세했다.</p>
+      <p>세 번째 영역 '그린 몬스터'에는 복잡한 마그네슘 규산염이 많았다. 이것은 폭발 분출물이 아니라 별이 폭발 전에 벗어 던진 물질이다(phys.org·Sci.News). '그린 몬스터'라는 별명은 2023년 웹의 첫 MIRI 영상에서 녹색으로 보인 구조에 붙었고, 보스턴 펜웨이 파크를 기려 붙인 이름이다(NASA 2023).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">1단계</span><span>스피처 자료로 표적 3곳 선정(해상도가 낮아 세부는 못 봄)</span></li>
+      <li><span class="k">2단계</span><span>웹 MIRI 중분해능 분광기(MRS) · 태양계만 한 덩어리 단위 분리</span></li>
+      <li><span class="k">역충격 영역</span><span>한 곳 실리카(SiO₂) 우세 · 한 곳 탄소 우세</span></li>
+      <li><span class="k">그린 몬스터</span><span>마그네슘 규산염 많음 · 폭발 전 별이 벗어 던진 물질</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>지름 10광년짜리 잔해를 통째로 보면 먼지 성분이 뒤섞여 한 가지 평균값만 남는다. 태양계 크기 덩어리 단위로 쪼개 보니 덩어리마다 성분이 달랐고, 그 '다름'이 곧 별 안쪽 층의 주소가 됐다.</p>
+    </div>
+    <a class="source" href="https://phys.org/news/2026-11-webb-evidence-star-layers-merged.html">phys.org — 관측 방법·영역별 먼지</a>  <a class="source" href="https://www.universetoday.com/articles/making-sense-of-chaotic-supernova-ejecta-with-the-jwst">Universe Today — MIRI 분광기</a>  <a class="source" href="https://www.sci.news/astronomy/cassiopeia-a-dust-fingerprints-15221.html">Sci.News — 원소별 먼지</a>  <a class="source" href="https://science.nasa.gov/missions/webb/webb-reveals-never-before-seen-details-in-cassiopeia-a/">NASA — '그린 몬스터' 이름</a>
+    <span class="ref-note">phys.org(2026-11-23, NASA 보도자료 재게재)·Universe Today(날짜 미표기)·Sci.News(2026-11-27)·NASA(2023-04-07) · 영역별 먼지 성분은 phys.org·Sci.News·논문 초록 일치 · 표적 선정 수(세 곳)는 phys.org 기준 (확인 2026-11-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">스피처가 고르고<br>웹이 쪼개 봤다</p>
+      <p class="cn-s">은퇴한 스피처 자료로 표적을 고른 뒤, 웹이 태양계만 한 먼지 덩어리를 하나씩 봤어요. 실리카·탄소·마그네슘 규산염으로 성분이 갈렸어요. 그림은 AI 개념도예요.</p>
+      <p class="cn-link">스피처|표적 3곳 선정|웹 MIRI 분광기</p>
+      <p class="cn-img">Three separate glowing dust clouds floating apart from each other against a dark nebula background, one bluish white, one sooty dark gray, one greenish, each cloud a single distinct color, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Why — 껍질 병합</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">層</span>
+    <div class="card-top"><span class="topic">1차원 모형 비교</span></div>
+    <h2>산소를 태우던 층과 탄소를 태우던 층이 섞인 흔적 — 먼지로 잰 원소량, '탄소-산소 껍질 병합' 모형과 가장 잘 맞아</h2>
+    <div class="summary">
+      <p>제1저자 테밈(컬럼비아대)은 대표적인 예로 <strong>산소 연소 껍질과 탄소 연소 껍질의 병합</strong>을 들며, 이 병합이 별의 구조와 분출물의 화학 조성을 크게 바꾼다고 설명했다(NASA). 테밈은 "이 껍질들 안의 물질이 휘젓고 순환하면서 껍질들이 합쳐질 수 있다"고 했다(phys.org). 밀리사블례비치는 이 일이 "중심핵 붕괴로 이어지는 몇 시간 동안" 일어났을 수 있다고 말했다(phys.org).</p>
+      <p>논문 초록에 따르면 먼지로 추정한 원소량을 1차원(1D) 폭발 핵합성 모형과 비교한 결과, 탄소-산소 껍질 병합을 겪은 별의 모형이 선호됐다. 먼지 성분은 기체 측정으로는 잘 잡히지 않는 내화성 원소의 양도 알려 준다(IOP). NASA는 병합의 흔적이 잔해 곳곳에 넓게 퍼져 있다고 밝혔다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">병합한 층</span><span>산소 연소 껍질 + 탄소 연소 껍질(대표 예, 테밈)</span></li>
+      <li><span class="k">원리</span><span>껍질 속 물질이 휘젓고 순환 → 껍질 병합 → 구조·분출물 조성 변화</span></li>
+      <li><span class="k">시점</span><span>중심핵 붕괴 전 몇 시간(밀리사블례비치)</span></li>
+      <li><span class="k">근거</span><span>먼지 원소량 vs 1D 폭발 핵합성 모형 → 탄소-산소 병합 모형 선호</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>무거운 별의 속은 양파처럼 겹겹이 나뉘어 있고, 층마다 태우는 원소가 다르다. 그 경계가 폭발 직전에 무너지면 바깥으로 튀어나오는 물질의 '조리법'이 바뀐다. 먼지의 종류가 층의 지문 노릇을 하는 이유다.</p>
+    </div>
+    <a class="source" href="https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/">NASA — 테밈 설명·흔적 분포</a>  <a class="source" href="https://phys.org/news/2026-11-webb-evidence-star-layers-merged.html">phys.org — 인용</a>  <a class="source" href="https://iopscience.iop.org/article/10.3847/2041-8213/aea901">ApJL — 논문 초록</a>
+    <span class="ref-note">NASA(2026-11-23)·phys.org(2026-11-23)·IOP 논문 페이지(ApJL 1012 L26) · '모형 선호'는 초록 표현을 따랐고, 일부 보도의 '병합 모형만 재현'은 쓰지 않음 · 비교 모형은 1차원 (확인 2026-11-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">산소층·탄소층이<br>섞였다는 흔적</p>
+      <p class="cn-s">무거운 별의 속은 층마다 태우는 원소가 달라요. 연구팀은 먼지 성분이 탄소층과 산소층이 합쳐진 별의 모형과 가장 잘 맞는다고 봤어요. 그림은 AI 개념도예요.</p>
+      <p class="cn-steps" data-now="3">층마다 연소|휘젓고 순환|껍질 병합|중심핵 붕괴</p>
+      <p class="cn-note">병합 시점: 붕괴 전 몇 시간 / 연구진 해석</p>
+      <p class="cn-img">Cutaway cross-section of a massive star showing concentric onion-like layers in different warm colors, with two neighboring middle layers swirling and blending into each other, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Next — 앞선 단서와 남은 질문</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">證</span>
+    <div class="card-top"><span class="topic">XRISM X선</span></div>
+    <h2>X선이 먼저 남긴 단서 — 2025년 XRISM, 염소·칼륨 첫 뚜렷 검출… 기체와 먼지, 두 '눈'이 같은 쪽을 가리킨다</h2>
+    <div class="summary">
+      <p>NASA·JAXA의 X선 위성 XRISM은 2023년 12월 두 차례 Cas A를 관측해 염소와 칼륨을 처음으로 뚜렷한 X선 신호로 검출했다고 <strong>2025년 12월</strong> 발표했다. 논문은 『네이처 천문학』 10권(메이지대 사토 도시키 외)에 실렸다(NASA·교토대). 칼륨 신호는 남동·북쪽에서 강하고 서쪽에서 약해, 폭발 전부터 별이 비대칭이었을 가능성을 시사한다(NASA).</p>
+      <p>교토대에 따르면 현재 모형은 우주에서 관측되는 염소·칼륨의 약 10분의 1만 만들 수 있고, 차이를 설명할 후보로 빠른 자전, 쌍성 상호작용, 껍질 병합이 거론됐다. XRISM 팀은 다른 잔해도 관측해 이 현상이 흔한지 확인할 계획이다(교토대). 이번 웹 논문은 비교에 1차원 모형을 썼다. 결과는 껍질 병합의 증거를 '더한다'고 표현했고, 같은 방법으로 다른 은하 초신성의 분해되지 않은 중적외선 빛도 해석할 수 있다고 봤다(IOP).</p>
+    </div>
+    <ul class="timeline">
+      <li><span class="when">2023년 12월</span><span>XRISM, Cas A 두 차례 관측</span></li>
+      <li><span class="when">2025년 12월</span><span>염소·칼륨 첫 뚜렷 검출 발표(Nature Astronomy 10)</span></li>
+      <li><span class="when">2026년 11월</span><span>웹 먼지 분석, 탄소-산소 껍질 병합 모형 선호(ApJL)</span></li>
+      <li><span class="when">남은 질문</span><span>다른 잔해에서도 흔한가 · 비교 모형은 1차원</span></li>
+      <li><span class="when">다음 쓰임</span><span>다른 은하 초신성의 중적외선 빛 해석(논문)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>X선은 뜨거운 기체 속 원소를, 적외선은 식어 굳은 먼지를 본다. 서로 다른 재료를 보는 두 관측이 같은 설명 쪽으로 모이고 있다는 것이 이번 결과의 무게다. 그래도 아직은 '확정'이 아니라 '증거 추가'다.</p>
+    </div>
+    <a class="source" href="https://science.nasa.gov/missions/xrism/nasa-jaxa-xrism-finds-elemental-bounty-in-supernova-remnant">NASA — XRISM 염소·칼륨</a>  <a class="source" href="https://www.kyoto-u.ac.jp/en/research-news/2025-12-05">교토대 — 모형과의 차이·후보 설명</a>  <a class="source" href="https://iopscience.iop.org/article/10.3847/2041-8213/aea901">ApJL — 증거 추가 표현</a>
+    <span class="ref-note">NASA XRISM(2025-12-04)·교토대(2025-12-05)·IOP 논문 페이지 · Nature Astronomy 10, 144–153 · '약 10분의 1'과 후보 설명 세 가지는 교토대 단일(NASA는 '층의 교란'으로만 표현) (확인 2026-11-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">X선이 남긴 단서,<br>먼지가 이어받았다</p>
+      <p class="cn-s">2025년 발표된 XRISM 관측에서 Cas A의 염소·칼륨이 처음 뚜렷하게 잡혔어요. 기존 모형은 우주 관측량의 약 10분의 1만 설명해요. 그림은 AI 개념도예요.</p>
+      <p class="cn-num">약 10분의 1|기존 모형이 설명하는 염소·칼륨 양</p>
+      <p class="cn-img">Two side-by-side conceptual views of the same expanding supernova remnant shell, left half rendered as hot diffuse bluish-violet gas, right half as cool orange-red dust filaments, no bright star at the center, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 마케팅 인사이트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 11/22(안드로메다 '바오')·11/8(QSO1)·11/1(백색왜성 이중 원반) 등 최근 회차와 겹치지 않는 이번 주 소식(ESA/Webb·NASA·ApJL 11/23)입니다. Hera의 디모르포스 충돌구(ESA 단일 출처·논문 없음), 작은 은하 암흑물질 핵(본문 미확인)은 후보에서 뺐습니다. 껍질 병합은 연구진의 해석이고 비교 모형이 1차원이라는 점을 카드 1·4·5에 밝혔습니다.<br>
+    📊 도표: 4번은 병합 과정 단계, 5번은 모형과 관측의 차이(약 10분의 1)를 큰 숫자로 그렸습니다(연대는 본문 타임라인). 2번의 거리·지름·나이는 단위가 달라 비교 도표 대신 숫자 하나만 크게 썼고, 결과 자체를 나타내는 비교 수치는 보도자료·초록에 없어 본문 도표는 생략했습니다. 1~5번은 AI 개념도를 더했습니다. 이번 연구의 ESA/Webb MIRI 사진(weic2624a)을 넣어 봤지만 크레디트가 길어 출처 장이 넘쳐 뺐습니다(짧은 크레디트의 Cas A 사진은 찾지 못함).<br>
+    모든 수치는 보도 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-11-29
+         [오늘 다룬 주제] 카시오페이아 A 먼지와 껍질 병합 — Temim, Arendt, Milisavljevic 외, "JWST Resolves Dust Emission from Individual Ejecta Clumps in Cassiopeia A: Dominant Grain Compositions Point to a Shell Merger in the Progenitor", ApJL 1012(2), L26 (2026-11-23), DOI 10.3847/2041-8213/aea901. ESA/Webb weic2624·NASA 발표 2026-11-23.
+         핵심: 거리 ~1만 1,000광년, 지름 ~10광년, 지구 기준 ~340년 전, 중심 중성자별. 스피처로 표적 3곳 → MIRI MRS. 역충격 영역 SiO2 우세/탄소 우세, 그린 몬스터 Mg 규산염(폭발 전 방출물). 1D 모형 비교로 C-O 껍질 병합 선호. 앞선 단서 XRISM(Nature Astronomy 10, 144–153, 2025-12) 염소·칼륨 첫 뚜렷 검출, 모형은 ~1/10(교토대 단일).
+         [지난 회차와 중복 회피] 11/22 AT 2025abao, 11/8 QSO1, 11/1 백색왜성 이중 원반, 10/25 AT 2026abck, 10/18 WASP-17b, 10/11 FRB 20240304B, 10/4 잔해 원반, 9/27 베수비오, 9/20 디키노돈트, 9/13 데니소바인, 9/6 토성 십각형, 8/30 로먼, 8/23 블랙홀별, 8/16 3I/ATLAS.
+         [탈락 후보] Hera 디모르포스 충돌구(ESA 단일·논문 없음) · 작은 은하 암흑물질 핵(본문 미확인).
+         [이미지] weic2624a(2026-11-23, Credit 'NASA, ESA, CSA, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University). Image Processing: J. DePasquale (STScI)') 를 카드 1에 넣었으나 render_cards 출처 장 넘침 FAIL → 제외. weic2624c·weic2330a·heic0609a 도 크레디트가 길어 제외. 카드 1~5 cn-img(AI 개념도) + 단계·관계·숫자 대체 그림.
+         [확인 못 해 제외] 원래 별 질량 · 먼지 질량·온도 · arXiv ID · 폭발 빛 도달 연도(1667/1680 엇갈림) · '가장 젊은 잔해' 표현(매체별 상이).
+         [출처 분산] ①ESA/Webb·NASA발표 ②NASA2023·Sci.News·NASA XRISM ③phys.org·UT·Sci.News·NASA2023 ④NASA발표·phys.org·IOP ⑤NASA XRISM·교토대·IOP — 각 URL 최대 2카드.
+         [reel-opening: 장면] 카드 1은 AI 개념도(먼지 알갱이).
+         [검토 수정] fact-checker FAIL 7 수정 — 댄 밀리사블례비치 표기, 그린 몬스터 유래(펜웨이 파크 기려), 잔해 '곳곳에 넓게', Sci.News 연도 삭제, 카드2 cn-t '빛이 닿은', 카드5 10분의 1 뜻(우주 관측량 대비)·AI 개념도 추가.
+         [리서치 도구] mcp__Firecrawl__* 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
