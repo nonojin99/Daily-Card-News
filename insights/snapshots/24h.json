@@ -3633,5 +3633,22 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18111264881311301": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-11-27T20:59:56+0000",
+  "snapshot_utc": "2026-11-29T00:28:50Z",
+  "age_h": 27.5,
+  "first_line": "[이번 주 숫자] 11/23~11/27, 한 주를 숫자 7개로 — 코스피 하루 6.16% 급락, 서울지하철 신규채용 500명, 기준금리 3.25",
+  "metrics": {
+   "views": 12,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
