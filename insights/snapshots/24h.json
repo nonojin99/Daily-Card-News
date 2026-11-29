@@ -3650,5 +3650,22 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:17957341164348582": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-11-28T21:02:38+0000",
+  "snapshot_utc": "2026-11-29T23:59:32Z",
+  "age_h": 26.9,
+  "first_line": "[우주·과학] 1만 1,000광년 밖 카시오페이아 A — 제임스 웹이 본 먼지, 폭발 직전 별 속 탄소층·산소층이 섞였다는 흔적 🔭",
+  "metrics": {
+   "views": 10,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
