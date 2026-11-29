@@ -1,11 +1,27 @@
 {
- "collected_kst": "2026-11-28 18:02",
+ "collected_kst": "2026-11-29 17:58",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-11-28T09:02:23.732590Z",
+   "checked_at": "2026-11-29T08:58:11.014986Z",
    "media": [
+    {
+     "id": "17957341164348582",
+     "type": "FEED",
+     "timestamp": "2026-11-28T21:02:38+0000",
+     "permalink": "https://www.instagram.com/p/DgTLLqNiSN4/",
+     "first_line": "[우주·과학] 1만 1,000광년 밖 카시오페이아 A — 제임스 웹이 본 먼지, 폭발 직전 별 속 탄소층·산소층이 섞였다는 흔적 🔭",
+     "metrics": {
+      "views": 10,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18111264881311301",
      "type": "FEED",
@@ -13,7 +29,7 @@
      "permalink": "https://www.instagram.com/p/DgQmDeQn7ps/",
      "first_line": "[이번 주 숫자] 11/23~11/27, 한 주를 숫자 7개로 — 코스피 하루 6.16% 급락, 서울지하철 신규채용 500명, 기준금리 3.25",
      "metrics": {
-      "views": 10,
+      "views": 12,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -115,8 +131,8 @@
      "permalink": "https://www.instagram.com/p/DgJT3I8li1t/",
      "first_line": "[📺 OTT·게임] 푸른길 공개 사흘 만에 비영어 쇼 7위 230만 · 재혼 황후 25일 완결 · GTA 6 첫날 37억 9천만 달러",
      "metrics": {
-      "views": 8,
-      "reach": 4,
+      "views": 11,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -271,8 +287,8 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2860,
-      "ig_reels_video_view_total_time": 317557,
+      "ig_reels_avg_watch_time": 2896,
+      "ig_reels_video_view_total_time": 324397,
       "reels_skip_rate": 78
      }
     },
@@ -517,33 +533,17 @@
       "saved": 0,
       "total_interactions": 1
      }
-    },
-    {
-     "id": "18136336117748258",
-     "type": "FEED",
-     "timestamp": "2026-11-12T21:04:10+0000",
-     "permalink": "https://www.instagram.com/p/Dfp-nYVGVwj/",
-     "first_line": "[여행] 주말 비는 15일(일) 새벽까지 · 포항 해병대 1사단 14~15일 부대 개방 · 12월 유류할증료 16일께 발표 — 11월 13일 여",
-     "metrics": {
-      "views": 8,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 102
+   "posts": 104
   },
   {
    "account": "sports",
-   "checked_at": "2026-11-28T09:02:33.461417Z",
+   "checked_at": "2026-11-29T08:58:26.686283Z",
    "media": [
     {
      "id": "18159099655528996",
@@ -555,16 +555,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 123,
-      "reach": 108,
+      "views": 124,
+      "reach": 109,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3852,
-      "ig_reels_video_view_total_time": 412167,
-      "reels_skip_rate": 64.5
+      "ig_reels_avg_watch_time": 3805,
+      "ig_reels_video_view_total_time": 414761,
+      "reels_skip_rate": 64.8
      }
     },
     {
