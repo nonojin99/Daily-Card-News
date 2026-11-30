@@ -1,11 +1,49 @@
 {
- "collected_kst": "2026-11-29 17:58",
+ "collected_kst": "2026-11-30 19:05",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-11-29T08:58:11.014986Z",
+   "checked_at": "2026-11-30T10:05:12.100759Z",
    "media": [
+    {
+     "id": "17938054521418127",
+     "type": "FEED",
+     "timestamp": "2026-11-29T20:58:43+0000",
+     "permalink": "https://www.instagram.com/p/DgVvgbBD303/",
+     "first_line": "[AI·테크] 엔비디아 동남아 4개국 출하 중단·중국 암시장 B300 서버 300만 달러 · 캐릭터AI 대화 기록 2,100만 계정 경매 · A",
+     "metrics": {
+      "views": 5,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18133223227884170",
+     "type": "REELS",
+     "timestamp": "2026-11-29T12:08:23+0000",
+     "permalink": "https://www.instagram.com/reel/DgUyzTLhBwM/",
+     "first_line": "[우주·과학] 1만 1,000광년 밖 초신성 잔해 카시오페이아 A — 먼지에 남은 폭발 직전의 '껍질 병합' 흔적",
+     "tag": "우주·과학",
+     "variant": "short",
+     "opening": "motion",
+     "metrics": {
+      "views": 127,
+      "reach": 115,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2576,
+      "ig_reels_video_view_total_time": 298868,
+      "reels_skip_rate": 73.9
+     }
+    },
     {
      "id": "17957341164348582",
      "type": "FEED",
@@ -13,8 +51,8 @@
      "permalink": "https://www.instagram.com/p/DgTLLqNiSN4/",
      "first_line": "[우주·과학] 1만 1,000광년 밖 카시오페이아 A — 제임스 웹이 본 먼지, 폭발 직전 별 속 탄소층·산소층이 섞였다는 흔적 🔭",
      "metrics": {
-      "views": 10,
-      "reach": 2,
+      "views": 13,
+      "reach": 3,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -29,7 +67,7 @@
      "permalink": "https://www.instagram.com/p/DgQmDeQn7ps/",
      "first_line": "[이번 주 숫자] 11/23~11/27, 한 주를 숫자 7개로 — 코스피 하루 6.16% 급락, 서울지하철 신규채용 500명, 기준금리 3.25",
      "metrics": {
-      "views": 12,
+      "views": 17,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -93,8 +131,8 @@
      "permalink": "https://www.instagram.com/p/DgLcSROFLsP/",
      "first_line": "[주말 액티비티] 해운대 빛축제 28일 점등 · 파주 장단콩축제 부스 342곳 · 전주 김장 10kg 세트 69,000원 — 11월 26일 액티",
      "metrics": {
-      "views": 14,
-      "reach": 5,
+      "views": 15,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -131,7 +169,7 @@
      "permalink": "https://www.instagram.com/p/DgJT3I8li1t/",
      "first_line": "[📺 OTT·게임] 푸른길 공개 사흘 만에 비영어 쇼 7위 230만 · 재혼 황후 25일 완결 · GTA 6 첫날 37억 9천만 달러",
      "metrics": {
-      "views": 11,
+      "views": 14,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -501,49 +539,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "17932791195422983",
-     "type": "FEED",
-     "timestamp": "2026-11-14T00:56:06+0000",
-     "permalink": "https://www.instagram.com/p/Dfs9-Z_mIwk/",
-     "first_line": "[이번 주 숫자] 11/9~11/13, 한 주를 숫자 7개로 — 삼성 12년 만의 KS 우승, 배달앱 과징금 6,319억 원, 코스피 5,375",
-     "metrics": {
-      "views": 9,
-      "reach": 4,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1
-     }
-    },
-    {
-     "id": "17992638870118731",
-     "type": "FEED",
-     "timestamp": "2026-11-12T21:06:07+0000",
-     "permalink": "https://www.instagram.com/p/Dfp-2_kmdkL/",
-     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(11/14~15)에 쓸 카드만 모았어요 · 여의도공원 플리마켓 · 포항 해",
-     "metrics": {
-      "views": 18,
-      "reach": 5,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 104
+   "posts": 107
   },
   {
    "account": "sports",
-   "checked_at": "2026-11-29T08:58:26.686283Z",
+   "checked_at": "2026-11-30T10:05:21.241788Z",
    "media": [
     {
      "id": "18159099655528996",
@@ -555,16 +561,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 124,
+      "views": 125,
       "reach": 109,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3805,
-      "ig_reels_video_view_total_time": 414761,
-      "reels_skip_rate": 64.8
+      "ig_reels_avg_watch_time": 3782,
+      "ig_reels_video_view_total_time": 416049,
+      "reels_skip_rate": 65.1
      }
     },
     {
