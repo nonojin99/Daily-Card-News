@@ -3667,5 +3667,42 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:17938054521418127": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-11-29T20:58:43+0000",
+  "snapshot_utc": "2026-11-30T21:15:26Z",
+  "age_h": 24.3,
+  "first_line": "[AI·테크] 엔비디아 동남아 4개국 출하 중단·중국 암시장 B300 서버 300만 달러 · 캐릭터AI 대화 기록 2,100만 계정 경매 · A",
+  "metrics": {
+   "views": 5,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18133223227884170": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-11-29T12:08:23+0000",
+  "snapshot_utc": "2026-11-30T21:15:26Z",
+  "age_h": 33.1,
+  "first_line": "[우주·과학] 1만 1,000광년 밖 초신성 잔해 카시오페이아 A — 먼지에 남은 폭발 직전의 '껍질 병합' 흔적",
+  "metrics": {
+   "views": 127,
+   "reach": 115,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2576,
+   "ig_reels_video_view_total_time": 298868,
+   "reels_skip_rate": 73.9
+  }
  }
 }
