@@ -2,13 +2,13 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-11/2026-11-30_ai-brief",
-   "caption": "captions/2026-11-30_ai.txt",
+   "media": "cards/2026-12/2026-12-02_culture-brief",
+   "caption": "captions/2026-12-02_culture.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ]
 ,
- "note": "11/30 월 06:00 AI·테크 캐러셀 7장(엔비디아 동남아 출하 중단·캐릭터AI 대화 기록 경매·셸벤치·뉴욕 AI 장난감·1Password). 카드 2단계 3회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 릴스는 publish/evening/2026-11-30_ai.json(21:07). 11/29 항목은 지난 날짜라 정리."
+ "note": "12/2 수 06:00 문화 캐러셀 8장(가능한 사랑 고담 2관왕·돈 카를로스·모란디·레베카 100만·헤일메리·구멍청). 카드 2단계 2회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 문화는 릴스 없음. 09:30 OTT 루틴 항목이 들어오면 함께 둔다. 11/30 항목은 지난 날짜라 정리."
 }
