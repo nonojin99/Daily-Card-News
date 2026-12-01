@@ -1,11 +1,33 @@
 {
- "collected_kst": "2026-11-30 19:05",
+ "collected_kst": "2026-12-02 02:39",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-11-30T10:05:12.100759Z",
+   "checked_at": "2026-12-01T17:39:21.948027Z",
    "media": [
+    {
+     "id": "17983844217141411",
+     "type": "REELS",
+     "timestamp": "2026-11-30T12:10:45+0000",
+     "permalink": "https://www.instagram.com/reel/DgXX2eVN6J2/",
+     "first_line": "[AI·테크] 엔비디아 동남아 출하 멈춤·암시장 서버 미국값 5배 · AI 대화 기록 경매 · AI 에이전트 하교 일정 챙기기 실패율 79.5%",
+     "tag": "AI·테크",
+     "variant": "short",
+     "opening": "motion",
+     "metrics": {
+      "views": 156,
+      "reach": 144,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2919,
+      "ig_reels_video_view_total_time": 423329,
+      "reels_skip_rate": 62.8
+     }
+    },
     {
      "id": "17938054521418127",
      "type": "FEED",
@@ -13,8 +35,8 @@
      "permalink": "https://www.instagram.com/p/DgVvgbBD303/",
      "first_line": "[AI·테크] 엔비디아 동남아 4개국 출하 중단·중국 암시장 B300 서버 300만 달러 · 캐릭터AI 대화 기록 2,100만 계정 경매 · A",
      "metrics": {
-      "views": 5,
-      "reach": 2,
+      "views": 9,
+      "reach": 3,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -51,8 +73,8 @@
      "permalink": "https://www.instagram.com/p/DgTLLqNiSN4/",
      "first_line": "[우주·과학] 1만 1,000광년 밖 카시오페이아 A — 제임스 웹이 본 먼지, 폭발 직전 별 속 탄소층·산소층이 섞였다는 흔적 🔭",
      "metrics": {
-      "views": 13,
-      "reach": 3,
+      "views": 17,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -523,33 +545,17 @@
       "ig_reels_video_view_total_time": 391981,
       "reels_skip_rate": 89.2
      }
-    },
-    {
-     "id": "17913745377590713",
-     "type": "FEED",
-     "timestamp": "2026-11-15T23:26:43+0000",
-     "permalink": "https://www.instagram.com/p/Dfx9UVZlMb4/",
-     "first_line": "[AI·테크] 10월 ICT 수출 703억 5천만 달러(+202%) · Claude Fable 5.2 출력 40달러 · 챗GPT 월렛 — 11월",
-     "metrics": {
-      "views": 14,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 107
+   "posts": 108
   },
   {
    "account": "sports",
-   "checked_at": "2026-11-30T10:05:21.241788Z",
+   "checked_at": "2026-12-01T17:39:34.831824Z",
    "media": [
     {
      "id": "18159099655528996",
