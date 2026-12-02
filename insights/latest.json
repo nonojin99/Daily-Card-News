@@ -1,11 +1,59 @@
 {
- "collected_kst": "2026-12-02 02:39",
+ "collected_kst": "2026-12-03 07:58",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-01T17:39:21.948027Z",
+   "checked_at": "2026-12-02T22:57:33.829616Z",
    "media": [
+    {
+     "id": "17927293575222367",
+     "type": "FEED",
+     "timestamp": "2026-12-02T20:58:45+0000",
+     "permalink": "https://www.instagram.com/p/Dgdd5SXCT5p/",
+     "first_line": "[주말 액티비티] 부산 크리스마스 빌리지 올해부터 예매 입장 · 대구크리스마스페어 4~6일 · 이마트 한우 등심 100g 7,690원 — 12월",
+     "metrics": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18013192748780139",
+     "type": "FEED",
+     "timestamp": "2026-12-02T01:05:22+0000",
+     "permalink": "https://www.instagram.com/p/DgbVVZCCVxc/",
+     "first_line": "[📺 OTT·게임·웹툰] 푸른길 2주 차 비영어 쇼 1위 360만 · 100일의 거짓말 최종회 전국 14.3% · 템빨 29일 구글 매출 1위",
+     "metrics": {
+      "views": 11,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18049909553830114",
+     "type": "FEED",
+     "timestamp": "2026-12-01T21:22:22+0000",
+     "permalink": "https://www.instagram.com/p/Dga70pun5Yx/",
+     "first_line": "[문화] 이창동 〈가능한 사랑〉 고담 어워즈 2관왕 · 〈돈 카를로스〉 12/3~6 예술의전당 · 모란디 원작 80여 점 여의도 — 12월 2일",
+     "metrics": {
+      "views": 11,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17983844217141411",
      "type": "REELS",
@@ -16,16 +64,16 @@
      "variant": "short",
      "opening": "motion",
      "metrics": {
-      "views": 156,
-      "reach": 144,
+      "views": 157,
+      "reach": 145,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2919,
-      "ig_reels_video_view_total_time": 423329,
-      "reels_skip_rate": 62.8
+      "ig_reels_avg_watch_time": 2934,
+      "ig_reels_video_view_total_time": 428503,
+      "reels_skip_rate": 62.3
      }
     },
     {
@@ -208,7 +256,7 @@
      "first_line": "[문화] 샤갈 원작 65점 여의도에 · 쿤스트하우스 취리히 소장품 85점 국립중앙박물관 · 박훈정 〈슬픈 열대〉 개봉 — 11월 25일 문화 브",
      "metrics": {
       "views": 14,
-      "reach": 5,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -491,71 +539,17 @@
       "ig_reels_video_view_total_time": 154679,
       "reels_skip_rate": 94.2
      }
-    },
-    {
-     "id": "18136760104675169",
-     "type": "FEED",
-     "timestamp": "2026-11-17T03:59:51+0000",
-     "permalink": "https://www.instagram.com/p/Df1BXpKEQ5d/",
-     "first_line": "[🩺 헬스] 독감 45주 외래 1,000명당 28.9명 · 7~12세 73.5명 · '공부 잘하는 약' 불법 판매 571건",
-     "metrics": {
-      "views": 18,
-      "reach": 7,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18111209305946556",
-     "type": "FEED",
-     "timestamp": "2026-11-17T03:57:56+0000",
-     "permalink": "https://www.instagram.com/p/Df1BKvmEdx9/",
-     "first_line": "[💰 머니] 유류세 인하 1월 31일까지 · 저축은행 4%대 예금 154개 · 가계대출 1,200조",
-     "metrics": {
-      "views": 17,
-      "reach": 6,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18102579569546575",
-     "type": "REELS",
-     "timestamp": "2026-11-16T12:12:30+0000",
-     "permalink": "https://www.instagram.com/reel/DfzU67kDTJo/",
-     "first_line": "[AI·테크] ICT 수출 703억 5천만 달러, 1년 새 202% · Claude Fable 5.2 출력 40달러 · AI가 카드로 결제하는 ",
-     "tag": "AI·테크",
-     "variant": "short",
-     "opening": "static",
-     "metrics": {
-      "views": 124,
-      "reach": 110,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3499,
-      "ig_reels_video_view_total_time": 391981,
-      "reels_skip_rate": 89.2
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 108
+   "posts": 114
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-01T17:39:34.831824Z",
+   "checked_at": "2026-12-02T22:57:47.124488Z",
    "media": [
     {
      "id": "18159099655528996",

@@ -3724,5 +3724,22 @@
    "ig_reels_video_view_total_time": 423329,
    "reels_skip_rate": 62.8
   }
+ },
+ "main:18049909553830114": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-01T21:22:22+0000",
+  "snapshot_utc": "2026-12-02T22:57:32Z",
+  "age_h": 25.6,
+  "first_line": "[문화] 이창동 〈가능한 사랑〉 고담 어워즈 2관왕 · 〈돈 카를로스〉 12/3~6 예술의전당 · 모란디 원작 80여 점 여의도 — 12월 2일",
+  "metrics": {
+   "views": 11,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
