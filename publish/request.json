@@ -2,20 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-02_culture-brief",
-   "caption": "captions/2026-12-02_culture.txt",
-   "dry_run": "false",
-   "is_ai": "true",
-   "review": "required"
-  },
-  {
-   "kind": "carousel",
-   "media": "cards/2026-12/2026-12-02_ott-brief",
-   "caption": "captions/2026-12-02_ott.txt",
+   "media": "cards/2026-12/2026-12-03_activity-brief",
+   "caption": "captions/2026-12-03_activity.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/2 수 06:00 문화 캐러셀 8장(가능한 사랑 고담 2관왕·돈 카를로스·모란디·레베카 100만·헤일메리·구멍청). 카드 2단계 2회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 문화는 릴스 없음. 09:30 OTT 루틴 항목이 들어오면 함께 둔다. 11/30 항목은 지난 날짜라 정리. | 09:30 OTT 캐러셀 8장(푸른길 1위·100일의 거짓말·넥슨 신작·기프트·프리스타일 풋볼 2·월드 웹툰 페스티벌) 추가 — 카드 2단계 3회차 PASS, 실물 JPG·캡션 PASS. 릴스는 publish/evening/2026-12-02_ott.json(21:07)."
+ "note": "12/3 목 06:00 액티비티 캐러셀 7장(부산 크리스마스 빌리지·대구크리스마스페어·울산 크리스마스 마켓·마트 연말 할인·순창 동계 밤 올림픽). 카드 2단계 2회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 목요일 액티비티는 릴스 없음. 09:30 푸드 루틴 항목이 들어오면 함께 둔다. 12/2 항목은 지난 날짜라 정리."
 }
