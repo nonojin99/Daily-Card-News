@@ -1,0 +1,5 @@
+⚠ [운영 감시] 문제 4건
+1. OTT 릴스 12/2 21:07 미게시(예약 지연) — request.json으로 옮겨 게시
+2. Score alert 워크플로 꺼짐 — Enable
+3. 카카오 알림 실패(토큰 만료) — KAKAO_REFRESH_TOKEN 교체
+4. 머니·헬스 인스타 보류 — app/cards.html 수정 승인
