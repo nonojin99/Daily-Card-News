@@ -7,7 +7,15 @@
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-03_food-brief",
+   "caption": "captions/2026-12-03_food.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
   }
  ],
- "note": "12/3 목 06:00 액티비티 캐러셀 7장(부산 크리스마스 빌리지·대구크리스마스페어·울산 크리스마스 마켓·마트 연말 할인·순창 동계 밤 올림픽). 카드 2단계 2회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 목요일 액티비티는 릴스 없음. 09:30 푸드 루틴 항목이 들어오면 함께 둔다. 12/2 항목은 지난 날짜라 정리."
+ "note": "12/3 목 06:00 액티비티 캐러셀 + 09:30 푸드 캐러셀 8장(협업 버거·초콜릿 와퍼·호텔 딸기뷔페·차이 티 라떼·세븐 도시락·크리스마스 외식 예약). 푸드: 카드 2단계 3회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 목요일은 릴스 없음."
 }
