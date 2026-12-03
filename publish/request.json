@@ -2,20 +2,20 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-03_activity-brief",
-   "caption": "captions/2026-12-03_activity.txt",
+   "media": "cards/2026-12/2026-12-04_travel-brief",
+   "caption": "captions/2026-12-04_travel.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   },
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-03_food-brief",
-   "caption": "captions/2026-12-03_food.txt",
+   "media": "cards/2026-12/2026-12-04_weekend",
+   "caption": "captions/2026-12-04_weekend.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/3 목 06:00 액티비티 캐러셀 + 09:30 푸드 캐러셀 8장(협업 버거·초콜릿 와퍼·호텔 딸기뷔페·차이 티 라떼·세븐 도시락·크리스마스 외식 예약). 푸드: 카드 2단계 3회 PASS, card-visual-reviewer 실물 JPG·캡션 PASS. 목요일은 릴스 없음."
+ "note": "12/4 금 06:00 여행 캐러셀 7장 + 주말 뭐하지 하이라이트 10장(목 액티비티 4·금 여행 2·수 문화 2). 카드 2단계: 메인 3회 PASS, 여행 3회(카드2 티켓 3회 FAIL로 그림 재료 삭제)+재검토 PASS. 실물 JPG: 여행 카드3 AI 그림 FAIL(간판 글자·일본풍) → 다시 그려 PASS, 주말 PASS, 캡션 PASS. 금요일 릴스 없음."
 }
