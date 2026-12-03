@@ -3741,5 +3741,22 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18013192748780139": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-02T01:05:22+0000",
+  "snapshot_utc": "2026-12-03T11:21:27Z",
+  "age_h": 34.3,
+  "first_line": "[📺 OTT·게임·웹툰] 푸른길 2주 차 비영어 쇼 1위 360만 · 100일의 거짓말 최종회 전국 14.3% · 템빨 29일 구글 매출 1위",
+  "metrics": {
+   "views": 11,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
