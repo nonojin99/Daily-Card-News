@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T20:53:30Z",
-  "count": 401,
+  "generated": "2026-12-03T01:06:49Z",
+  "count": 402,
   "files": [
     {
       "date": "2026-12-03",
@@ -10,6 +10,15 @@
       "day": "03",
       "type": "daily",
       "path": "2026-12-03_daily-brief.html"
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "03",
+      "type": "food",
+      "path": "2026-12-03_food-brief.html"
     },
     {
       "date": "2026-12-03",
