@@ -1,6 +1,6 @@
 ⚠ [운영 감시] 문제 5건
-1.카카오 토큰 만료(18회 실패)—교체
+1.카카오 토큰 만료—교체
 2.Score alert 꺼짐—Enable
-3.12/2 OTT 릴스 미게시—request.json 이동 결정
+3.12/2 OTT 릴스 미게시—결정
 4.머니·헬스 보류—cards.html 승인
-5.오늘 푸드 캐러셀 출처 장에 @hannun.sports 홍보 노출
+5.푸드 캐러셀에 @hannun.sports 문구
