@@ -1,0 +1,5 @@
+⚠ [운영 감시] 문제 4건
+1.카카오 토큰 만료 — 교체
+2.@hannun.sports 문구 오늘 캐러셀에 실림·내일 숫자도 — cards.html 수정 승인
+3.Score alert 꺼짐 — Enable
+4.12/2 OTT 릴스 미게시 — 결정 필요
