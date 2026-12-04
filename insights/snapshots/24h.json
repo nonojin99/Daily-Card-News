@@ -3758,5 +3758,39 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:17935590558423717": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-03T01:10:21+0000",
+  "snapshot_utc": "2026-12-04T02:11:42Z",
+  "age_h": 25.0,
+  "first_line": "[🍜 푸드] 롯데리아×무신사 버거 2주 50만 개 · 성수 초콜릿 와퍼 하루 100개 · 반얀트리 딸기뷔페 4일부터",
+  "metrics": {
+   "views": 7,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:17927293575222367": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-02T20:58:45+0000",
+  "snapshot_utc": "2026-12-04T02:11:42Z",
+  "age_h": 29.2,
+  "first_line": "[주말 액티비티] 부산 크리스마스 빌리지 올해부터 예매 입장 · 대구크리스마스페어 4~6일 · 이마트 한우 등심 100g 7,690원 — 12월",
+  "metrics": {
+   "views": 7,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }

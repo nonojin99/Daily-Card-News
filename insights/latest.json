@@ -1,11 +1,59 @@
 {
- "collected_kst": "2026-12-03 07:58",
+ "collected_kst": "2026-12-04 11:12",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-02T22:57:33.829616Z",
+   "checked_at": "2026-12-04T02:11:44.018028Z",
    "media": [
+    {
+     "id": "18143317360722971",
+     "type": "FEED",
+     "timestamp": "2026-12-03T21:45:01+0000",
+     "permalink": "https://www.instagram.com/p/DggH_IaCZNc/",
+     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/5~6)에 쓸 카드만 모았어요 · 대구크리스마스페어 6일까지 · 토 ",
+     "metrics": {
+      "views": 3,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18149393053578822",
+     "type": "FEED",
+     "timestamp": "2026-12-03T21:43:58+0000",
+     "permalink": "https://www.instagram.com/p/DggH4odiem7/",
+     "first_line": "[여행] 주말 겨울비, 중부는 토 밤~일 새벽 최강 · 웰리힐리파크 4일 개장 · 부산 광복로 트리축제 1월 31일까지 · 엔화 100엔당 82",
+     "metrics": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17935590558423717",
+     "type": "FEED",
+     "timestamp": "2026-12-03T01:10:21+0000",
+     "permalink": "https://www.instagram.com/p/Dgd6sSrjZEO/",
+     "first_line": "[🍜 푸드] 롯데리아×무신사 버거 2주 50만 개 · 성수 초콜릿 와퍼 하루 100개 · 반얀트리 딸기뷔페 4일부터",
+     "metrics": {
+      "views": 7,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17927293575222367",
      "type": "FEED",
@@ -13,8 +61,8 @@
      "permalink": "https://www.instagram.com/p/Dgdd5SXCT5p/",
      "first_line": "[주말 액티비티] 부산 크리스마스 빌리지 올해부터 예매 입장 · 대구크리스마스페어 4~6일 · 이마트 한우 등심 100g 7,690원 — 12월",
      "metrics": {
-      "views": 0,
-      "reach": 0,
+      "views": 7,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -185,8 +233,8 @@
      "permalink": "https://www.instagram.com/p/DgL420wDSiv/",
      "first_line": "[🍜 푸드] 가로수길 머랭롤 대기 2~3시간 · GS25 식물원 김밥 한 달 100만 개 · 투썸 케이크 예약가 3만 7,800원",
      "metrics": {
-      "views": 16,
-      "reach": 5,
+      "views": 17,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -479,77 +527,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "17961823671011946",
-     "type": "FEED",
-     "timestamp": "2026-11-17T21:03:58+0000",
-     "permalink": "https://www.instagram.com/p/Df22kj6Gsbj/",
-     "first_line": "[문화] 아르헤리치·뒤트와 한국 첫 한 무대 · 오키프 회화 16점 과천에 · 김윤석·구교환 〈폭설〉 — 11월 18일 문화 브리프 6장",
-     "metrics": {
-      "views": 23,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "17922809229461390",
-     "type": "REELS",
-     "timestamp": "2026-11-17T12:14:35+0000",
-     "permalink": "https://www.instagram.com/reel/Df15-DEDERu/",
-     "first_line": "[💰 머니] 유류세 인하 1/31까지 · 저축은행 4%대 예금 154개 · 가계대출 1,200조 💰",
-     "tag": "💰 머니",
-     "variant": "short",
-     "opening": "static",
-     "metrics": {
-      "views": 121,
-      "reach": 105,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1751,
-      "ig_reels_video_view_total_time": 183957,
-      "reels_skip_rate": 90.5
-     }
-    },
-    {
-     "id": "17959872117289257",
-     "type": "REELS",
-     "timestamp": "2026-11-17T12:13:11+0000",
-     "permalink": "https://www.instagram.com/reel/Df150knDCpG/",
-     "first_line": "[🩺 헬스] 독감 외래 1,000명당 28.9명 · '공부 잘하는 약' 불법 판매 571건 · 근육량과 알츠하이머 🩺",
-     "tag": "🩺 헬스",
-     "variant": "short",
-     "opening": "static",
-     "metrics": {
-      "views": 112,
-      "reach": 105,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1473,
-      "ig_reels_video_view_total_time": 154679,
-      "reels_skip_rate": 94.2
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 114
+   "posts": 120
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-02T22:57:47.124488Z",
+   "checked_at": "2026-12-04T02:11:53.501466Z",
    "media": [
     {
      "id": "18159099655528996",
