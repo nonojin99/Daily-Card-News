@@ -3792,5 +3792,39 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18143317360722971": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-03T21:45:01+0000",
+  "snapshot_utc": "2026-12-04T23:50:03Z",
+  "age_h": 26.1,
+  "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/5~6)에 쓸 카드만 모았어요 · 대구크리스마스페어 6일까지 · 토 ",
+  "metrics": {
+   "views": 18,
+   "reach": 6,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18149393053578822": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-03T21:43:58+0000",
+  "snapshot_utc": "2026-12-04T23:50:03Z",
+  "age_h": 26.1,
+  "first_line": "[여행] 주말 겨울비, 중부는 토 밤~일 새벽 최강 · 웰리힐리파크 4일 개장 · 부산 광복로 트리축제 1월 31일까지 · 엔화 100엔당 82",
+  "metrics": {
+   "views": 10,
+   "reach": 6,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
