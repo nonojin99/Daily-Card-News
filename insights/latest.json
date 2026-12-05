@@ -1,10 +1,10 @@
 {
- "collected_kst": "2026-12-04 11:12",
+ "collected_kst": "2026-12-05 18:23",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-04T02:11:44.018028Z",
+   "checked_at": "2026-12-05T09:23:15.858305Z",
    "media": [
     {
      "id": "18143317360722971",
@@ -13,8 +13,8 @@
      "permalink": "https://www.instagram.com/p/DggH_IaCZNc/",
      "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/5~6)에 쓸 카드만 모았어요 · 대구크리스마스페어 6일까지 · 토 ",
      "metrics": {
-      "views": 3,
-      "reach": 2,
+      "views": 18,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -29,8 +29,8 @@
      "permalink": "https://www.instagram.com/p/DggH4odiem7/",
      "first_line": "[여행] 주말 겨울비, 중부는 토 밤~일 새벽 최강 · 웰리힐리파크 4일 개장 · 부산 광복로 트리축제 1월 31일까지 · 엔화 100엔당 82",
      "metrics": {
-      "views": 0,
-      "reach": 0,
+      "views": 12,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -45,8 +45,8 @@
      "permalink": "https://www.instagram.com/p/Dgd6sSrjZEO/",
      "first_line": "[🍜 푸드] 롯데리아×무신사 버거 2주 50만 개 · 성수 초콜릿 와퍼 하루 100개 · 반얀트리 딸기뷔페 4일부터",
      "metrics": {
-      "views": 7,
-      "reach": 4,
+      "views": 13,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -61,7 +61,7 @@
      "permalink": "https://www.instagram.com/p/Dgdd5SXCT5p/",
      "first_line": "[주말 액티비티] 부산 크리스마스 빌리지 올해부터 예매 입장 · 대구크리스마스페어 4~6일 · 이마트 한우 등심 100g 7,690원 — 12월",
      "metrics": {
-      "views": 7,
+      "views": 9,
       "reach": 4,
       "likes": 0,
       "comments": 0,
@@ -93,8 +93,8 @@
      "permalink": "https://www.instagram.com/p/Dga70pun5Yx/",
      "first_line": "[문화] 이창동 〈가능한 사랑〉 고담 어워즈 2관왕 · 〈돈 카를로스〉 12/3~6 예술의전당 · 모란디 원작 80여 점 여의도 — 12월 2일",
      "metrics": {
-      "views": 11,
-      "reach": 4,
+      "views": 15,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -537,7 +537,7 @@
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-04T02:11:53.501466Z",
+   "checked_at": "2026-12-05T09:23:25.882507Z",
    "media": [
     {
      "id": "18159099655528996",
@@ -863,16 +863,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 124,
+      "views": 125,
       "reach": 109,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2098,
-      "ig_reels_video_view_total_time": 237154,
-      "reels_skip_rate": 87.4
+      "ig_reels_avg_watch_time": 2104,
+      "ig_reels_video_view_total_time": 239959,
+      "reels_skip_rate": 87.5
      }
     },
     {
