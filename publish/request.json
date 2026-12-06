@@ -2,12 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-06_science-brief",
-   "caption": "captions/2026-12-06_science.txt",
+   "media": "cards/2026-12/2026-12-07_ai-brief",
+   "caption": "captions/2026-12-07_ai.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/6 일 06:00 우주·과학(가이아 DR4) 캐러셀 7장. 카드 2단계: 메인 3회 PASS, 과학 3회 PASS. 실물 JPG: 카드4 AI 그림 구도 반복 FAIL → 삭제·재굽기 후 PASS, 캡션 장 번호 수정 PASS. 릴스는 evening(21:07)."
+ "note": "12/7 월 06:00 AI·테크 캐러셀 7장(AI 그림 5장). 카드 2단계: 메인 2회 PASS, AI 3회(카드2 막대는 3회 FAIL로 삭제). 실물 JPG·캡션 PASS(캡션 2,650억 표현 정리). 릴스는 evening(21:07)."
 }
