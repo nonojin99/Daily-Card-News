@@ -3826,5 +3826,22 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18200756236459984": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-05T21:03:11+0000",
+  "snapshot_utc": "2026-12-06T23:15:07Z",
+  "age_h": 26.2,
+  "first_line": "[우주·과학] 별 20억 개 지도 속에서 — 가이아 4차 데이터가 찾은 '잠자는 블랙홀' 26개, 가장 가까운 건 650광년 🔭",
+  "metrics": {
+   "views": 14,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
