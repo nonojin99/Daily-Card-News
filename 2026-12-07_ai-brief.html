@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="AI 브리프 — 2026.12.07">
+<meta property="og:description" content="오픈AI·앤트로픽이 찾은 암호 약점과 양자내성암호 전환 · TSMC 애리조나 1,000억 달러 추가 투자 · 아마존 첫 오픈웨이트 모델 에르고 · 인스타그램 사실적 AI 이미지 표시 · 딥엑스 200만불 수출의 탑">
+<meta property="og:type" content="article">
+<title>AI Brief — 2026.12.07</title>
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#2a6b7c; --accent-soft:#e9f0f2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  /* ── 오디오 (2026-10-11 도입) — 낭독 원고는 <details>, 재생기는 Actions 가 삽입. JS 없음 ── */
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+</head>
+<body><div class="wrap">
+  <header>
+    <div class="kicker">AI Brief · AI·테크 서브</div>
+    <h1>오픈AI·앤트로픽이 지금 쓰는 암호의 약점을 찾았고, 세계는 새 암호로 이사를 서두른다 — TSMC는 애리조나에 1,000억 달러를 더 붓는다</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 7일 월요일</span>
+      <span class="count">5 Picks · AI·테크</span>
+    </div>
+    <p class="lede">오픈AI와 앤트로픽이 지금 쓰는 일부 암호 체계의 수학적 약점을 찾았다고 밝혔습니다. 당장 위협은 아니라지만 미국 국가안보국은 양자내성암호 전환을 앞당기라고 권고했습니다. TSMC는 애리조나에 1,000억 달러를 더 투자하고, 아마존은 첫 오픈웨이트 모델 '에르고'를 내놨습니다. 인스타그램은 표시 없는 사실적 AI 이미지를 추천에서 빼고, 국내 NPU 기업 딥엑스는 중국 의존을 줄이며 '200만불 수출의 탑'을 받았습니다.</p>
+  </header>
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 7일 월요일, AI 브리프입니다. 지난 한 주 쌓인 테크 소식 다섯 가지를 전해 드립니다.</p>
+    <p>오픈AI와 앤트로픽이 찾은 것은 미래의 암호가 아니라 지금 쓰는 암호의 약점이었습니다. 오픈AI와 앤트로픽은 연구진이 일부 암호 체계의 기반 수학에서 약점을 찾았다고 밝혔습니다. 두 회사는 당장 위협은 아니라며 발견 방법과 시점은 공개하지 않았습니다. 미국 국가안보국은 12월 2일, 지금 수집해 두었다가 나중에 해독하는 공격을 막기 위해 양자내성암호 전환을 앞당기라고 권고했습니다. 클라우드플레어는 목표를 2029년에서 2027년으로 당겼습니다.</p>
+    <p>TSMC가 미국 애리조나에 1,000억 달러를 더 투자합니다. 4일 피닉스 착공식에서 웨이 최고경영자가 발표했습니다. 애리조나 투자는 2020년 120억 달러에서 2,650억 달러로 커졌고, 트럼프 대통령은 총액을 3,650억 달러로 말했습니다. 알자지라에 따르면 1공장 한 곳이 한 해 약 17억 갤런의 물을 쓰는데, 피닉스는 가뭄 경보 상태입니다.</p>
+    <p>아마존이 처음으로 직접 만든 오픈웨이트 모델 '에르고'를 공개했습니다. 매개변수는 1조 1,000억 개이고, 누구나 내려받아 고치고 상업적으로 쓸 수 있습니다. 아마존 칩에서 초당 400토큰 넘게, 터보 모드에서는 초당 약 2,200토큰을 냅니다. 아마존은 기업이 보내는 프롬프트와 데이터를 남에게 넘기지 않아도 된다는 점을 내세웠습니다.</p>
+    <p>인스타그램이 실제 사진으로 착각할 만한 AI 이미지에 표시가 없으면 새 이용자 추천에서 뺍니다. 반복하면 계정 전체가 추천에서 빠집니다. 만화나 디지털아트처럼 그림체가 뚜렷한 것은 대상이 아니고, 표시를 붙였다고 도달이 줄지는 않는다고 했습니다.</p>
+    <p>마지막으로, 국내 AI 반도체 기업 딥엑스가 무역의 날에 '200만불 수출의 탑'을 받았습니다. 수출액은 약 233만 달러로 1년 전 약 39만 달러에서 크게 늘었고, 중국과 홍콩 비중은 79.6퍼센트에서 45.4퍼센트로 줄었습니다.</p>
+    <p>지금까지 12월 7일 AI 브리프였습니다. 자세한 내용과 출처는 카드뉴스에서 확인하세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Security — 암호</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">鍵</span>
+    <div class="card-top"><span class="topic">NSA 권고</span></div>
+    <h2>오픈AI·앤트로픽 "지금 쓰는 일부 암호의 수학에서 약점 찾았다" — 당장 위협은 아니라지만 NSA는 양자내성암호 전환 앞당기라 권고</h2>
+    <div class="summary">
+      <p>오픈AI와 앤트로픽은 각자 연구진이 현행 일부 암호 체계의 약점을 찾았다고 밝혔다. 약점은 기반 수학에 있으며 늘 존재해 왔다는 설명이다. 두 회사는 연구 결과 접근을 제한하고 최상위 모델 보안을 강화했으며, 발견 방법과 시점은 공개하지 않았다. 당장의 위협은 아니라고 했다(테크크런치).</p>
+      <p>미국 국가안보국(NSA)은 12월 2일 첨단 AI 기업들이 현행 일부 암호 체계에 영향을 주는 연구 결과를 정부에 알렸다며, 공격자가 지금 수집해 두었다가 나중에 해독할 수 있다는 이유로 <strong>양자내성암호(PQC)</strong> 전환을 즉시 앞당기라고 권고했다. NIST가 표준화한 PQC는 다른 수학 원리를 써서 이번 약점의 영향을 받지 않는다(지디넷코리아). 전환 목표는 미국·영국 2031년 초, EU 고위험 시스템 2030년 말이고, 클라우드플레어는 2029년에서 2027년으로 앞당겼다. 영국 인터넷 트래픽의 약 70%는 이미 양자내성 보호를 받고 있다(AP).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">발견</span><span>오픈AI·앤트로픽 · 기반 수학의 약점 · 방법·시점 비공개</span></li>
+      <li><span class="k">NSA</span><span>12월 2일 · PQC 전환 즉시 앞당기라 권고 · '지금 수집, 나중 해독' 우려</span></li>
+      <li><span class="k">PQC</span><span>NIST 표준 · 다른 수학 원리라 영향 없음</span></li>
+      <li><span class="k">전환 목표</span><span>클라우드플레어 2029년 → 2027년 · EU 고위험 2030년 말 · 미국·영국 2031년 초</span></li>
+      <li><span class="k">영국</span><span>인터넷 트래픽 약 70% 이미 양자내성 보호</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>흔들린 것은 양자컴퓨터에 대비한 '새 암호'가 아니라 지금 쓰는 암호 쪽이다. 그래서 대책도 새 암호를 버리는 게 아니라 새 암호로 이사를 서두르는 것이다. 당장 뚫리지 않아도 지금 오가는 데이터를 모아 뒀다가 나중에 풀 수 있다는 점이 시간표를 당기는 이유다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch — 두 회사 설명</a>  <a class="source" href="https://zdnet.co.kr/view/?no=20261206092005">지디넷코리아 — NSA 권고·PQC</a>  <a class="source" href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount">AP(NY1 게재) — 전환 목표</a>
+    <span class="ref-note">테크크런치(12/5 12:22 PST)·지디넷코리아(12/6 09:29)·AP(12/3 12:27 ET) · '당장 위협 아님'은 세 매체 일치 · PQC 영향 없음은 테크크런치·지디넷코리아 · 전환 목표 시점·70%는 AP 단일 · 공동성명 서명사 수는 매체별 표기 불일치로 뺌 · 앤트로픽의 별도 격자암호 연구와는 무관(지디넷코리아) (확인 2026-12-07)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">AI 기업이 찾은 암호 약점,<br>새 암호로 이사 서둘러</p>
+      <p class="cn-s">오픈AI·앤트로픽이 지금 쓰는 일부 암호의 수학적 약점을 찾았어요. 당장 위협은 아니지만 NSA는 양자내성암호로 서둘러 옮기라고 권고했어요.</p>
+      <p class="cn-steps">2027년 클라우드플레어|2030년 EU 고위험 시스템|2031년 미국·영국</p>
+      <p class="cn-note">전환 목표 · EU 2030년 말, 미·영 2031년 초 / 영국 트래픽 약 70%는 이미 양자내성 보호</p>
+      <p class="cn-img">An old brass padlock resting on a glowing geometric lattice grid, a thin hairline crack running across the padlock body, a second sleek new padlock waiting beside it on the lattice, dark blue background, calm conceptual illustration, no text, no letters, no numbers, no logos, no people</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Chip — 파운드리</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">廠</span>
+    <div class="card-top"><span class="topic">애리조나 피닉스</span></div>
+    <h2>TSMC, 애리조나에 1,000억 달러 추가 투자 — 2020년 120억 달러로 시작한 투자가 2,650억 달러로, 물 부족은 숙제</h2>
+    <div class="summary">
+      <p>TSMC C.C. 웨이 최고경영자가 4일 미국 애리조나주 피닉스 착공식에서 <strong>1,000억 달러</strong> 추가 투자를 발표했다(테크크런치·알자지라). TSMC에 따르면 애리조나 투자는 2020년 120억 달러에서 2,650억 달러로 커졌다(테크크런치). 트럼프 대통령은 애리조나 투자 총액을 3,650억 달러라고 말했다(알자지라).</p>
+      <p>회사 임원은 건설 일자리 4만 개를, 웨이 CEO는 TSMC 직접 고용 1만 8,000명을 내세웠다. 애리조나 1공장은 한 해 약 17억 갤런의 물을 쓰는데, 피닉스는 가뭄 경보 상태다(알자지라). 착공식에는 애플 팀 쿡, AMD 리사 수 등이 참석했고 엔비디아 젠슨 황은 오지 않았다(테크크런치·알자지라).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">발표</span><span>4일 피닉스 착공식 · 1,000억 달러 추가</span></li>
+      <li><span class="k">투자 규모</span><span>2020년 120억 → 2,650억 달러(TSMC) · 3,650억 달러(트럼프 발언)</span></li>
+      <li><span class="k">고용</span><span>건설 일자리 4만 개 · 직접 고용 1만 8,000명</span></li>
+      <li><span class="k">물</span><span>1공장 연간 약 17억 갤런 · 피닉스 가뭄 경보</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>칩 공장 확장의 병목은 돈만이 아니다. 공장 한 곳이 한 해 17억 갤런의 물을 쓰는데 그 땅은 가뭄 경보 중인 사막이다. 3,650억 달러라는 숫자도 TSMC 발표가 아니라 대통령 발언이라는 점을 나눠 읽어야 한다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">TechCrunch — 추가 투자·투자 규모</a>  <a class="source" href="https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus">Al Jazeera — 트럼프 발언·고용·물</a>
+    <span class="ref-note">테크크런치(12/4 14:07 PST)·알자지라(12/4) · 1,000억 달러 추가·2,650억 달러 두 매체 일치 · 3,650억 달러는 트럼프 발언(알자지라) · 고용·물 사용량은 알자지라 단일 · 공장 수는 기사 표현이 모호해 뺌 (확인 2026-12-07)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">TSMC 애리조나 투자<br>1,000억 달러 더 붓는다</p>
+      <p class="cn-s">TSMC가 애리조나에 1,000억 달러를 더 투자해요. 2020년 120억 달러로 시작한 투자가 커졌는데, 공장 한 곳이 한 해 약 17억 갤런의 물을 써요.</p>
+      <p class="cn-num">17억 갤런|애리조나 1공장 한 해 물 사용량</p>
+      <p class="cn-note">피닉스는 가뭄 경보 중 / 2020년 첫 투자 120억 달러</p>
+      <p class="cn-img">A vast desert construction site at sunset with tall cranes and steel frames of a large clean factory rising from red sand, a dry cracked riverbed in the foreground, calm editorial illustration, no people, no text, no letters, no numbers, no logos, no signs</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Model — 오픈웨이트</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">開</span>
+    <div class="card-top"><span class="topic">AWS 리인벤트</span></div>
+    <h2>아마존, 첫 자체 오픈웨이트 모델 '에르고' 공개 — 매개변수 1.1조 개, 내세운 건 성능보다 "프롬프트를 남에게 넘기지 않는다"</h2>
+    <div class="summary">
+      <p>아마존이 1일 AWS re:Invent에서 직접 개발한 첫 오픈웨이트 모델 '에르고(Ergo)'를 공개했다. 매개변수는 <strong>1.1조 개</strong>로, 에이전트처럼 긴 작업에 맞췄고, 코딩 작업에 우선 맞춰져 있다(테크크런치). 토큰당 활성 매개변수는 550억 개이고, 무료로 내려받아 고치고 상업적으로 쓸 수 있다(아나돌루). 베드록 가격은 입력 100만 토큰당 1달러, 출력 3달러다(아나돌루).</p>
+      <p>베드록·트레이니엄3에서 초당 400토큰 넘게, 제한 프리뷰인 터보 모드에서는 초당 약 2,200토큰을 낸다(테크크런치·아나돌루). 아마존은 기업이 모델에 보내는 프롬프트와 데이터('컨텍스트 배출')를 폐쇄형 모델 회사에 넘기지 않아도 된다는 점을 내세웠다(테크크런치). 국내 기업 노타는 100만 토큰 문맥 등 특정 조건의 자체 테스트에서 에르고 구동에 필요한 엔비디아 B200을 8장에서 4장으로 줄였다고 밝혔다(지디넷코리아).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">규모</span><span>매개변수 1.1조 개 · 토큰당 활성 550억 개</span></li>
+      <li><span class="k">속도</span><span>초당 400토큰 이상 · 터보 모드 약 2,200토큰(제한 프리뷰)</span></li>
+      <li><span class="k">가격</span><span>베드록 입력 100만 토큰당 1달러 · 출력 3달러</span></li>
+      <li><span class="k">조건</span><span>무료 내려받기·수정·상업 사용 가능(이용정책 적용)</span></li>
+      <li><span class="k">노타</span><span>B200 8장 → 4장(회사 자체 테스트)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>'오픈'이어도 1.1조 개 매개변수 모델을 돌리려면 B200 같은 고성능 GPU 여러 장이 필요하다. 아마존이 판 것은 공짜 모델보다 '우리 데이터는 우리 안에 둔다'는 안심이다. 국내 스타트업이 자체 테스트 조건(100만 토큰 문맥 등)에서 GPU를 절반으로 줄였다고 바로 내놓을 수 있었던 것도 가중치가 공개됐기 때문이다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch — 공개·속도·배경</a>  <a class="source" href="https://aa.com.tr/en/americas/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip/4144559">Anadolu — 활성 매개변수·가격</a>  <a class="source" href="https://zdnet.co.kr/view/?no=20261204151805">지디넷코리아 — 노타 테스트</a>
+    <span class="ref-note">테크크런치(12/1 09:45 PST)·아나돌루(12/1)·지디넷코리아(12/4 15:18) · 1.1조·400·2,200 두 매체 일치 · 활성 매개변수·가격은 아나돌루 단일 · 노타 수치는 회사 자체 테스트(지디넷코리아 단일) (확인 2026-12-07)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">아마존 첫 오픈웨이트<br>'에르고' 공개</p>
+      <p class="cn-s">누구나 내려받아 고치고 상업적으로 쓸 수 있는 아마존의 첫 오픈웨이트 모델이에요. 매개변수는 1.1조 개, 터보 모드에선 초당 약 2,200토큰을 내요.</p>
+      <p class="cn-vs">표준|터보 모드 / 초당 토큰:400:2,200</p>
+      <p class="cn-note">표준은 초당 400토큰 이상 / 터보는 제한 프리뷰</p>
+      <p class="cn-img">Rows of plain dark server racks inside a private walled room with a sturdy closed door, a softly glowing transparent cube resting on a table in the middle of the room, all light staying inside the room, nothing leaving through the door, calm conceptual illustration, no people, no text, no letters, no numbers, no logos</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Platform — AI 표시</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">標</span>
+    <div class="card-top"><span class="topic">메타 · 2일 발표</span></div>
+    <h2>인스타그램, '사진 같은' AI 이미지에 표시 없으면 추천에서 뺀다 — 반복하면 계정 전체 제외, 만화풍은 대상 아냐</h2>
+    <div class="summary">
+      <p>인스타그램이 2일 실제 사진으로 착각할 만한 AI 이미지를 AI 표시 대상에 넣었다. 기존에는 영상·음성이 대상이었다(TNW). 표시 없는 사실적 AI 게시물은 새 이용자 <strong>추천에서 빠지고</strong>, 반복하면 프로필 전체가 추천 대상에서 빠진다. 표시 자체는 도달에 영향이 없다고 했다(테크크런치·TNW).</p>
+      <p>만화·디지털아트처럼 그림체가 뚜렷한 것과 가벼운 AI 편집은 대상이 아니다(테크크런치·TNW). 게시 전 파일 속 AI 신호(C2PA·IPTC 메타데이터)를 감지하면 알림을 띄우고, 인스타그램 카메라로 찍었다고 확인된 사진·영상에는 '카메라로 촬영' 표시를 새로 붙인다(TNW). 페이스북은 'AI creator' 표시를 'AI-generated Page'로 바꾼다(테크크런치·TNW).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">대상</span><span>실제 사진으로 착각할 만한 AI 이미지(기존 영상·음성에 추가)</span></li>
+      <li><span class="k">불이익</span><span>미표시 → 새 이용자 추천 제외 · 반복 → 계정 전체 제외</span></li>
+      <li><span class="k">제외</span><span>만화·디지털아트 · 가벼운 AI 편집</span></li>
+      <li><span class="k">새 표시</span><span>게시 전 AI 신호 알림 · '카메라로 촬영' 표시</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>불이익은 표시를 붙여서가 아니라 붙이지 않아서 생긴다. 기준도 'AI로 만들었나'가 아니라 '진짜 사진으로 착각할 만한가'다. 다만 감지가 파일 속 메타데이터에 기대기 때문에 신호가 지워진 이미지는 놓칠 수 있다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">TechCrunch — 규칙·불이익</a>  <a class="source" href="https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations">TNW — 대상 확대·새 표시</a>
+    <span class="ref-note">테크크런치(12/2 08:00 PST)·TNW(12/2 16:21 GMT) · 추천 제외·계정 제외·만화풍 제외 두 매체 일치 · 기존 대상·C2PA 알림·'카메라로 촬영'은 TNW 기준 · 시행은 TNW '발표일부터 순차 적용' (확인 2026-12-07)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">'사진 같은' AI 이미지,<br>표시 없으면 추천 제외</p>
+      <p class="cn-s">인스타그램이 진짜 사진으로 착각할 만한 AI 이미지에 표시를 요구해요. 안 붙이면 추천에서 빠지고, 만화풍은 대상이 아니에요.</p>
+      <p class="cn-steps" data-now="2">게시 전 알림|미표시 추천 제외|반복 땐 계정 제외</p>
+      <p class="cn-note">표시를 붙여도 도달은 그대로 / 만화·디지털아트는 대상 아님</p>
+      <p class="cn-img">Two empty wooden picture frames hanging side by side on a pale wall, one filled with soft film grain texture, the other filled with a fine glowing pixel grid, a small blank paper tag hanging from the corner of the pixel frame, calm conceptual illustration, no people, no text, no letters, no numbers, no logos, no phone screens</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Korea — AI 반도체</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">輸</span>
+    <div class="card-top"><span class="topic">무역의 날 · 코엑스</span></div>
+    <h2>딥엑스, 국내 NPU 기업 첫 '200만불 수출의 탑' — 중국·홍콩 비중 79.6%에서 45.4%로 줄이며 수출처 넓혀</h2>
+    <div class="summary">
+      <p>AI 반도체(NPU) 기업 딥엑스가 4일 서울 코엑스 제63회 무역의 날 기념식에서 '200만불 수출의 탑'을 받았다. 지디넷코리아는 국내 NPU 기업 최초, 헤럴드경제는 독자 AI 기술을 가진 국내 스타트업 최초라고 전했다. 집계 기간(지난해 7월~올해 6월) 수출액은 약 <strong>233만 달러</strong>로 직전 1년 약 39만 달러의 약 6배로 늘었다(두 매체 '500% 이상' 표기, 지디넷코리아·헤럴드경제).</p>
+      <p>수출국 비중은 중국·홍콩이 79.6%에서 45.4%로 줄었고 미국 19.0%, 벨기에 15.9%, 싱가포르 8.7%다. 10월 14일 기준 누적 수주는 10여 개국 88건, 약 1,330만 달러다(지디넷코리아·헤럴드경제). 1세대 칩 DX-M1은 지난해 8월부터 삼성 파운드리 5나노 공정으로 양산 중이고, 2나노 기반 DX-M2는 내년 고객 평가와 초기 양산에 나설 계획이다(지디넷코리아).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">수출액</span><span>약 39만 → 약 233만 달러 · 약 6배 (지난해 7월~올해 6월)</span></li>
+      <li><span class="k">수출국</span><span>중국·홍콩 79.6% → 45.4% · 미국 19.0% · 벨기에 15.9% · 싱가포르 8.7%</span></li>
+      <li><span class="k">누적 수주</span><span>88건 · 약 1,330만 달러(10월 14일 기준)</span></li>
+      <li><span class="k">칩</span><span>DX-M1 삼성 5나노 양산 중 · DX-M2(2나노) 내년 초기 양산 계획</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>금액만 보면 '200만불'급으로 작다. 눈여겨볼 것은 중국·홍콩 비중이 80% 가까이에서 절반 아래로 내려왔다는 점이다. 미국·유럽·동남아로 수출처를 넓힌 것이 성장의 질을 보여 준다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261204145704">지디넷코리아 — 수상·수출·칩</a>  <a class="source" href="https://biz.heraldcorp.com/article/10959739">헤럴드경제 — 교차 확인</a>
+    <span class="ref-note">지디넷코리아(12/4 15:24)·헤럴드경제(12/4 18:16) · 수출액·비중·누적 수주 두 매체 일치 · '최초'의 범위는 매체별 표현이 달라 둘 다 적음(회사 설명 기준) · DX-M1·DX-M2 두 매체 일치 (확인 2026-12-07)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">딥엑스, NPU 기업 첫<br>'200만불 수출의 탑'</p>
+      <p class="cn-s">국내 AI 반도체 기업 딥엑스의 수출이 1년 새 약 39만 달러에서 233만 달러로 늘었어요. 중국·홍콩 비중은 절반 아래로 내려왔어요.</p>
+      <p class="cn-vs" data-unit="%">1년 전|올해 / 중·홍 비중:79.6:45.4</p>
+      <p class="cn-note">미국 19.0% · 벨기에 15.9% / 지난해 7월~올해 6월</p>
+      <p class="cn-img">A single small square chip resting on a dark circuit board, faint light traces spreading outward from it toward several distant glowing points across a dim textured background, calm conceptual illustration, no text, no letters, no numbers, no logos, no flags, no people</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 11/30 AI 브리프 이후 한 주를 보안·반도체·모델·플랫폼·국내 AI 산업으로 고르게 골랐습니다. 유튜브 '완전 AI' 음악 구독 수익 배분 제외(뉴스 매체 단일 출처·플랫폼 규칙 주제 겹침), 오픈AI-아폴로 리서치 평가 범위 공방(단일 출처·기간 엇갈림), 삼성전자 모덱서스 인수(공식 발표 전), 국산 AI 앱 이용자 감소(한 달 지난 수치), 퍼플렉서티 AI 해커 방어(단일·보안 겹침), 인텔 EMIB-T(반도체 겹침), 젠슨 황·오픈AI 매출(메인과 겹침)은 제외했습니다.<br>
+    📊 도표(대체 그림 포함): 1번 전환 목표 단계, 2번 물 사용량 큰 숫자(투자 규모 막대는 3회 검토 FAIL로 뺌), 3번 표준·터보 속도 맞대결, 4번 추천 제외 단계, 5번 중국·홍콩 비중 맞대결을 카드에 그렸습니다. 본문 인라인 도표는 카드 그림과 같은 값을 반복하게 돼 생략했습니다.<br>
+    모든 수치는 보도·회사 발표 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-07 ai-brief
+         [추적 중인 스토리 현재 상태]
+         AI 발견 암호 약점: 오픈AI·앤트로픽 '기반 수학의 약점, 당장 위협 아님' · NSA 12/2 PQC 전환 가속 권고 · 클라우드플레어 2027 · EU 2030 말 · 미·영 2031 초. → 세부 공개·전환 일정.
+         TSMC 애리조나: 12/4 1,000억 달러 추가(누적 2,650억, 트럼프 3,650억 발언) · 물 사용 쟁점.
+         아마존 에르고: 12/1 공개 · 1.1조 · 노타 B200 8→4(자체 테스트).
+         인스타그램 AI 표시: 12/2 사실적 AI 이미지 추가 · 미표시 추천 제외.
+         딥엑스: 200만불 수출의 탑 · DX-M2 내년 초기 양산 계획.
+         [기존 추적 — 새 전개 미반영] 엔비디아 동남아 출하 · 캐릭터AI 경매 결과 · 뉴욕 AI 장난감(2027년 2월 시행) · 1Password.
+         [오늘 다룬 항목] ①AI 발견 암호 약점·PQC ②TSMC 애리조나 ③아마존 에르고 ④인스타그램 AI 표시 ⑤딥엑스 수출의 탑
+         [제외한 항목] 유튜브 완전 AI 음악(단일·주제 겹침) · 오픈AI-아폴로 공방(단일) · 삼성 모덱서스(발표 전) · 국산 AI 앱(옛 수치) · 퍼플렉서티(단일) · 인텔 EMIB-T · 젠슨 황·오픈AI 매출(메인 겹침) · 오픈AI Dots · AWS 클로드 온프레미스
+         [이미지 시도] AI 그림 cn-img 5장(1~5번, 대체 그림 함께 — 5번은 카드 2단계 지적으로 추가) · 라이선스 분명한 실제 사진 없음
+         [검토 수정] fact-checker FAIL 7 수정 — 'AI가 찾았다'→'오픈AI·앤트로픽/AI 기업이 찾았다', 카드1 ref-note 귀속, 카드3 insight 데이터센터 표현·코딩 표현·cn-img 장면(데이터 유출로 읽힐 위험), 카드5 cn-img 추가·insight 수출통제 맥락 삭제. 카드 2단계 1회차 FAIL 4(3·4·5번 글자 겹침·넘침, 5번 AI 미시도) · 2회차 FAIL 1(3번 값 넘침) 수정 · 3회차 FAIL 1(2번 막대 이름 '기존 투자 계획'이 본문 '2,650억 달러로 커졌다'와 어긋남 — TechCrunch 는 추가분 포함 여부 불명, 알자지라는 추가 전 금액으로 씀) → 규칙대로 2번 막대 재료 삭제, 대체 그림은 값이 분명한 물 사용량 큰 숫자로. 출처 장 @hannun.sports 문구는 app/cards.html 템플릿(사용자 확인 필요).
+         [reel-opening: 읽는정보] 카드 1~3 이 단계·막대·맞대결 카드
+         [reel-scores] 코너 릴스 = 짧은판(카드 1~3). 깊게 파는 릴스는 deep-reel 수습 중이라 무인 루틴에서 만들지 않음.
+         [리서치 도구] mcp__Firecrawl__* 호출 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
