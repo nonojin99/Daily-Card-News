@@ -1,11 +1,27 @@
 {
- "collected_kst": "2026-12-05 18:23",
+ "collected_kst": "2026-12-06 18:04",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-05T09:23:15.858305Z",
+   "checked_at": "2026-12-06T09:03:58.829970Z",
    "media": [
+    {
+     "id": "18200756236459984",
+     "type": "FEED",
+     "timestamp": "2026-12-05T21:03:11+0000",
+     "permalink": "https://www.instagram.com/p/DglMzqzIBpQ/",
+     "first_line": "[우주·과학] 별 20억 개 지도 속에서 — 가이아 4차 데이터가 찾은 '잠자는 블랙홀' 26개, 가장 가까운 건 650광년 🔭",
+     "metrics": {
+      "views": 9,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18143317360722971",
      "type": "FEED",
@@ -29,7 +45,7 @@
      "permalink": "https://www.instagram.com/p/DggH4odiem7/",
      "first_line": "[여행] 주말 겨울비, 중부는 토 밤~일 새벽 최강 · 웰리힐리파크 4일 개장 · 부산 광복로 트리축제 1월 31일까지 · 엔화 100엔당 82",
      "metrics": {
-      "views": 12,
+      "views": 15,
       "reach": 6,
       "likes": 0,
       "comments": 0,
@@ -45,7 +61,7 @@
      "permalink": "https://www.instagram.com/p/Dgd6sSrjZEO/",
      "first_line": "[🍜 푸드] 롯데리아×무신사 버거 2주 50만 개 · 성수 초콜릿 와퍼 하루 100개 · 반얀트리 딸기뷔페 4일부터",
      "metrics": {
-      "views": 13,
+      "views": 15,
       "reach": 6,
       "likes": 0,
       "comments": 0,
@@ -61,8 +77,8 @@
      "permalink": "https://www.instagram.com/p/Dgdd5SXCT5p/",
      "first_line": "[주말 액티비티] 부산 크리스마스 빌리지 올해부터 예매 입장 · 대구크리스마스페어 4~6일 · 이마트 한우 등심 100g 7,690원 — 12월",
      "metrics": {
-      "views": 9,
-      "reach": 4,
+      "views": 10,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -511,33 +527,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18120198857095835",
-     "type": "FEED",
-     "timestamp": "2026-11-18T21:09:36+0000",
-     "permalink": "https://www.instagram.com/p/Df5cAjtiUR8/",
-     "first_line": "[주말 액티비티] 잠실 크리스마스 마켓 1/3까지 · 놀이공원 수험생 할인 · 묵호항 토요일 드론쇼 — 11월 19일 액티비티 브리프 6장",
-     "metrics": {
-      "views": 10,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 120
+   "posts": 122
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-05T09:23:25.882507Z",
+   "checked_at": "2026-12-06T09:04:08.934771Z",
    "media": [
     {
      "id": "18159099655528996",
