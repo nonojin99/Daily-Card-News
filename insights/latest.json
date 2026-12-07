@@ -1,11 +1,49 @@
 {
- "collected_kst": "2026-12-06 18:04",
+ "collected_kst": "2026-12-07 19:06",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-06T09:03:58.829970Z",
+   "checked_at": "2026-12-07T10:06:02.482598Z",
    "media": [
+    {
+     "id": "18106116569637319",
+     "type": "FEED",
+     "timestamp": "2026-12-06T20:58:16+0000",
+     "permalink": "https://www.instagram.com/p/DgnxBc8G6xr/",
+     "first_line": "[AI·테크] 오픈AI·앤트로픽이 찾은 암호 약점, 클라우드플레어 양자내성암호 전환 2027년으로 · TSMC 애리조나 1,000억 달러 추가 ",
+     "metrics": {
+      "views": 9,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18114823502625556",
+     "type": "REELS",
+     "timestamp": "2026-12-06T20:24:45+0000",
+     "permalink": "https://www.instagram.com/reel/DgntJvYh5Vd/",
+     "first_line": "[우주·과학] 빛을 내지 않는 블랙홀을 별의 흔들림으로 찾았다 — 가이아 4차 데이터의 '잠자는 블랙홀' 26개",
+     "tag": "우주·과학",
+     "variant": "short",
+     "opening": "motion",
+     "metrics": {
+      "views": 130,
+      "reach": 113,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3685,
+      "ig_reels_video_view_total_time": 420138,
+      "reels_skip_rate": 54.4
+     }
+    },
     {
      "id": "18200756236459984",
      "type": "FEED",
@@ -13,7 +51,7 @@
      "permalink": "https://www.instagram.com/p/DglMzqzIBpQ/",
      "first_line": "[우주·과학] 별 20억 개 지도 속에서 — 가이아 4차 데이터가 찾은 '잠자는 블랙홀' 26개, 가장 가까운 건 650광년 🔭",
      "metrics": {
-      "views": 9,
+      "views": 14,
       "reach": 4,
       "likes": 0,
       "comments": 0,
@@ -495,49 +533,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18015328481766802",
-     "type": "FEED",
-     "timestamp": "2026-11-19T21:12:33+0000",
-     "permalink": "https://www.instagram.com/p/Df8BKRfmyHU/",
-     "first_line": "[여행] 포항 영일대 21일(토) 밤 국제불꽃쇼 · 주말 서울 아침 영하 5도 · 12월 국제선 유류할증료 27→25단계 — 11월 20일 여행",
-     "metrics": {
-      "views": 15,
-      "reach": 3,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18036469391884237",
-     "type": "FEED",
-     "timestamp": "2026-11-19T11:07:46+0000",
-     "permalink": "https://www.instagram.com/p/Df678wOEd0q/",
-     "first_line": "[🍜 푸드] 광화문 빵 축제 줄 700m · 수험생 샤브 1만 3,900원 · 도미노 포장 반값",
-     "metrics": {
-      "views": 13,
-      "reach": 3,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 122
+   "posts": 125
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-06T09:04:08.934771Z",
+   "checked_at": "2026-12-07T10:06:17.563752Z",
    "media": [
     {
      "id": "18159099655528996",
