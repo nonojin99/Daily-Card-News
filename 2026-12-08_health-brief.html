@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="헬스 브리프 — 2026.12.08">
+<meta property="og:description" content="독감 48주 외래 48.2명·입원 1,356명 · 비대면진료 12월 24일 시행, 세부 기준은 심사 중 · 장기요양 재택자립훈련 시범사업 · 아스피린 복용 중단 연구 · 약물 환자안전사고 절반">
+<meta property="og:type" content="article">
+<title>Health Brief — 2026.12.08</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+KR:wght@600;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#b5485a; --accent-soft:#f8eaed;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  /* ── 오디오 (2026-10-11 도입) — 낭독 원고는 <details>, 재생기는 Actions 가 삽입. JS 없음 ── */
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+  /* ── 서울 날씨 한 줄 (2026-10-11 도입) ── */
+  .weather{margin:14px 0 0;padding:9px 14px;border-radius:10px;background:var(--accent-soft);font-size:14px;color:var(--ink);line-height:1.6}
+  .weather .wx-note{display:inline-block;margin-left:6px;font-size:11.5px;color:var(--faint)}
+  .weather .wx-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>
+<body><div class="wrap">
+  <header>
+    <div class="kicker">Health Brief · 헬스 브리프</div>
+    <h1>독감 입원 1,356명 · 비대면진료 24일 시행 · 집으로 오는 재활 시범사업 · 아스피린 중단 연구 · 약물 안전사고</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 8일 화요일 · 헬스 브리프</span>
+      <span class="count">5 Picks · 감염병 1 · 제도 2 · 연구 1 · 의료안전 1</span>
+    </div>
+    <p class="lede">독감 표본 입원환자가 한 주 새 1,356명으로 늘었고, 외래 의사환자도 계속 늘고 있습니다. 비대면진료를 법으로 정한 개정 의료법은 12월 24일 시행되지만 세부 기준은 아직 심사 중입니다. 집으로 찾아오는 장기요양 재활 시범사업, 아스피린 복용 중단과 심혈관 위험 연구, 병원 환자안전사고의 절반을 차지한 약물 사고까지 이번 주 건강 소식을 모았습니다.</p>
+  </header>
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 8일 화요일, 헬스 브리프입니다.</p>
+    <p>독감 입원환자가 한 주 만에 38.7% 늘었습니다. 질병관리청 표본감시에서 11월 넷째 주 병원급 입원환자는 1,356명으로, 전주 978명보다 많았습니다. 의원 외래 환자도 1,000명당 48.2명으로 계속 늘었습니다. 의원 검체의 검출률은 32.8%로 조금 내려갔지만, 지표마다 세는 대상이 달라 한 수치만으로 유행이 꺾였다고 보기는 어렵습니다.</p>
+    <p>비대면진료를 법으로 정한 개정 의료법이 12월 24일 시행됩니다. 하지만 누가, 며칠 치까지 처방받을 수 있는지 정하는 하위법령은 아직 심사 중입니다. 초진 처방 7일 이내 같은 기준은 입법예고안이고, 확정된 것은 아닙니다.</p>
+    <p>장기요양 수급자의 집으로 물리치료사와 작업치료사가 찾아가는 재택자립훈련 시범사업이 7일 시작됐습니다. 재택의료센터 62곳이 참여하고, 120일 동안 한 달에 10번까지 받을 수 있습니다. 일반 수급자는 회당 1만 500원을 냅니다. 기관마다 시작일이 다를 수 있으니 먼저 문의하세요.</p>
+    <p>저용량 아스피린을 처방받은 심장질환자 4만 4,790명을 살핀 스웨덴 연구에서, 복용을 완전히 끊은 사람은 꾸준히 먹은 사람보다 심혈관 사건 위험이 46% 높았습니다. 관찰 연구라 인과관계를 보여 주지는 않습니다. 복용을 바꾸려면 먼저 의료진과 상의하세요.</p>
+    <p>한국보건사회연구원 보고서에 따르면 병원 환자안전사고 가운데 약물 관련 사고 비중이 2020년 31.1%에서 2024년 50.9%로 커졌습니다. 300병상 미만 병원의 약사 인력 기준은 2010년 이후 그대로입니다.</p>
+    <p>이상 헬스 브리프였습니다. 진단·처방이 아니며, 증상이 있으면 의료진과 상담하세요.</p>
+  </details>
+<div class="section-rule"><span class="label">감염병·제도 — 이번 주 확인할 것</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">疫</span>
+    <div class="card-top"><span class="topic">질병청 표본감시</span></div>
+    <h2>독감 입원 한 주 새 978명→1,356명 — 48주 의원 외래 1,000명당 48.2명, 의원 검출률은 37.7→32.8%로 내려</h2>
+    <div class="summary">
+      <p>질병관리청이 공개한 표본감시 주간소식지에 따르면 48주(11월 22~28일) 의원급 외래 1,000명당 인플루엔자 의사환자는 <strong>48.2명</strong>이었다(메디포뉴스 12월 7일·위키트리 12월 5일). 45주 28.9명, 46주 37.0명, 47주 41.1명에 이어 계속 늘었다. 병원급 표본 입원환자는 978명에서 <strong>1,356명</strong>으로 38.7% 늘었다. 주로 유행하는 바이러스는 A(H1N1)pdm09다.</p>
+      <p>의원급 검체의 인플루엔자 검출률은 37.7%에서 32.8%로 4.9%p 내려갔지만, 검사전문기관 검체에서는 18.4%에서 21.0%로 올랐다. 메디포뉴스는 지표마다 세는 대상이 달라 어느 하나만으로 유행이 꺾였다고 판단하기 어렵다고 짚었다. 지난주 브리프에 적은 47주 입원 970명은 이후 기사들에서 978명으로 나온다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">외래(의원)</span><span>1,000명당 45주 28.9 → 46주 37.0 → 47주 41.1 → 48주 48.2명</span></li>
+      <li><span class="k">입원(병원급)</span><span>47주 978명 → 48주 1,356명(+38.7%)</span></li>
+      <li><span class="k">검출률</span><span>의원급 37.7% → 32.8% · 검사전문기관 18.4% → 21.0%</span></li>
+      <li><span class="k">유행 바이러스</span><span>A(H1N1)pdm09</span></li>
+      <li><span class="k">주의</span><span>표본감시 수치 — 전국 전체 환자 수가 아님</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🩺 알고 보면 달라지는 것</span>
+      <p>외래 지표는 독감 증상으로 의원을 찾은 사람을, 검출률은 검사한 검체 가운데 바이러스가 나온 비율을 센다. 분모가 달라서 검출률이 한 주 내려갔다고 유행이 끝났다고 볼 수 없고, 같은 주에 입원은 오히려 크게 늘었다. 진단·처방이 아니며, 증상이 있으면 의료진과 상담하세요.</p>
+    </div>
+    <a class="source" href="https://www.medifonews.com/news/article.html?no=220085">메디포뉴스 12/7 — 48주 표본감시</a> <a class="source" href="https://www.wikitree.co.kr/articles/1180642">위키트리 12/5 — 48주 수치</a> <a class="source" href="https://www.betanews.net/article/view/beta202612040051">베타뉴스 12/4 — 47주 입원 978명</a>
+    <span class="ref-note">48.2명·1,356명·32.8%·21.0%는 메디포뉴스(12/7 16:55)·위키트리(12/5 17:26) 일치 · 45~47주 외래 추이는 메디포뉴스 · 38.7%·A(H1N1)pdm09는 위키트리 · 47주 978명은 베타뉴스(12/4)·메디포뉴스·위키트리 일치 — 12/1 헬스 브리프의 970명은 이후 수정된 값으로 보임 · 상급종합병원 47주 값은 매체별 141/135명으로 엇갈려 뺌 (확인 2026-12-08)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">독감 외래 환자,<br>48주에도 늘었어요</p>
+      <p class="cn-s">48주 의원 외래 독감 의심환자가 1,000명당 48.2명으로 늘었어요. 병원급 입원환자도 한 주 새 978명에서 1,356명이 됐어요.</p>
+      <p class="cn-bars" data-unit="명" data-hl="4">45주:28.9|46주:37.0|47주:41.1|48주:48.2</p>
+      <p class="cn-note">의원 외래 1,000명당 · 표본감시</p>
+      <p class="cn-img">A cozy bedroom corner in winter with a warm blanket folded on a bed, a glass of water and a box of tissues on a nightstand, soft window light with frost, flat illustration, no people, no medicine, no syringes, no text, no numbers, no logos</p>
+    </div>
+  </article>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">遠</span>
+    <div class="card-top"><span class="topic">보건복지부</span></div>
+    <h2>비대면진료 법제화 12월 24일 시행 — 하위법령은 아직 심사 중, '초진 처방 7일 이내'는 입법예고안 단계</h2>
+    <div class="summary">
+      <p>비대면진료를 제도로 정한 개정 의료법은 2025년 12월 23일 공포돼 <strong>12월 24일</strong> 시행된다(청년의사 12월 7일·약사공론 12월 1일). 보건복지부는 7일 보도설명자료에서 하위법령 입법예고와 고시 행정예고에 들어온 의견을 '대면진료 원칙, 비대면진료는 보조수단'이라는 제도화 취지를 벗어나지 않도록 검토하고 있다고 밝혔다.</p>
+      <p>청년의사에 따르면 입법예고안은 같은 의료기관에서 6개월 안에 같은 증상으로 대면진료를 받은 환자를 중심으로 하고, 초진은 원칙적으로 환자 주소지와 같은 시·도의 의원에서만, 초진 처방은 원칙적으로 7일 이내로 정했다. 메디포뉴스는 시행규칙 등이 규제심사·법제처 심사를 남겨 두고 있고 최종 기준이나 별도 공표 날짜는 제시되지 않았다고 전했다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">법</span><span>개정 의료법 2025.12.23 공포 → 2026.12.24 시행</span></li>
+      <li><span class="k">복지부 입장</span><span>12/7 보도설명자료 — 입법예고 의견 검토 중</span></li>
+      <li><span class="k">입법예고안</span><span>6개월 안 같은 증상 대면진료 환자 중심 · 초진은 같은 시·도 의원 · 초진 처방 7일 이내(원칙)</span></li>
+      <li><span class="k">남은 절차</span><span>규제심사·법제처 심사 · 최종 기준 공표일 미정</span></li>
+      <li><span class="k">주의</span><span>⚠ 입법예고안 — 확정 아님</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🩺 알고 보면 달라지는 것</span>
+      <p>법 시행일은 정해졌지만 '누가, 며칠 치까지' 처방받을 수 있는지는 아직 확정되지 않았다. 지금 보도되는 초진 7일 처방 같은 기준은 입법예고안이라 심사에서 바뀔 수 있다. 24일 전후 복지부 최종 고시를 확인하자.</p>
+    </div>
+    <a class="source" href="https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045265">청년의사 12/7 — 복지부 설명·입법예고안</a> <a class="source" href="https://www.medifonews.com/news/article.html?no=220097">메디포뉴스 12/7 — 남은 심사 절차</a> <a class="source" href="https://www.kpanews.co.kr/news/articleView.html?idxno=550301">약사공론 12/1 — 시행일</a>
+    <span class="ref-note">12/24 시행·12/7 보도설명자료·입법예고안 세 기준은 청년의사(12/7 12:05) · 시행일은 약사공론(12/1 기고)과 일치 · 규제심사·법제처 심사·공표일 미제시는 메디포뉴스(12/7 19:30) · 입법예고≠확정 (확인 2026-12-08)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">비대면진료 법 시행,<br>세부 기준은 아직</p>
+      <p class="cn-s">비대면진료를 법으로 정한 개정 의료법이 12월 24일 시행돼요. 초진 처방 7일 이내 같은 세부 기준은 아직 입법예고안이라 심사에서 바뀔 수 있어요.</p>
+      <p class="cn-steps" data-now="2">2025.12.23 공포|12/7 의견 검토|2026.12.24 시행</p>
+      <p class="cn-note">하위법령 규제심사·법제처 심사 남아 / 최종 기준 공표일 미정</p>
+      <p class="cn-img">A laptop on a kitchen table showing a blank video call window, next to a cup of tea and a notebook, soft daylight, flat illustration, no people, no faces, no text, no numbers, no logos</p>
+    </div>
+  </article>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">訓</span>
+    <div class="card-top"><span class="topic">장기요양 시범사업</span></div>
+    <h2>집으로 찾아오는 재활 훈련, 7일 시작 — 재택의료센터 62곳, 120일 동안 월 10회까지·일반 수급자 회당 1만 500원</h2>
+    <div class="summary">
+      <p>보건복지부는 7일부터 '장기요양 재택자립훈련 시범사업'을 시작했다(이투데이·데일리안 12월 7일). 전담형 재택의료센터 99곳이 신청해 <strong>62곳</strong>이 선정됐다. 대상은 장기요양 재가 수급자 가운데 침상 이동·화장실 이용·실내 보행·외출 기능이 떨어져 재택의료센터 의사가 훈련이 필요하다고 판단한 사람이다. 기능 저하가 심해 훈련 효과를 기대하기 어려우면 제외된다.</p>
+      <p>물리치료사·작업치료사가 집을 찾아가 1회 40분 이상(이동시간 제외) 훈련하며, 시작일부터 연속 <strong>120일</strong> 동안 월 최대 10회 받을 수 있다. 1회 수가는 7만 원이고 본인부담률 15%인 일반 수급자는 회당 1만 500원을 낸다. 사업은 2027년 12월 31일까지다. 이투데이에 따르면 운동뿐 아니라 좌변기 위치를 바꾸는 등 생활환경 조정도 포함된다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">시작</span><span>12월 7일 · 2027년 12월 31일까지</span></li>
+      <li><span class="k">참여 기관</span><span>전담형 재택의료센터 99곳 신청 · 62곳 선정</span></li>
+      <li><span class="k">대상</span><span>장기요양 재가 수급자 중 이동·화장실·보행·외출 기능 저하, 의사 판단</span></li>
+      <li><span class="k">방식</span><span>물리·작업치료사 방문 · 1회 40분 이상 · 120일간 월 최대 10회</span></li>
+      <li><span class="k">비용</span><span>1회 수가 7만 원 · 일반 수급자(15%) 회당 1만 500원 · ⚠ 변동 가능</span></li>
+      <li><span class="k">주의</span><span>기관마다 시작일 다를 수 있음 — 기관에 문의</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🩺 알고 보면 달라지는 것</span>
+      <p>명단에 오른 기관이라도 실제 시작일은 다를 수 있어, 이용하려면 먼저 해당 재택의료센터에 문의해야 한다(메디포뉴스). 메디포뉴스 집계로 62곳 중 29곳이 수도권이라 사는 지역에 따라 가까운 기관이 없을 수 있다. 대상 여부는 재택의료센터 의사가 판단한다.</p>
+    </div>
+    <a class="source" href="https://www.etoday.co.kr/news/view/2657607">이투데이 12/7 — 시범사업 내용</a> <a class="source" href="https://www.dailian.co.kr/news/view/1723955">데일리안 12/7 — 대상·비용</a> <a class="source" href="https://www.medifonews.com/news/article.html?no=220110">메디포뉴스 12/8 — 기관 분포·문의</a>
+    <span class="ref-note">12/7 시작·99곳 신청 62곳·대상·40분·120일·월 10회·7만 원·1만 500원·2027.12.31은 이투데이(12/7 10:23)·데일리안(12/7 10:56)·메디포뉴스 일치 · 생활환경 조정 예시는 이투데이 · 수도권 29곳·기관별 시작일 안내는 메디포뉴스(12/8 06:06) 단독 집계 (확인 2026-12-08)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">재활 치료사가<br>집으로 찾아와요</p>
+      <p class="cn-s">장기요양 재가 수급자 집으로 물리·작업치료사가 찾아가는 시범사업이 시작됐어요. 120일 동안 월 10회까지, 일반 수급자는 1회 수가 7만 원의 15%를 내요.</p>
+      <p class="cn-ring">15|1만 500원|일반 수급자 회당 부담|1회 수가 7만 원의 15%</p>
+      <p class="cn-note">재택의료센터 62곳 · 기관마다 시작일 달라 / 먼저 기관에 문의</p>
+      <p class="cn-img">A tidy living room with a sturdy chair, a walking frame and a handrail along a hallway wall, warm afternoon light, flat illustration, no people, no text, no numbers, no logos</p>
+    </div>
+  </article>
+<div class="section-rule"><span class="label">연구·안전 — 알고 보면 달라지는 것</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">研</span>
+    <div class="card-top"><span class="topic">스웨덴 연구</span></div>
+    <h2>심장질환자 저용량 아스피린, 완전히 끊으면 심혈관 사건 위험 46% 높아 — 4만 4,790명 관찰, 불규칙 복용의 차이는 나이 들수록 작아져</h2>
+    <div class="summary">
+      <p>스웨덴 카롤린스카대 의대와 중국 베이징대 연구팀은 2007~2021년 스톡홀름에서 급성 관상동맥증후군을 겪었거나 관상동맥 시술을 받은 뒤 저용량 아스피린을 처방받은 <strong>4만 4,790명</strong>을 분석해 JAMA Network Open 에 발표했다(코메디닷컴 12월 7일·AJMC 12월 2일). 추적 기간 중앙값 4.7년 동안 1만 2,523명(28%)에게 심혈관 사건이 생겼다.</p>
+      <p>복용을 완전히 끊은 환자는 꾸준히 먹은 환자보다 위험이 <strong>46%</strong> 높았다. 불규칙하게 먹은 경우의 추가 위험은 65세 미만에서 40%였지만 80세 이상에서는 뚜렷하지 않았고, 치료 기간이 8년을 넘으면 뚜렷한 차이가 없었다. 반면 끊은 경우의 위험은 치료 기간이 길어져도 뚜렷하게 줄지 않았다. 약국 조제 기록으로 복용 여부를 추정한 관찰 연구라 인과관계를 보여 주지는 않는다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">대상</span><span>스톡홀름 심장질환자 4만 4,790명(2007~2021) · 추적 중앙값 4.7년</span></li>
+      <li><span class="k">사건</span><span>심혈관 사건 1만 2,523명(28%)</span></li>
+      <li><span class="k">완전 중단</span><span>꾸준히 먹은 사람보다 위험 46% 높음</span></li>
+      <li><span class="k">불규칙 복용</span><span>65세 미만 +40% · 80세 이상 뚜렷한 차이 없음</span></li>
+      <li><span class="k">한계</span><span>관찰 연구(조제 기록 기반) · 한 지역 자료 · 인과관계 아님</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🩺 알고 보면 달라지는 것</span>
+      <p>치료 기간이 길어지며 차이가 흐려진 것은 '가끔 빼먹은' 경우이고, 완전히 끊은 경우의 위험은 치료 기간이 길어져도 뚜렷하게 줄지 않았다. 코메디닷컴은 이 연구가 고령 환자에게 아스피린이 필요 없다는 것을 입증한 것은 아니며, 나이나 복용 기간을 이유로 임의로 끊어서는 안 된다고 짚었다. 이 결과는 복용량을 줄여도 된다는 뜻이 아니다. 진단·처방이 아니며, 복용을 바꾸려면 의료진과 상담하세요.</p>
+    </div>
+    <a class="source" href="https://kormedi.com/2919969/">코메디닷컴 12/7 — 연구 내용</a> <a class="source" href="https://www.ajmc.com/view/cv-risk-from-poor-aspirin-adherence-shrinks-with-age-treatment-time">AJMC 12/2 — 대상·한계</a>
+    <span class="ref-note">4만 4,790명·1만 2,523명(28%)·46%·65세 미만 40%·80세 이상 차이 없음·8년 넘게 차이 없음은 코메디닷컴(12/7 13:23)·AJMC(12/2) 일치 · 관찰 연구 한계(생존자 편향·교란)는 AJMC · 기업 후원 여부는 기사에 없음 (확인 2026-12-08)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">아스피린 끊은 사람,<br>위험이 더 높았어요</p>
+      <p class="cn-s">심장질환자 4만 4,790명 관찰 연구에서 아스피린을 완전히 끊은 사람은 위험이 46% 높았어요. 관찰 연구라 인과관계는 아니고, 복용 변경은 의료진과 상의하세요.</p>
+      <p class="cn-num">46%|완전히 끊었을 때 더 높았던 위험</p>
+      <p class="cn-note">스톡홀름 4만 4,790명 · 관찰 연구 / 80세 이상 불규칙 복용은 차이 뚜렷하지 않아</p>
+      <p class="cn-img">A simple wall calendar beside a glass of water on a white kitchen counter with morning sunlight, minimal still life, flat illustration, no pills, no medicine bottles, no people, no text, no numbers, no logos</p>
+    </div>
+  </article>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">藥</span>
+    <div class="card-top"><span class="topic">보사연 보고서</span></div>
+    <h2>병원 환자안전사고 2건 중 1건은 약물 — 2020년 4,325건→2024년 1만 1,257건, 300병상 미만 약사 기준은 2010년 그대로</h2>
+    <div class="summary">
+      <p>한국보건사회연구원의 '의료기관 근무약사 인력기준 합리화 방안 연구' 보고서에 따르면 약물 관련 환자안전사고는 2020년 4,325건(전체의 31.1%)에서 2024년 <strong>1만 1,257건</strong>(50.9%)으로 늘었다(헤럴드경제·코메디닷컴 12월 7일). 2.6배, 연평균 27.0% 증가다. 헤럴드경제에 따르면 2023년 약물 사고로 10명이 숨졌다.</p>
+      <p>병원 약사 법정 인력 기준은 2010년 이후 그대로라, 300병상 미만 종합병원·병원·요양병원은 약사 1명 이상이면 된다. 100병상당 약사 수는 평균 2.8명(상급종합병원 4.3명, 요양병원 0.4명)으로 미국 16.9명, 일본 도쿄도 5.0명보다 적다. 상급종합병원 외과계 중환자실에 전담약사가 참여하자 처방 오류가 1,000환자-일당 104.22건에서 1.48건으로 줄었다. 보고서는 한국병원약사회가 의뢰했다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">약물 사고</span><span>2020년 4,325건(31.1%) → 2024년 1만 1,257건(50.9%) · 연평균 +27.0%</span></li>
+      <li><span class="k">인력 기준</span><span>2010년 이후 그대로 · 300병상 미만 약사 1명 이상</span></li>
+      <li><span class="k">100병상당 약사</span><span>한국 평균 2.8명(상급종합 4.3·요양병원 0.4) · 일본 도쿄도 5.0 · 미국 16.9</span></li>
+      <li><span class="k">전담약사 효과</span><span>외과계 중환자실 처방 오류 1,000환자-일당 104.22 → 1.48건</span></li>
+      <li><span class="k">한계</span><span>병원약사회 의뢰 보고서 · 연구진 제안 단계</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🩺 알고 보면 달라지는 것</span>
+      <p>기사에는 보고 체계 변화에 대한 설명이 없어(편집자 판단) 보고가 늘어난 영향이 섞였을 수도 있으므로, 실제 사고가 그만큼 늘었다고 단정하기는 어렵다. 다만 전체 사고에서 약물이 차지하는 비중이 절반을 넘은 것은 분명하다. 입원 중 처음 보는 약이 나오면 이름과 용량을 물어보는 것도 방법이다.</p>
+    </div>
+    <a class="source" href="https://biz.heraldcorp.com/article/10961146">헤럴드경제 12/7 — 보고서 수치</a> <a class="source" href="https://kormedi.com/2919831/">코메디닷컴 12/7 — 보고서 수치</a>
+    <span class="ref-note">4,325→1만 1,257건·31.1→50.9%·2.6배·2.8/4.3/0.4명·미국 16.9·도쿄 5.0·104.22→1.48건·2023년 사망 10명·병원약사회 의뢰는 헤럴드경제(12/7 11:22)·코메디닷컴(12/7 10:45) 일치 · 연평균 27.0%는 헤럴드경제 · 법 개정은 연구진 제안 단계 (확인 2026-12-08)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">병원 안전사고,<br>약물 비중 커졌어요</p>
+      <p class="cn-s">보사연 보고서에서 약물 관련 환자안전사고 비중이 2020년 31.1%에서 2024년 50.9%로 커졌어요. 300병상 미만 병원의 약사 기준은 2010년 이후 그대로예요.</p>
+      <p class="cn-vs" data-unit="%">2020년|2024년 / 비중:31.1:50.9</p>
+      <p class="cn-note">약물 사고 비중(전체 중) · 100병상당 약사 2.8명</p>
+      <p class="cn-img">A quiet hospital pharmacy shelf with neatly arranged plain white boxes and a clipboard on the counter, soft clean light, flat illustration, no people, no text, no numbers, no labels, no logos</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 팩트체크 → 디테일 포인트 부착 → 디자인 렌더링 → 검토<br>
+    2026년 12월 8일 화요일 헬스 브리프 · 감염병 1 + 제도 2 + 연구 1 + 의료안전 1<br>
+    진단·처방이 아니며, 증상이 있으면 의료진과 상담하세요. 연구는 대상·규모·한계를 함께 적었고 효과를 단정하지 않았습니다.<br>
+    카드의 일부 그림은 AI 생성 이미지이며, 실존 인물·환부·브랜드 로고를 그리지 않았습니다.<br>
+    📊 독감 외래 추이는 막대, 비대면진료는 단계 그림, 재택훈련 본인부담은 고리, 아스피린 연구는 큰 숫자, 약물 사고 비중은 맞대결 막대로 그렸습니다. 본문 인라인 도표는 넣지 않았습니다 — 비교 수치가 있는 독감·약물 사고 카드는 스펙 표와 카드 그림으로 충분하다고 봤습니다.<br>
+    ⚠ 유행 수치·제도 시행 시점은 바뀔 수 있습니다 — 질병관리청·보건복지부 공지를 확인하세요.<br>
+    모든 정보는 참고용이며, 최종 확인은 각 카드의 출처 링크를 권장합니다.
+    <!-- tracker: 2026-12-08 (헬스 서브 플러스)
+         [오늘 다룬 항목] ①독감 48주 외래 48.2·입원 1,356명(메디포뉴스 12/7 https://www.medifonews.com/news/article.html?no=220085 · 위키트리 12/5 · 베타뉴스 12/4 — 47주 입원 970→978명 정정) ②비대면진료 12/24 시행·하위법령 심사 중(청년의사 12/7 https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045265 · 메디포뉴스 12/7 · 약사공론 12/1) ③장기요양 재택자립훈련 시범사업(이투데이 12/7 https://www.etoday.co.kr/news/view/2657607 · 데일리안 · 메디포뉴스 12/8) ④아스피린 중단 연구(코메디닷컴 12/7 · AJMC 12/2) ⑤약물 환자안전사고 보사연(헤럴드경제·코메디닷컴 12/7)
+         [검토 수정] fact-checker FAIL 5 — 카드1 cn-t '4주째'(근거 없음)→'48주에도', 상급종합 141→135(매체 불일치) 삭제, 원고 378명→38.7%, 카드4 인사이트 '나이·치료 기간' 혼동 정정·'연구진 메시지' 귀속 정정 · WARN 반영 — 카드3 비용 ⚠, 카드4 기관명·cn-t, 카드5 한계 문구(편집자 판단 명시)·ref-note. 카드 2단계 FAIL 3 — 카드1 note 넘침, 카드2 스테퍼 연도 표기, 카드5 cn-vs 라벨 잘림 · 표지 h1 줄임
+         [다음 회차 추적] 독감 49주 · 비대면진료 최종 고시(12/24 전후) · 한랭질환 응급실 감시 · 콜레라 역학조사 · 안전상비의약품 입법예고(의견 마감 12/22) · 국가건강조사 상세 결과 · 노로바이러스 사람 간 전파
+         [제외한 항목] 식이섬유 보충제 6주 시험(해외·산업계 참여·일부 단일) · 의약품 부작용 피해구제 의사 연수(소비자 체감 낮음, 카드 수 조절) · 노로바이러스 48주(12/4 창구 밖) · 중증 당뇨 요양비 확대(창구 밖·홍보성 기사) · 한랭질환·콜레라·국건영(새 전개 없음) · 기업 제품 기사
+         [그림] 카드 1~5 AI 그림 요청(환부·주사기·약·실존 인물 금지)
+         [리서치 도구] mcp__Firecrawl__* 호출 0회. WebSearch 발견 → curl 로 기사 본문 확인(WebFetch 도구 없음).
+         reel-opening: 읽는정보
+    -->
+  </footer>
+
+</div></body>
+</html>
