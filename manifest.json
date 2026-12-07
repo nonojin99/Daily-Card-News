@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T22:59:35Z",
-  "count": 410,
+  "generated": "2026-12-07T23:21:01Z",
+  "count": 412,
   "files": [
     {
       "date": "2026-12-08",
@@ -10,6 +10,24 @@
       "day": "08",
       "type": "daily",
       "path": "2026-12-08_daily-brief.html"
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "08",
+      "type": "money",
+      "path": "2026-12-08_money-brief.html"
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "08",
+      "type": "health",
+      "path": "2026-12-08_health-brief.html"
     },
     {
       "date": "2026-12-07",
