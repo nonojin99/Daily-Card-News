@@ -3843,5 +3843,42 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18106116569637319": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-06T20:58:16+0000",
+  "snapshot_utc": "2026-12-07T21:45:09Z",
+  "age_h": 24.8,
+  "first_line": "[AI·테크] 오픈AI·앤트로픽이 찾은 암호 약점, 클라우드플레어 양자내성암호 전환 2027년으로 · TSMC 애리조나 1,000억 달러 추가 ",
+  "metrics": {
+   "views": 9,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18114823502625556": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-06T20:24:45+0000",
+  "snapshot_utc": "2026-12-07T21:45:09Z",
+  "age_h": 25.3,
+  "first_line": "[우주·과학] 빛을 내지 않는 블랙홀을 별의 흔들림으로 찾았다 — 가이아 4차 데이터의 '잠자는 블랙홀' 26개",
+  "metrics": {
+   "views": 130,
+   "reach": 113,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3685,
+   "ig_reels_video_view_total_time": 420138,
+   "reels_skip_rate": 54.4
+  }
  }
 }
