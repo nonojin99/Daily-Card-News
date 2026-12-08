@@ -1,11 +1,65 @@
 {
- "collected_kst": "2026-12-07 19:06",
+ "collected_kst": "2026-12-08 21:00",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-07T10:06:02.482598Z",
+   "checked_at": "2026-12-08T11:59:52.624098Z",
    "media": [
+    {
+     "id": "18001414524022538",
+     "type": "REELS",
+     "timestamp": "2026-12-08T01:54:54+0000",
+     "permalink": "https://www.instagram.com/reel/Dgq3um8zGiq/",
+     "first_line": "[AI·테크] AI 기업이 찾은 암호 약점, 양자내성암호 전환 목표 2027~2031년 · TSMC 애리조나 1,000억 달러 추가 · 아마존 ",
+     "tag": "AI·테크",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 8,
+      "reach": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 767,
+      "ig_reels_video_view_total_time": 6141,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "17906535048377193",
+     "type": "FEED",
+     "timestamp": "2026-12-07T23:35:49+0000",
+     "permalink": "https://www.instagram.com/p/Dgqn2PcGvB1/",
+     "first_line": "[🩺 헬스] 독감 외래 1,000명당 48.2명·입원 1,356명 · 비대면진료 12월 24일 시행 · 재택 재활 회당 1만 500원",
+     "metrics": {
+      "views": 6,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139890373718695",
+     "type": "FEED",
+     "timestamp": "2026-12-07T23:35:04+0000",
+     "permalink": "https://www.instagram.com/p/DgqnwyCGr_w/",
+     "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·달러 1,314.4원 · 노도강 월세 144만 6,000원",
+     "metrics": {
+      "views": 8,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18106116569637319",
      "type": "FEED",
@@ -479,71 +533,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18053364569818624",
-     "type": "REELS",
-     "timestamp": "2026-11-22T13:20:15+0000",
-     "permalink": "https://www.instagram.com/reel/DgC5cktierA/",
-     "first_line": "[우주·과학] 해의 0.7배 별이, 질량 해의 7배 초거성 속으로, 약 7궤도 만에 병합 — 안드로메다 '바오'",
-     "tag": "우주·과학",
-     "variant": "short",
-     "opening": "static",
-     "metrics": {
-      "views": 123,
-      "reach": 109,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2896,
-      "ig_reels_video_view_total_time": 324397,
-      "reels_skip_rate": 78
-     }
-    },
-    {
-     "id": "18106652234537816",
-     "type": "FEED",
-     "timestamp": "2026-11-22T13:19:36+0000",
-     "permalink": "https://www.instagram.com/p/DgC5a6UkbbJ/",
-     "first_line": "[우주·과학] 해의 0.7배 별이, 질량 해의 7배 초거성 안으로 — 7궤도(약 7년) 만에 합쳐진 안드로메다 '바오' 🔭",
-     "metrics": {
-      "views": 12,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18347523508260374",
-     "type": "FEED",
-     "timestamp": "2026-11-19T21:19:28+0000",
-     "permalink": "https://www.instagram.com/p/Df8B7yigdFg/",
-     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(11/21~22)에 쓸 카드만 모았어요 · 묵호항 토요일 드론쇼 · 모나용",
-     "metrics": {
-      "views": 13,
-      "reach": 4,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 125
+   "posts": 130
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-07T10:06:17.563752Z",
+   "checked_at": "2026-12-08T12:00:07.092260Z",
    "media": [
     {
      "id": "18159099655528996",
