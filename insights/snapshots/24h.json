@@ -3880,5 +3880,59 @@
    "ig_reels_video_view_total_time": 420138,
    "reels_skip_rate": 54.4
   }
+ },
+ "main:18001414524022538": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-08T01:54:54+0000",
+  "snapshot_utc": "2026-12-09T05:34:23Z",
+  "age_h": 27.7,
+  "first_line": "[AI·테크] AI 기업이 찾은 암호 약점, 양자내성암호 전환 목표 2027~2031년 · TSMC 애리조나 1,000억 달러 추가 · 아마존 ",
+  "metrics": {
+   "views": 13,
+   "reach": 10,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 987,
+   "ig_reels_video_view_total_time": 9870,
+   "reels_skip_rate": 100
+  }
+ },
+ "main:17906535048377193": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-07T23:35:49+0000",
+  "snapshot_utc": "2026-12-09T05:34:23Z",
+  "age_h": 30.0,
+  "first_line": "[🩺 헬스] 독감 외래 1,000명당 48.2명·입원 1,356명 · 비대면진료 12월 24일 시행 · 재택 재활 회당 1만 500원",
+  "metrics": {
+   "views": 6,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18139890373718695": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-07T23:35:04+0000",
+  "snapshot_utc": "2026-12-09T05:34:23Z",
+  "age_h": 30.0,
+  "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·달러 1,314.4원 · 노도강 월세 144만 6,000원",
+  "metrics": {
+   "views": 10,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
