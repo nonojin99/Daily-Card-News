@@ -1,11 +1,55 @@
 {
- "collected_kst": "2026-12-08 21:00",
+ "collected_kst": "2026-12-09 22:05",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-08T11:59:52.624098Z",
+   "checked_at": "2026-12-09T13:04:30.879414Z",
    "media": [
+    {
+     "id": "17956100592341690",
+     "type": "REELS",
+     "timestamp": "2026-12-08T23:31:00+0000",
+     "permalink": "https://www.instagram.com/reel/DgtMD4bTcda/",
+     "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·엔 817.66원 · 노도강 월세 18.3% 💰",
+     "tag": "💰 머니",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 21,
+      "reach": 21,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1345,
+      "ig_reels_video_view_total_time": 26919,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "17903089113396081",
+     "type": "REELS",
+     "timestamp": "2026-12-08T23:30:18+0000",
+     "permalink": "https://www.instagram.com/reel/DgtL_-5As4L/",
+     "first_line": "[🩺 헬스] 독감 외래 1,000명당 48.2명 · 비대면진료 12월 24일 시행 · 재택 재활 회당 1만 500원 🩺",
+     "tag": "🩺 헬스",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 11,
+      "reach": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1427,
+      "ig_reels_video_view_total_time": 12845,
+      "reels_skip_rate": 100
+     }
+    },
     {
      "id": "18001414524022538",
      "type": "REELS",
@@ -16,16 +60,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 8,
-      "reach": 8,
+      "views": 14,
+      "reach": 11,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 767,
-      "ig_reels_video_view_total_time": 6141,
-      "reels_skip_rate": 100
+      "ig_reels_avg_watch_time": 1213,
+      "ig_reels_video_view_total_time": 13345,
+      "reels_skip_rate": 90.9
      }
     },
     {
@@ -51,7 +95,7 @@
      "permalink": "https://www.instagram.com/p/DgqnwyCGr_w/",
      "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·달러 1,314.4원 · 노도강 월세 144만 6,000원",
      "metrics": {
-      "views": 8,
+      "views": 10,
       "reach": 3,
       "likes": 0,
       "comments": 0,
@@ -86,16 +130,16 @@
      "variant": "short",
      "opening": "motion",
      "metrics": {
-      "views": 130,
-      "reach": 113,
+      "views": 131,
+      "reach": 114,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3685,
-      "ig_reels_video_view_total_time": 420138,
-      "reels_skip_rate": 54.4
+      "ig_reels_avg_watch_time": 3661,
+      "ig_reels_video_view_total_time": 421058,
+      "reels_skip_rate": 54.8
      }
     },
     {
@@ -495,55 +539,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18012771785778923",
-     "type": "REELS",
-     "timestamp": "2026-11-23T12:09:03+0000",
-     "permalink": "https://www.instagram.com/reel/DgFWGs7j0LG/",
-     "first_line": "[AI·테크] 리만 가설 'AI 증명' 주장, 기계 검산 통과 · HBM4 값 내년 최대 2.7배 · 손정의 SK하이닉스 인수 타진 뒤 보류",
-     "tag": "AI·테크",
-     "variant": "short",
-     "opening": "motion",
-     "metrics": {
-      "views": 78,
-      "reach": 70,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3785,
-      "ig_reels_video_view_total_time": 272524,
-      "reels_skip_rate": 75.7
-     }
-    },
-    {
-     "id": "18232097392338564",
-     "type": "FEED",
-     "timestamp": "2026-11-22T21:04:50+0000",
-     "permalink": "https://www.instagram.com/p/DgDupOvG8TA/",
-     "first_line": "[AI·테크] 리만 가설 'AI 증명' 주장, Lean 검산 통과 · HBM4 Gb당 내년 3~5.5달러 · 손정의 SK하이닉스 1조 달러 인수",
-     "metrics": {
-      "views": 12,
-      "reach": 4,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 130
+   "posts": 132
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-08T12:00:07.092260Z",
+   "checked_at": "2026-12-09T13:04:51.651868Z",
    "media": [
     {
      "id": "18159099655528996",
