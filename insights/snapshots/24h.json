@@ -3934,5 +3934,45 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:17956100592341690": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-08T23:31:00+0000",
+  "snapshot_utc": "2026-12-10T09:25:34Z",
+  "age_h": 33.9,
+  "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·엔 817.66원 · 노도강 월세 18.3% 💰",
+  "metrics": {
+   "views": 24,
+   "reach": 24,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1259,
+   "ig_reels_video_view_total_time": 28974,
+   "reels_skip_rate": 100
+  }
+ },
+ "main:17903089113396081": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-08T23:30:18+0000",
+  "snapshot_utc": "2026-12-10T09:25:34Z",
+  "age_h": 33.9,
+  "first_line": "[🩺 헬스] 독감 외래 1,000명당 48.2명 · 비대면진료 12월 24일 시행 · 재택 재활 회당 1만 500원 🩺",
+  "metrics": {
+   "views": 26,
+   "reach": 24,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 995,
+   "ig_reels_video_view_total_time": 23884,
+   "reels_skip_rate": 100
+  }
  }
 }
