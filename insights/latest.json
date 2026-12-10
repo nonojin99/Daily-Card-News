@@ -1,10 +1,10 @@
 {
- "collected_kst": "2026-12-09 22:05",
+ "collected_kst": "2026-12-11 00:35",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-09T13:04:30.879414Z",
+   "checked_at": "2026-12-10T15:35:08.496948Z",
    "media": [
     {
      "id": "17956100592341690",
@@ -16,15 +16,15 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 21,
-      "reach": 21,
+      "views": 24,
+      "reach": 24,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1345,
-      "ig_reels_video_view_total_time": 26919,
+      "ig_reels_avg_watch_time": 1259,
+      "ig_reels_video_view_total_time": 28974,
       "reels_skip_rate": 100
      }
     },
@@ -38,15 +38,15 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 11,
-      "reach": 9,
+      "views": 26,
+      "reach": 24,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1427,
-      "ig_reels_video_view_total_time": 12845,
+      "ig_reels_avg_watch_time": 995,
+      "ig_reels_video_view_total_time": 23884,
       "reels_skip_rate": 100
      }
     },
@@ -283,8 +283,8 @@
      "permalink": "https://www.instagram.com/p/DgVvgbBD303/",
      "first_line": "[AI·테크] 엔비디아 동남아 4개국 출하 중단·중국 암시장 B300 서버 300만 달러 · 캐릭터AI 대화 기록 2,100만 계정 경매 · A",
      "metrics": {
-      "views": 9,
-      "reach": 3,
+      "views": 10,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -549,7 +549,7 @@
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-09T13:04:51.651868Z",
+   "checked_at": "2026-12-10T15:35:18.064565Z",
    "media": [
     {
      "id": "18159099655528996",
