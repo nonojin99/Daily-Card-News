@@ -1,10 +1,10 @@
 {
- "collected_kst": "2026-12-12 01:44",
+ "collected_kst": "2026-12-13 00:45",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-11T16:43:31.509721Z",
+   "checked_at": "2026-12-12T15:45:18.222238Z",
    "media": [
     {
      "id": "17956100592341690",
@@ -95,7 +95,7 @@
      "permalink": "https://www.instagram.com/p/DgqnwyCGr_w/",
      "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·달러 1,314.4원 · 노도강 월세 144만 6,000원",
      "metrics": {
-      "views": 13,
+      "views": 18,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -111,8 +111,8 @@
      "permalink": "https://www.instagram.com/p/DgnxBc8G6xr/",
      "first_line": "[AI·테크] 오픈AI·앤트로픽이 찾은 암호 약점, 클라우드플레어 양자내성암호 전환 2027년으로 · TSMC 애리조나 1,000억 달러 추가 ",
      "metrics": {
-      "views": 9,
-      "reach": 3,
+      "views": 12,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -130,16 +130,16 @@
      "variant": "short",
      "opening": "motion",
      "metrics": {
-      "views": 131,
-      "reach": 114,
+      "views": 133,
+      "reach": 115,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3661,
-      "ig_reels_video_view_total_time": 421058,
-      "reels_skip_rate": 54.8
+      "ig_reels_avg_watch_time": 3719,
+      "ig_reels_video_view_total_time": 431446,
+      "reels_skip_rate": 54.3
      }
     },
     {
@@ -229,8 +229,8 @@
      "permalink": "https://www.instagram.com/p/DgbVVZCCVxc/",
      "first_line": "[📺 OTT·게임·웹툰] 푸른길 2주 차 비영어 쇼 1위 360만 · 100일의 거짓말 최종회 전국 14.3% · 템빨 29일 구글 매출 1위",
      "metrics": {
-      "views": 11,
-      "reach": 4,
+      "views": 16,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -549,7 +549,7 @@
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-11T16:43:57.350256Z",
+   "checked_at": "2026-12-12T15:45:34.040530Z",
    "media": [
     {
      "id": "18159099655528996",
