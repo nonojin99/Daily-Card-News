@@ -1,7 +1,25 @@
 {
-  "generated": "2026-12-07T23:32:25Z",
-  "count": 412,
+  "generated": "2026-12-13T20:56:36Z",
+  "count": 414,
   "files": [
+    {
+      "date": "2026-12-14",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "14",
+      "type": "daily",
+      "path": "2026-12-14_daily-brief.html"
+    },
+    {
+      "date": "2026-12-14",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "14",
+      "type": "ai",
+      "path": "2026-12-14_ai-brief.html"
+    },
     {
       "date": "2026-12-08",
       "month": "2026-12",
