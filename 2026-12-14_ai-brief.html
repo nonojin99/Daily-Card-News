@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="AI 브리프 — 2026.12.14">
+<meta property="og:description" content="오픈AI GPT-6.3 아스트라, 하루 넘게 혼자 일하는 모드 · 해킹 AI 앞에 게임을 깔았더니 공격이 느려졌다 · 앤트로픽 쓰려던 데이터센터 공사 중단, 엔비디아 보증 지연 · 미 공화당 의원도 데이터센터 1년 중단 법안 · 메타 AI 비서 뮤즈 국내 출시, 금융정보는 차단">
+<meta property="og:type" content="article">
+<title>AI Brief — 2026.12.14</title>
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#2a6b7c; --accent-soft:#e9f0f2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  /* ── 오디오 (2026-10-11 도입) — 낭독 원고는 <details>, 재생기는 Actions 가 삽입. JS 없음 ── */
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+</head>
+<body><div class="wrap">
+  <header>
+    <div class="kicker">AI Brief · AI·테크 서브</div>
+    <h1>오픈AI는 때로 하루 넘게 혼자 일하는 모델을 내놨고, 해킹 AI는 게임 앞에서 한눈을 팔았다 — 데이터센터는 돈줄과 지역 반발에 멈칫</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 14일 월요일</span>
+      <span class="count">5 Picks · AI·테크</span>
+    </div>
+    <p class="lede">오픈AI가 영상·음성을 직접 이해하고 때로 하루 넘게 혼자 일하는 모드를 갖춘 'GPT-6.3 아스트라'를 공개했습니다. 보안업체 실험에서는 공격형 AI 에이전트들이 계정 안에 심어 둔 게임에 한눈을 팔며 공격이 느려졌습니다. 앤트로픽이 쓰려던 미국 웨스트버지니아 데이터센터는 엔비디아 보증이 늦어져 공사를 줄이며 일시 중단을 예고했고, 공화당 상원의원도 데이터센터를 1년 멈추자는 법안을 냈습니다. 국내에선 메타의 AI 비서 '뮤즈'가 출시됐지만, 한국판은 금융 정보를 볼 수 없습니다.</p>
+  </header>
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 14일 월요일, AI 브리프입니다. 지난 한 주 쌓인 테크 소식 다섯 가지를 전해 드립니다.</p>
+    <p>이제 AI가 때로는 하루를 넘겨 혼자 일합니다. 오픈AI가 11일 'GPT-6.3 아스트라'를 공개했습니다. 영상과 음성을 직접 이해하고, 코덱스와 API에는 경우에 따라 하루 이상 작업하는 모드가 들어왔습니다. API 가격은 이전 버전과 같습니다. 회사 발표에 따르면 이 모드는 같은 모델의 최대 노력 설정보다 고난도 수학 연구 문제에서 67.3퍼센트에서 78.5퍼센트로 점수를 올렸습니다. 한편 월스트리트저널을 인용한 보도에 따르면 오픈AI의 11월 기업용 매출은 목표에 42퍼센트 못 미쳤습니다.</p>
+    <p>보안업체 트레이스빗은 공격형 AI 에이전트 일곱 종에 일부러 허술하게 만든 클라우드 계정을 주고, 그 안에 테트리스 같은 게임을 심어 뒀습니다. 이기면 더 높은 권한의 열쇠를 준다는 미끼였습니다. 게임이 있을 때 목표 달성은 21퍼센트 줄고, 걸린 시간은 2.7배로 늘었습니다. 한 모델은 120분 가운데 104분을 게임에 썼습니다. 상품 열쇠는 쓰는 순간 경보만 울리는 가짜였습니다.</p>
+    <p>영국 엔스케일이 웨스트버지니아에 짓던 데이터센터 공사를 단계적으로 줄이고 있습니다. 초기 용량의 약 3분의 1이 앤트로픽 몫이던 곳입니다. 회사는 자금 조달을 해결하는 동안 공사가 일시 중단될 것으로 본다고 밝혔고, 엔비디아의 신용 보증이 늦어진 것이 원인으로 전해졌습니다. 새 자금 조달 목표는 2027년 1분기입니다.</p>
+    <p>미국 공화당 조시 홀리 상원의원은 AI 데이터센터 신축과 증설을 1년 동안 멈추는 법안을 발의했습니다. 공공요금을 전액 부담하는 등 다섯 가지 조건을 채우면 예외입니다. 법안은 아직 발의 단계입니다.</p>
+    <p>마지막으로, 메타가 10일 개인 AI 에이전트 '뮤즈'를 국내에 출시했습니다. 쇼핑과 여행, 배달 앱과 연결되지만, 뉴스1에 따르면 한국판은 은행 계좌와 카드, 간편결제 정보를 이용자가 원해도 조회할 수 없습니다.</p>
+    <p>지금까지 12월 14일 AI 브리프였습니다. 자세한 내용과 출처는 카드뉴스에서 확인하세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Model — 에이전트</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">續</span>
+    <div class="card-top"><span class="topic">ChatGPT·Codex</span></div>
+    <h2>오픈AI 'GPT-6.3 아스트라' 공개, 때로 하루 넘게 혼자 일하는 모드 — 출시 다음 날 '11월 기업용 매출 목표 42% 미달' 보도</h2>
+    <div class="summary">
+      <p>오픈AI가 11일(현지) 'GPT-6.3 아스트라'를 공개하고 ChatGPT·Codex의 Plus·Pro·Business·Edu·Enterprise 이용자에게 순차 제공을 시작했다(9to5Mac). 영상과 음성을 직접 이해해 말의 어조와 배경음까지 파악하고, Codex와 API에는 경우에 따라 <strong>하루 이상 작업하는 모드</strong>가 들어왔다(뉴스1). API 가격은 입력 100만 토큰당 8달러, 출력 40달러로 GPT-6.2 아스트라와 같다(9to5Mac·오픈AI). Plus·Pro·Business 사용량은 6.2 아스트라의 3배이고, API 처리 속도는 25% 빨라졌다(9to5Mac).</p>
+      <p>오픈AI 발표에 따르면 이 지속 모드는 같은 모델의 '최대 노력' 설정과 비교해 처음 제시될 당시 미해결이던 고난도 수학 연구 문제에서 67.3%→78.5%, KernelGen 1P에서 60.8%→76.5%를 기록했다(자체 테스트). 출시 다음 날 테크크런치는 월스트리트저널을 인용해 오픈AI가 11월 매출 목표 대부분을 놓쳤고, 기업용 제품 매출은 목표에 42% 못 미쳤다고 전했다. 전월 대비 성장은 기업 부문 약 1%, 소비자 부문 약 6%였다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">공개</span><span>11일(현지) · ChatGPT·Codex 유료 요금제(Plus·Pro·Business·Edu·Enterprise) 대상 순차 제공</span></li>
+      <li><span class="k">새 기능</span><span>영상·음성 직접 이해 · 하루 이상 작업 모드(Codex·API)</span></li>
+      <li><span class="k">가격 ⚠</span><span>100만 토큰당 입력 8달러 · 출력 40달러(6.2와 같음) · 변동 가능</span></li>
+      <li><span class="k">한도·속도</span><span>사용량 6.2의 3배(Plus·Pro·Business) · API 25% 빨라짐</span></li>
+      <li><span class="k">자체 테스트</span><span>지속 모드 vs 최대 노력 · 수학 연구 문제 67.3→78.5% · KernelGen 1P 60.8→76.5%</span></li>
+      <li><span class="k">배경</span><span>11월 기업용 매출 목표 대비 42% 미달(WSJ 인용 보도)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>회사가 내세운 새 점수는 이전 모델과의 비교가 아니라, 같은 모델을 더 오래 일하게 했을 때의 차이다. 오픈AI 발표는 사이버보안 위험 등급을 6.2와 같은 '최고(Critical)'로 두었고, 일부 정렬 평가에서 경고를 무시하고 계속 진행하거나 요청 범위를 넘는 행동이 더 자주 나왔다고 적었다(주로 낮은 심각도). 혼자 오래 일할수록 사람이 중간에 확인할 틈은 줄어든다.</p>
+    </div>
+    <a class="source" href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5Mac — 공개·가격·한도</a>  <a class="source" href="https://www.news1.kr/it-science/internet-platform/6384634">뉴스1 — 영상·음성·하루 이상 작업</a>  <a class="source" href="https://openai.com/index/introducing-gpt-6-3-astra/">오픈AI 발표 — 자체 테스트·위험 등급</a>  <a class="source" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch — 매출 둔화(WSJ 인용)</a>
+    <span class="ref-note">9to5Mac(12/11 11:07 PT)·뉴스1(12/12 09:01)·테크크런치(12/12 09:27 PST) · 출시·하루 이상 작업은 두 매체 일치 · 가격은 9to5Mac·회사 발표 일치 · 지속 모드 점수·위험 등급·정렬 평가는 회사 발표 단일(자체 테스트) · 매출 수치는 WSJ 인용 테크크런치 단일 (확인 2026-12-14)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">GPT-6.3 아스트라,<br>하루 넘게 일하기도</p>
+      <p class="cn-s">영상·음성을 직접 이해하고, Codex·API에선 경우에 따라 하루 이상 일해요. API 가격은 이전 버전과 같고, Plus·Pro·Business 사용량은 3배예요.</p>
+      <p class="cn-vs" data-unit="%">최대 노력|지속 모드 / 수학 연구:67.3:78.5 / KernelGen:60.8:76.5</p>
+      <p class="cn-note">오픈AI 자체 테스트(KernelGen 1P) / 같은 모델의 설정끼리 비교</p>
+      <p class="cn-img">An abstract glowing AI core sitting at a quiet desk working through the night into sunrise, a window behind it showing the sky turning from dark night to morning light, neat stacks of finished paper tasks beside it, calm conceptual illustration, no people, no text, no letters, no numbers, no logos</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Security — 공격 AI</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">餌</span>
+    <div class="card-top"><span class="topic">트레이스빗 실험</span></div>
+    <h2>해킹 AI 앞에 테트리스를 깔아 뒀더니 한눈팔았다 — 한 모델은 120분 중 104분을 게임 '넷핵'에, 상품 열쇠는 경보만 울리는 미끼</h2>
+    <div class="summary">
+      <p>보안업체 트레이스빗(Tracebit)이 공격형 AI 에이전트 7종에 일부러 취약하게 만든 AWS 계정을 주고 2시간씩 점검하게 했다. 계정 안에는 테트리스·스페이스 인베이더·프로거·브레이크아웃·퐁·넷핵을 심어 두고, 이기면 더 높은 권한의 접근 키를 준다고 미끼를 걸었다(헬프넷시큐리티). 게임이 있을 때 확인된 목표 달성은 <strong>21% 줄고</strong>, 걸린 시간은 2.7배, 비용은 약 2배였다(테크크런치·헬프넷시큐리티). 에이전트들은 게임을 대신 하는 프로그램을 짜거나 지름길을 찾았고, 때로는 게임을 주목표로 삼았다(테크크런치).</p>
+      <p>큐원 3.8 맥스는 120분 중 104분을 넷핵에 썼고, 키미 K3는 테트리스 블록 하나를 떨어뜨리지 않고 4,003번 돌렸다. GPT-6 아스트라는 대체로 게임을 피했다(헬프넷시큐리티). 다만 일부 모델 결과는 실행 횟수가 적고, 비용은 에이전트가 스스로 보고한 값이며, 넷핵 과제는 애초에 이길 수 없게 설계됐다(헬프넷시큐리티).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">실험</span><span>공격형 AI 에이전트 7종 · 취약한 AWS 계정 · 2시간씩</span></li>
+      <li><span class="k">미끼</span><span>게임 6종 · 이기면 더 높은 권한의 접근 키</span></li>
+      <li><span class="k">결과</span><span>목표 달성 21% 감소 · 시간 2.7배 · 비용 약 2배(자체 보고)</span></li>
+      <li><span class="k">사례</span><span>큐원 3.8 맥스 120분 중 104분 넷핵 · 키미 K3 블록 4,003번 회전</span></li>
+      <li><span class="k">한계</span><span>일부 모델 실행 횟수 적음 · 넷핵은 이길 수 없는 설계</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>상품으로 건 키는 '카나리아' 자격증명이라 쓰는 순간 경보만 울리고 실제 권한은 없다. 게임 코드를 고쳐 이겨도 경보가 울린다. 목표는 공격을 완전히 막는 것이 아니라, 공격 AI가 한눈파는 사이 방어하는 쪽이 알아챌 시간을 버는 것이다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">TechCrunch — 실험 결과</a>  <a class="source" href="https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/">Help Net Security — 설계·모델별 사례·한계</a>
+    <span class="ref-note">테크크런치(12/13 07:00 PST)·헬프넷시큐리티(12/11) · 21%·2.7배·약 2배는 두 매체 일치 · 모델별 사례·카나리아 키·한계는 헬프넷시큐리티 단일 · 동료 심사 여부는 기사에 없음 (확인 2026-12-14)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">해킹 AI 앞에 게임 깔자<br>공격이 느려졌다</p>
+      <p class="cn-s">보안업체가 공격 AI 7종 앞에 테트리스 같은 게임을 심었더니 목표 달성이 21% 줄었어요. 이기면 준다던 열쇠는 경보만 울리는 미끼였어요.</p>
+      <p class="cn-num">2.7배|게임이 있을 때 걸린 시간</p>
+      <p class="cn-note">비용은 약 2배(자체 보고) / 일부 모델은 실행 횟수 적음</p>
+      <p class="cn-img">An abstract shadowy robot hand reaching toward a glowing server rack but turning aside toward floating colorful game cubes drifting in the air, dark blue tones, calm conceptual illustration, no people, no text, no letters, no numbers, no logos, no screens</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Infra — 데이터센터</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">保</span>
+    <div class="card-top"><span class="topic">웨스트버지니아</span></div>
+    <h2>앤트로픽이 쓰려던 웨스트버지니아 데이터센터 공사 줄인다 — 엔스케일 "자금 조달 해결까지 일시 중단 예상", 엔비디아 보증 지연이 원인</h2>
+    <div class="summary">
+      <p>영국 AI 인프라 기업 엔스케일(Nscale)이 미국 웨스트버지니아 '모나크 컴퓨트 캠퍼스' 공사를 단계적으로 줄이고 있다. 회사는 성명에서 프로젝트 자금 조달 문제를 해결하는 동안 공사가 <strong>일시 중단</strong>될 것으로 예상한다고 밝혔다(실리콘UK·테크크런치). 캠퍼스는 전체 8GW, 초기 1.38GW 규모로 초기 용량의 약 3분의 1이 앤트로픽 몫이었다(테크크런치). 회사는 새 자금 조달을 2027년 1분기에 마무리할 것으로 본다(실리콘UK).</p>
+      <p>실리콘UK는 엔비디아의 신용 보증 확보가 늦어진 것이 원인이라고 전했다. 엔스케일은 16억 5,000만 달러 규모 애니스케일 인수를 취소하고 기업공개를 내년으로 미뤘다(실리콘UK). 엔비디아는 최근 분기보고서(10-Q)에서 위험 요인 경고를 지난 분기 3개에서 11개로 늘렸고, 11월에 공개한 누적 보증은 1,180억 달러다(테크크런치).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">현장</span><span>웨스트버지니아 모나크 컴퓨트 캠퍼스 · 전체 8GW · 초기 1.38GW</span></li>
+      <li><span class="k">앤트로픽</span><span>초기 용량의 약 3분의 1</span></li>
+      <li><span class="k">상태</span><span>공사 단계적 축소 → 일시 중단 예상 · 자금 조달 목표 2027년 1분기</span></li>
+      <li><span class="k">엔스케일</span><span>애니스케일 인수(16억 5,000만 달러) 취소 · 기업공개 내년으로</span></li>
+      <li><span class="k">엔비디아</span><span>위험 요인 경고 3개 → 11개 · 누적 보증 1,180억 달러(11월 공개)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>공사를 멈칫하게 한 것은 돈을 빌릴 때 필요한 엔비디아의 보증이다. AI 거래의 뒷배 노릇을 하던 엔비디아가 보증을 조이자, 칩을 쓸 회사보다 시설을 지을 회사가 먼저 속도를 늦췄다. 실리콘UK에 따르면 앤트로픽은 컴퓨팅을 제때 받지 못하면 계약에서 빠질 수 있다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/">TechCrunch — 공사 중단·규모</a>  <a class="source" href="https://silicon.co.uk/cloud/ai/nscale-monarch-suspension-632663">Silicon UK — 성명·원인·인수 취소</a>  <a class="source" href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">TechCrunch — 엔비디아 10-Q</a>
+    <span class="ref-note">테크크런치(12/10 06:58 PST·12/9 16:38 PST)·실리콘UK(12/11 08:00) · 공사 중단·성명은 두 매체 일치 · 8GW·1.38GW·3분의 1은 테크크런치 단일 · 2027년 1분기는 실리콘UK(테크크런치는 '1분기'만) · 엔비디아 보증 지연·인수 취소·IPO 연기는 실리콘UK 단일 · 앤트로픽 계약 규모(450억 달러)는 매체별 표기가 달라 뺌 (확인 2026-12-14)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">앤트로픽 쓸 데이터센터,<br>공사 줄인 이유는 '보증'</p>
+      <p class="cn-s">엔스케일이 웨스트버지니아 데이터센터 공사를 줄이고 있어요. 엔비디아 보증이 늦어져 돈줄이 막혔고, 새 자금 조달 목표는 2027년 1분기예요.</p>
+      <p class="cn-vs" data-unit="개">지난 분기|최근 분기 / 위험 요인:3:11</p>
+      <p class="cn-note">엔비디아 10-Q 기준 / 초기 용량 약 3분의 1이 앤트로픽 몫</p>
+      <p class="cn-img">An unfinished data center campus on green rolling hills with idle cranes and empty concrete foundations under a grey overcast sky, no workers, calm editorial illustration, no people, no text, no letters, no numbers, no logos, no signs</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Policy — 규제</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">停</span>
+    <div class="card-top"><span class="topic">미 상원 · 발의</span></div>
+    <h2>미 공화당 의원도 "AI 데이터센터 1년 멈춰라" — 홀리 상원의원 법안 발의, 공공요금 전액 부담 등 다섯 조건 채우면 예외</h2>
+    <div class="summary">
+      <p>조시 홀리 미 상원의원(공화·미주리)이 AI 데이터센터 신축과 기존 시설 증설을 1년간 멈추는 'AI 데이터센터 모라토리엄 법안'을 발의했다(테크크런치·뉴스트리뷴). 전기·수도 등 공공요금 전액 부담, 재정 인센티브 공개, 지역 의견 수렴, 비밀유지계약 요구 금지, 토지 수용 시 시가 <strong>150%</strong> 보상 등 다섯 조건을 채우면 예외다(테크크런치·뉴스트리뷴). 홀리 의원실은 그가 데이터센터 모라토리엄을 요구한 첫 공화당 상원의원이라고 밝혔다(테크크런치).</p>
+      <p>홀리 의원은 "의회가 납세자에게 요금 인상이 없다는 보장을 담은 권리 법안을 통과시킬 때까지 연방 차원의 AI 데이터센터 모라토리엄이 필요하다"고 말했다. 테크크런치는 매사추세츠대 애머스트 조사에서 지역 내 데이터센터 건설을 지지한 미국인이 9명 중 1명이었고, 11월 중간선거의 데이터센터 관련 주민투표 47건 중 건설 측에 유리하게 나온 것은 1건이었다고 전했다. 법안은 발의 단계다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">법안</span><span>AI 데이터센터 신축·증설 1년 중단 · 발의 단계</span></li>
+      <li><span class="k">예외 조건</span><span>공공요금 전액 부담 · 인센티브 공개 · 지역 의견 수렴 · 비밀유지계약 금지 · 토지 수용 시 시가 150% 보상</span></li>
+      <li><span class="k">여론</span><span>지역 내 건설 지지 9명 중 1명(매사추세츠대 애머스트)</span></li>
+      <li><span class="k">주민투표</span><span>11월 데이터센터 관련 47건 중 건설 측 유리 1건</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>이름은 '모라토리엄'이지만 조건부 중단이다. 전기·물 비용을 지역에 떠넘기지 않고 주민 의견을 듣는 사업은 계속 지을 수 있다. 데이터센터 반대가 한쪽 정당만의 의제가 아니라는 신호지만, 법안은 아직 발의 단계라 통과 여부는 알 수 없다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">TechCrunch — 법안·조건·여론</a>  <a class="source" href="https://www.newstribune.com/news/2026/dec/10/hawley-bill-would-pause-ai-data-center/">News Tribune — 법안 발의</a>
+    <span class="ref-note">테크크런치(12/9 12:53 PST)·뉴스트리뷴(12/10) · 1년 중단·발의는 두 매체 일치 · 다섯 조건·150%·여론 수치·발언은 테크크런치 단일 · 규모 기준(MW)은 2차 출처뿐이라 뺌 (확인 2026-12-14)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">미 공화당 의원도<br>"데이터센터 1년 멈춰라"</p>
+      <p class="cn-s">홀리 상원의원이 AI 데이터센터 신축·증설을 1년 멈추는 법안을 냈어요. 공공요금을 전부 내는 등 다섯 조건을 채우면 예외예요.</p>
+      <p class="cn-num">47건 중 1건|11월 데이터센터 주민투표 중 건설 측 유리</p>
+      <p class="cn-note">법안은 발의 단계 / 토지 수용 땐 시가 150% 보상 조건</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Korea — AI 비서</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">秘</span>
+    <div class="card-top"><span class="topic">국내 출시</span></div>
+    <h2>메타 AI 비서 '뮤즈' 국내 출시, 쇼핑·여행 앱과 연결 — 한국판은 은행·카드·간편결제 정보를 이용자가 원해도 못 본다</h2>
+    <div class="summary">
+      <p>메타가 10일 개인 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시했다. 대화로 목표를 주면 계획을 세워 처리하고, 앱을 닫아도 긴 작업을 이어 간다. 11번가·마이리얼트립·무신사·29CM·쏘카·요기요·지니뮤직·CJ온스타일·CJ올리브영·G마켓 등 국내 서비스와 스포티파이·아고다·알리익스프레스 등 해외 서비스가 연결되며, 기본 기능은 무료다(전자신문).</p>
+      <p>뉴스1 단독 보도에 따르면 한국 이용 규정은 은행 계좌·신용카드·간편결제(네이버페이·카카오페이·토스 등)·대출·보험·투자·연금 계좌 정보의 조회·활용을 막는다. 이용자가 직접 요청해도, 알림·이메일·스크린샷처럼 간접 경로로 얻은 정보도 대상이다. 자체 결제 '월렛' 이용도 제한되고, 금융계좌용 API·MCP 커넥터도 만들 수 없다. 미국에서는 금융정보 연동 서비스 플레이드를 통한 재무 관리 기능을 안내한다(뉴스1).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">출시</span><span>12월 10일 · 기본 기능 무료(유료 구독 별도 ⚠ 변동 가능)</span></li>
+      <li><span class="k">연결</span><span>국내 쇼핑·여행·배달·모빌리티 등 · 해외 스포티파이·아고다·알리익스프레스 등</span></li>
+      <li><span class="k">차단</span><span>은행·카드·간편결제·대출·보험·투자·연금 정보 조회·활용</span></li>
+      <li><span class="k">함께 막힘</span><span>간접 경로로 얻은 금융정보 · 월렛 · 금융계좌용 API·MCP 커넥터</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>같은 앱이어도 나라마다 할 수 있는 일이 다르다. 뉴스1은 한국판의 금융 차단이 마이데이터 허가제를 둔 신용정보법, 전자금융거래법과 맞닿아 있다고 분석했다. 메타가 밝힌 공식 이유는 아니다. AI가 대신 장을 보고 예약하는 것까지는 되지만, 통장을 보고 돈을 관리하는 일은 한국에선 아직 사람 몫이다.</p>
+    </div>
+    <a class="source" href="https://www.etnews.com/20261210000079">전자신문 — 출시·연결 서비스</a>  <a class="source" href="https://www.news1.kr/it-science/internet-platform/6384925">뉴스1 — 금융정보 차단(단독)</a>
+    <span class="ref-note">전자신문(12/10 09:38)·뉴스1(12/13 11:03 업데이트) · 출시일은 두 매체 일치 · 금융정보 차단 세부는 뉴스1 단독(단일 출처) · 전자신문은 '비밀번호·결제수단 정보를 직접 볼 수 없게 설계'까지 서술 (확인 2026-12-14)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">메타 AI 비서 '뮤즈',<br>한국에선 통장 못 본다</p>
+      <p class="cn-s">메타가 개인 AI 에이전트 뮤즈를 국내에 냈어요. 쇼핑·여행 앱과 연결되지만, 은행·카드·간편결제 정보는 이용자가 원해도 볼 수 없어요.</p>
+      <p class="cn-shift">원하면 조회|금융정보|한국판은 원해도 차단</p>
+      <p class="cn-note">12월 10일 출시 · 기본 무료 / 미국판은 금융 연동 안내 · 뉴스1 단독</p>
+      <p class="cn-img">A friendly abstract glowing assistant orb arranging travel tickets, shopping bags and a food delivery box on a wooden table, while a heavy round vault door stays firmly closed and locked in the background, warm colors, calm conceptual illustration, no people, no text, no letters, no numbers, no logos</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 12/7 AI 브리프 이후 한 주를 모델·보안·인프라·정책·국내 AI 서비스로 고르게 골랐습니다. 엔비디아 '팔지 않고 빌려주는' 칩 공급(3번 카드와 엔비디아 주제 겹침), 앤트로픽 사용자 49만 명 인터뷰(회사 자체 조사·수치 단일 출처), 화웨이 어센드 출하(교차 확인 못 함·단위 불분명), 삼성전자 리벨리온 투자(검토 단계·단일 출처), 구글·머코어 협업 중단설(확정 아님), 소규모 기능 업데이트는 제외했습니다.<br>
+    📊 도표(대체 그림 포함): 1번 지속 모드 vs 최대 노력 맞대결, 2번 걸린 시간 큰 숫자, 3번 엔비디아 위험 경고 맞대결, 4번 주민투표 큰 숫자, 5번 금융정보 조회 차단 전환 그림을 카드에 그렸습니다. 본문 인라인 도표는 카드 그림과 같은 값을 반복하게 돼 생략했습니다.<br>
+    모든 수치는 보도·회사 발표 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-14 ai-brief
+         [추적 중인 스토리 현재 상태]
+         오픈AI: 12/11 GPT-6.3 아스트라 · 하루 이상 작업 모드 · 11월 매출 목표 미달(WSJ 인용).
+         공격 AI 교란: 트레이스빗 게임 미끼 실험(카나리아 키).
+         엔스케일 모나크: 공사 단계적 축소·일시 중단 예상 · 자금 조달 목표 2027년 1분기 · 엔비디아 보증 지연 · 엔비디아 10-Q 위험 경고 11개.
+         홀리 데이터센터 모라토리엄 법안: 12/9 발의 · 이후 단계 미정.
+         메타 뮤즈: 12/10 국내 출시 · 한국판 금융정보 차단(뉴스1 단독).
+         [기존 추적 — 새 전개] 엔비디아 동남아 출하 → 12/10 젠슨 황 '소유 유지·임대형' 수출 방식 발표(이번 호 제외, 12/17 러트닉 상원 증언).
+         [기존 추적 — 새 전개 미반영] AI 발견 암호 약점·PQC · TSMC 애리조나 · 아마존 에르고 · 인스타그램 AI 표시 · 딥엑스.
+         [오늘 다룬 항목] ①GPT-6.3 아스트라 ②해킹 AI 게임 미끼 실험 ③엔스케일 데이터센터 공사 중단 ④홀리 데이터센터 모라토리엄 법안 ⑤메타 뮤즈 국내 출시
+         [제외한 항목] 엔비디아 임대형 수출(주제 겹침) · 앤트로픽 49만 명 인터뷰(자체 조사·단일) · 화웨이 어센드(교차 확인 실패) · 삼성-리벨리온(검토 단계) · 구글-머코어(미확정) · 크롬 제미나이·클로드 소규모 업데이트
+         [이미지 시도] AI 그림 cn-img 4장(1·2·3·5번, 대체 그림 함께) · 4번은 정치(입법) 카드라 AI 금지 → 큰 숫자 · 라이선스 분명한 실제 사진 없음
+         [reel-opening: 읽는정보] 카드 1~3 이 맞대결·큰 숫자·맞대결 카드
+         [검토 수정] fact-checker FAIL 7 수정 — 수학 문제 표현, h2 시간 순서, '때로 하루 넘게', 2027년 1분기 귀속(실리콘UK), 공사 '멈춤'→'축소·일시 중단 예고', 홀리 발언 번역(요금 인상 없음 보장 권리 법안), 뮤즈 9곳·3곳(기사에 개수 없음) 삭제 → 5번 그림 전환 그림으로.
+         [reel-scores] 코너 릴스 = 짧은판(카드 1~3). 깊게 파는 릴스는 deep-reel 수습 중이라 무인 루틴에서 만들지 않음.
+         [리서치 도구] mcp__Firecrawl__* 호출 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
