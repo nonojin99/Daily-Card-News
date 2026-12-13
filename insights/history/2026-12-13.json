@@ -1,10 +1,10 @@
 {
- "collected_kst": "2026-12-13 00:45",
+ "collected_kst": "2026-12-13 23:41",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-12T15:45:18.222238Z",
+   "checked_at": "2026-12-13T14:40:35.805701Z",
    "media": [
     {
      "id": "17956100592341690",
@@ -16,16 +16,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 24,
-      "reach": 24,
+      "views": 26,
+      "reach": 26,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1259,
-      "ig_reels_video_view_total_time": 28974,
-      "reels_skip_rate": 100
+      "ig_reels_avg_watch_time": 1553,
+      "ig_reels_video_view_total_time": 40389,
+      "reels_skip_rate": 96
      }
     },
     {
@@ -38,15 +38,15 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 26,
-      "reach": 24,
+      "views": 27,
+      "reach": 25,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 995,
-      "ig_reels_video_view_total_time": 23884,
+      "ig_reels_avg_watch_time": 1052,
+      "ig_reels_video_view_total_time": 26308,
       "reels_skip_rate": 100
      }
     },
@@ -165,7 +165,7 @@
      "permalink": "https://www.instagram.com/p/DggH_IaCZNc/",
      "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/5~6)에 쓸 카드만 모았어요 · 대구크리스마스페어 6일까지 · 토 ",
      "metrics": {
-      "views": 19,
+      "views": 20,
       "reach": 7,
       "likes": 0,
       "comments": 0,
@@ -181,7 +181,7 @@
      "permalink": "https://www.instagram.com/p/DggH4odiem7/",
      "first_line": "[여행] 주말 겨울비, 중부는 토 밤~일 새벽 최강 · 웰리힐리파크 4일 개장 · 부산 광복로 트리축제 1월 31일까지 · 엔화 100엔당 82",
      "metrics": {
-      "views": 16,
+      "views": 17,
       "reach": 7,
       "likes": 0,
       "comments": 0,
@@ -264,16 +264,16 @@
      "variant": "short",
      "opening": "motion",
      "metrics": {
-      "views": 157,
-      "reach": 145,
+      "views": 159,
+      "reach": 146,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2934,
-      "ig_reels_video_view_total_time": 428503,
-      "reels_skip_rate": 62.3
+      "ig_reels_avg_watch_time": 2942,
+      "ig_reels_video_view_total_time": 435562,
+      "reels_skip_rate": 62.2
      }
     },
     {
@@ -549,7 +549,7 @@
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-12T15:45:34.040530Z",
+   "checked_at": "2026-12-13T14:40:53.358857Z",
    "media": [
     {
      "id": "18159099655528996",
