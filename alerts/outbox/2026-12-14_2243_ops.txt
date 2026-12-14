@@ -1,5 +1,5 @@
 ⚠ [운영 감시] 문제 3건
-1. 카카오 토큰 만료(12/13 22시~) 알림 전부 실패 — 재발급·시크릿 교체
-2. Score alert 꺼짐 → 21:07 AI 릴스 미게시 — 워크플로 Enable 또는 reels 수동 실행
-3. 출처장 @hannun.sports 문구 — app 수정 승인 필요
+1.카카오 토큰 만료(12/13~) 알림 실패—재발급
+2.Score alert 꺼짐→21:07 AI 릴스 미게시—Enable
+3.출처장 @hannun.sports 문구—app 수정 승인
 nonojin99.github.io/Daily-Card-News/app/
