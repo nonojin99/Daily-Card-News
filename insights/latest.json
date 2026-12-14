@@ -1,11 +1,27 @@
 {
- "collected_kst": "2026-12-13 23:41",
+ "collected_kst": "2026-12-15 00:57",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-13T14:40:35.805701Z",
+   "checked_at": "2026-12-14T15:57:30.081348Z",
    "media": [
+    {
+     "id": "18040049351665273",
+     "type": "FEED",
+     "timestamp": "2026-12-14T02:59:03+0000",
+     "permalink": "https://www.instagram.com/p/Dg6b5GAFGHa/",
+     "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
+     "metrics": {
+      "views": 4,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17956100592341690",
      "type": "REELS",
@@ -283,8 +299,8 @@
      "permalink": "https://www.instagram.com/p/DgVvgbBD303/",
      "first_line": "[AI·테크] 엔비디아 동남아 4개국 출하 중단·중국 암시장 B300 서버 300만 달러 · 캐릭터AI 대화 기록 2,100만 계정 경매 · A",
      "metrics": {
-      "views": 11,
-      "reach": 4,
+      "views": 12,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -523,33 +539,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18136157407827494",
-     "type": "FEED",
-     "timestamp": "2026-11-24T02:45:09+0000",
-     "permalink": "https://www.instagram.com/p/DgG6Z41DMjN/",
-     "first_line": "[💰 머니] 26일 금통위 3.25% 인상 전망 · 환율 장중 1,351.6원 · 은행 약관 73개 조항 시정 요청",
-     "metrics": {
-      "views": 8,
-      "reach": 4,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 132
+   "posts": 134
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-13T14:40:53.358857Z",
+   "checked_at": "2026-12-14T15:57:42.750127Z",
    "media": [
     {
      "id": "18159099655528996",
