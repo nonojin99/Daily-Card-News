@@ -1,7 +1,16 @@
 {
-  "generated": "2026-12-13T21:01:53Z",
-  "count": 414,
+  "generated": "2026-12-14T20:52:33Z",
+  "count": 415,
   "files": [
+    {
+      "date": "2026-12-15",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "15",
+      "type": "daily",
+      "path": "2026-12-15_daily-brief.html"
+    },
     {
       "date": "2026-12-14",
       "month": "2026-12",
