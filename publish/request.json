@@ -2,12 +2,20 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-14_ai-brief",
-   "caption": "captions/2026-12-14_ai.txt",
+   "media": "cards/2026-12/2026-12-15_money-brief",
+   "caption": "captions/2026-12-15_money.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-15_health-brief",
+   "caption": "captions/2026-12-15_health.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/14 월 AI 브리프 캐러셀 7장(AI 그림 4장). 카드 2단계 3회+재확인 PASS. 실물 JPG 1회차 FAIL(카드 1 그림 속 'AI' 글자) → 카드 1·2 그림 재생성 → 2회차 PASS. 릴스는 evening(21:07). 12/8 머니·헬스 항목은 지난 날짜라 삭제."
+ "note": "12/15 화 서브 플러스 — 머니 캐러셀 7장(AI 그림 4장) → 헬스 캐러셀 6장(AI 그림 3장) 순. 카드 2단계 각 2회 PASS, 실물 JPG·캡션 1회차 PASS. 릴스는 evening(21:07). 12/14 AI 항목은 지난 날짜라 삭제."
 }
