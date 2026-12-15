@@ -1,11 +1,109 @@
 {
- "collected_kst": "2026-12-15 00:57",
+ "collected_kst": "2026-12-16 05:34",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-14T15:57:30.081348Z",
+   "checked_at": "2026-12-15T20:34:23.452607Z",
    "media": [
+    {
+     "id": "18596110816069486",
+     "type": "REELS",
+     "timestamp": "2026-12-15T12:54:47+0000",
+     "permalink": "https://www.instagram.com/reel/Dg-E1CrzF2-/",
+     "first_line": "[💰 머니] 석유 상한 60원↓인데 주유소 휘발유는 8.02원↓ · 우리은행 5년 고정 5.24% · 6개월 무이자는 농협뿐 💰",
+     "tag": "💰 머니",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 31,
+      "reach": 27,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1378,
+      "ig_reels_video_view_total_time": 37208,
+      "reels_skip_rate": 96.3
+     }
+    },
+    {
+     "id": "17986380623944260",
+     "type": "REELS",
+     "timestamp": "2026-12-15T12:53:55+0000",
+     "permalink": "https://www.instagram.com/reel/Dg-EtmTOfIs/",
+     "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 혈액 대장암 검사 초기 연구 🩺",
+     "tag": "🩺 헬스",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 13,
+      "reach": 12,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2485,
+      "ig_reels_video_view_total_time": 29830,
+      "reels_skip_rate": 91.7
+     }
+    },
+    {
+     "id": "18204674722387315",
+     "type": "REELS",
+     "timestamp": "2026-12-15T10:00:36+0000",
+     "permalink": "https://www.instagram.com/reel/Dg9w4OZu-aT/",
+     "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
+     "tag": "AI·테크",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 115,
+      "reach": 109,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2056,
+      "ig_reels_video_view_total_time": 224126,
+      "reels_skip_rate": 83.5
+     }
+    },
+    {
+     "id": "17984333325154469",
+     "type": "FEED",
+     "timestamp": "2026-12-15T00:58:11+0000",
+     "permalink": "https://www.instagram.com/p/Dg8y1xMFJ9e/",
+     "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 니파 입국 신고",
+     "metrics": {
+      "views": 4,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18096975725230019",
+     "type": "FEED",
+     "timestamp": "2026-12-15T00:57:33+0000",
+     "permalink": "https://www.instagram.com/p/Dg8yw9PlJkB/",
+     "first_line": "[💰 머니] 석유 상한 60원↓·주유소 휘발유 8.02원↓ · 우리은행 5년 고정 5.24% · 고향사랑기부 12/31 마감",
+     "metrics": {
+      "views": 4,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18040049351665273",
      "type": "FEED",
@@ -13,7 +111,7 @@
      "permalink": "https://www.instagram.com/p/Dg6b5GAFGHa/",
      "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
      "metrics": {
-      "views": 4,
+      "views": 5,
       "reach": 2,
       "likes": 0,
       "comments": 0,
@@ -447,109 +545,17 @@
       "ig_reels_video_view_total_time": 288800,
       "reels_skip_rate": 78.8
      }
-    },
-    {
-     "id": "18130412092968397",
-     "type": "FEED",
-     "timestamp": "2026-11-25T01:06:15+0000",
-     "permalink": "https://www.instagram.com/p/DgJT3I8li1t/",
-     "first_line": "[📺 OTT·게임] 푸른길 공개 사흘 만에 비영어 쇼 7위 230만 · 재혼 황후 25일 완결 · GTA 6 첫날 37억 9천만 달러",
-     "metrics": {
-      "views": 14,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18418836010086197",
-     "type": "FEED",
-     "timestamp": "2026-11-24T20:58:25+0000",
-     "permalink": "https://www.instagram.com/p/DgI3hJGGZaD/",
-     "first_line": "[문화] 샤갈 원작 65점 여의도에 · 쿤스트하우스 취리히 소장품 85점 국립중앙박물관 · 박훈정 〈슬픈 열대〉 개봉 — 11월 25일 문화 브",
-     "metrics": {
-      "views": 14,
-      "reach": 6,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18242625526319409",
-     "type": "REELS",
-     "timestamp": "2026-11-24T12:12:17+0000",
-     "permalink": "https://www.instagram.com/reel/DgH7QpwmSfu/",
-     "first_line": "[💰 머니] 26일 금통위 3.25% 인상 전망 · 환율 장중 1,351.6원 · 은행 약관 73개 💰",
-     "tag": "💰 머니",
-     "variant": "short",
-     "opening": "motion",
-     "metrics": {
-      "views": 113,
-      "reach": 103,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1964,
-      "ig_reels_video_view_total_time": 202349,
-      "reels_skip_rate": 89.3
-     }
-    },
-    {
-     "id": "18122746025103097",
-     "type": "REELS",
-     "timestamp": "2026-11-24T12:11:36+0000",
-     "permalink": "https://www.instagram.com/reel/DgH7LlDCKTF/",
-     "first_line": "[🩺 헬스] 독감 입원 926명 · 경남 창원 콜레라 10년 만 · 항생제 44.2%는 가축 🩺",
-     "tag": "🩺 헬스",
-     "variant": "short",
-     "opening": "motion",
-     "metrics": {
-      "views": 115,
-      "reach": 107,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1888,
-      "ig_reels_video_view_total_time": 200223,
-      "reels_skip_rate": 89.5
-     }
-    },
-    {
-     "id": "18129454819857867",
-     "type": "FEED",
-     "timestamp": "2026-11-24T02:45:57+0000",
-     "permalink": "https://www.instagram.com/p/DgG6ejtjLRf/",
-     "first_line": "[🩺 헬스] 독감 입원 한 주 새 639명→926명 · 경남 창원 콜레라 10년 만 · 항생제 44.2%는 가축",
-     "metrics": {
-      "views": 10,
-      "reach": 4,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 134
+   "posts": 141
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-14T15:57:42.750127Z",
+   "checked_at": "2026-12-15T20:34:35.267846Z",
    "media": [
     {
      "id": "18159099655528996",
