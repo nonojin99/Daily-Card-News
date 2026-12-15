@@ -1,0 +1,5 @@
+⚠ [운영 감시] 문제 3건 — 카카오 알림 24시간째 실패(토큰 만료 KOE322)
+- 인가 코드 새로 받아 10분 안에 Kakao reauth 실행
+- 12/14 AI 릴스 22시간 지연 게시(Score alert 꺼짐, 지금 복구)
+- 매시 예약 실행 다수 누락, 내일 재확인
+nonojin99.github.io/Daily-Card-News/app/
