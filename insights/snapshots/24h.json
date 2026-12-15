@@ -3974,5 +3974,22 @@
    "ig_reels_video_view_total_time": 23884,
    "reels_skip_rate": 100
   }
+ },
+ "main:18040049351665273": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-14T02:59:03+0000",
+  "snapshot_utc": "2026-12-15T04:57:30Z",
+  "age_h": 26.0,
+  "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
+  "metrics": {
+   "views": 5,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
