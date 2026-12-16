@@ -7,7 +7,15 @@
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-16_ott-brief",
+   "caption": "captions/2026-12-16_ott.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
   }
  ],
- "note": "12/16 수 06:00 — 문화 캐러셀 8장(AI 그림 5장). 카드 2단계 2회 PASS, 실물 JPG·캡션 1회차 PASS. 릴스 없음(수요일 릴스는 09:30 OTT). 12/15 머니·헬스 항목은 지난 날짜라 삭제."
+ "note": "12/16 수 06:00 — 문화 캐러셀 8장(AI 그림 5장). 카드 2단계 2회 PASS, 실물 JPG·캡션 1회차 PASS. 릴스 없음(수요일 릴스는 09:30 OTT). 12/15 머니·헬스 항목은 지난 날짜라 삭제. | 12/16 수 09:30 — OTT 캐러셀 8장(AI 그림 6장). 카드 2단계 2회 PASS, 실물 JPG 1회차 FAIL 2(AI 그림 속 글자 — 카드 3·5 재생성) → 2회차 PASS. 릴스는 publish/evening/2026-12-16_ott.json(21:07)."
 }
