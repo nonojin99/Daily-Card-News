@@ -1,11 +1,65 @@
 {
- "collected_kst": "2026-12-16 05:34",
+ "collected_kst": "2026-12-16 21:39",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-15T20:34:23.452607Z",
+   "checked_at": "2026-12-16T12:38:48.100828Z",
    "media": [
+    {
+     "id": "17930633145201020",
+     "type": "REELS",
+     "timestamp": "2026-12-16T12:11:02+0000",
+     "permalink": "https://www.instagram.com/reel/DhAkmZhgv19/",
+     "first_line": "[📺 OTT·게임] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 7.0% · 패스 오브 엑자일 2 무료 전환 📺",
+     "tag": "📺 OTT·게임",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 2,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18117722714271224",
+     "type": "FEED",
+     "timestamp": "2026-12-16T01:46:03+0000",
+     "permalink": "https://www.instagram.com/p/Dg_dG7OG0K4/",
+     "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 전국 7.0% · 패스 오브 엑자일 2 스팀 동접 68만",
+     "metrics": {
+      "views": 5,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17907235707373467",
+     "type": "FEED",
+     "timestamp": "2026-12-15T21:02:57+0000",
+     "permalink": "https://www.instagram.com/p/Dg-8tlCiezg/",
+     "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
+     "metrics": {
+      "views": 9,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18596110816069486",
      "type": "REELS",
@@ -16,16 +70,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 31,
-      "reach": 27,
+      "views": 33,
+      "reach": 29,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1378,
-      "ig_reels_video_view_total_time": 37208,
-      "reels_skip_rate": 96.3
+      "ig_reels_avg_watch_time": 1550,
+      "ig_reels_video_view_total_time": 44965,
+      "reels_skip_rate": 89.7
      }
     },
     {
@@ -38,16 +92,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 13,
-      "reach": 12,
+      "views": 21,
+      "reach": 18,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2485,
-      "ig_reels_video_view_total_time": 29830,
-      "reels_skip_rate": 91.7
+      "ig_reels_avg_watch_time": 2511,
+      "ig_reels_video_view_total_time": 45200,
+      "reels_skip_rate": 94.4
      }
     },
     {
@@ -60,16 +114,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 115,
-      "reach": 109,
+      "views": 118,
+      "reach": 111,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2056,
-      "ig_reels_video_view_total_time": 224126,
-      "reels_skip_rate": 83.5
+      "ig_reels_avg_watch_time": 2165,
+      "ig_reels_video_view_total_time": 240327,
+      "reels_skip_rate": 82.9
      }
     },
     {
@@ -79,7 +133,7 @@
      "permalink": "https://www.instagram.com/p/Dg8y1xMFJ9e/",
      "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 니파 입국 신고",
      "metrics": {
-      "views": 4,
+      "views": 5,
       "reach": 3,
       "likes": 0,
       "comments": 0,
@@ -95,7 +149,7 @@
      "permalink": "https://www.instagram.com/p/Dg8yw9PlJkB/",
      "first_line": "[💰 머니] 석유 상한 60원↓·주유소 휘발유 8.02원↓ · 우리은행 5년 고정 5.24% · 고향사랑기부 12/31 마감",
      "metrics": {
-      "views": 4,
+      "views": 5,
       "reach": 3,
       "likes": 0,
       "comments": 0,
@@ -225,8 +279,8 @@
      "permalink": "https://www.instagram.com/p/DgnxBc8G6xr/",
      "first_line": "[AI·테크] 오픈AI·앤트로픽이 찾은 암호 약점, 클라우드플레어 양자내성암호 전환 2027년으로 · TSMC 애리조나 1,000억 달러 추가 ",
      "metrics": {
-      "views": 12,
-      "reach": 4,
+      "views": 16,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -491,71 +545,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18157622815534356",
-     "type": "FEED",
-     "timestamp": "2026-11-26T01:07:50+0000",
-     "permalink": "https://www.instagram.com/p/DgL420wDSiv/",
-     "first_line": "[🍜 푸드] 가로수길 머랭롤 대기 2~3시간 · GS25 식물원 김밥 한 달 100만 개 · 투썸 케이크 예약가 3만 7,800원",
-     "metrics": {
-      "views": 17,
-      "reach": 6,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18031035614703773",
-     "type": "FEED",
-     "timestamp": "2026-11-25T20:58:20+0000",
-     "permalink": "https://www.instagram.com/p/DgLcSROFLsP/",
-     "first_line": "[주말 액티비티] 해운대 빛축제 28일 점등 · 파주 장단콩축제 부스 342곳 · 전주 김장 10kg 세트 69,000원 — 11월 26일 액티",
-     "metrics": {
-      "views": 15,
-      "reach": 6,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18125708045472980",
-     "type": "REELS",
-     "timestamp": "2026-11-25T12:11:01+0000",
-     "permalink": "https://www.instagram.com/reel/DgKf63oTyCC/",
-     "first_line": "[📺 OTT·게임] 푸른길 사흘 만에 비영어 쇼 7위 · 재혼 황후 25일 완결 · GTA 6 첫날 37억 9천만 달러 📺",
-     "tag": "📺 OTT·게임",
-     "variant": "short",
-     "opening": "motion",
-     "metrics": {
-      "views": 117,
-      "reach": 106,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2724,
-      "ig_reels_video_view_total_time": 288800,
-      "reels_skip_rate": 78.8
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 141
+   "posts": 146
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-15T20:34:35.267846Z",
+   "checked_at": "2026-12-16T12:39:07.147414Z",
    "media": [
     {
      "id": "18159099655528996",
