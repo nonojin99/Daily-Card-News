@@ -3991,5 +3991,39 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:17984333325154469": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-15T00:58:11+0000",
+  "snapshot_utc": "2026-12-16T01:01:47Z",
+  "age_h": 24.1,
+  "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 니파 입국 신고",
+  "metrics": {
+   "views": 4,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18096975725230019": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-15T00:57:33+0000",
+  "snapshot_utc": "2026-12-16T01:01:47Z",
+  "age_h": 24.1,
+  "first_line": "[💰 머니] 석유 상한 60원↓·주유소 휘발유 8.02원↓ · 우리은행 5년 고정 5.24% · 고향사랑기부 12/31 마감",
+  "metrics": {
+   "views": 5,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
