@@ -1,7 +1,25 @@
 {
-  "generated": "2026-12-16T01:42:13Z",
-  "count": 420,
+  "generated": "2026-12-16T20:53:37Z",
+  "count": 422,
   "files": [
+    {
+      "date": "2026-12-17",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "17",
+      "type": "daily",
+      "path": "2026-12-17_daily-brief.html"
+    },
+    {
+      "date": "2026-12-17",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "17",
+      "type": "activity",
+      "path": "2026-12-17_activity-brief.html"
+    },
     {
       "date": "2026-12-16",
       "month": "2026-12",
