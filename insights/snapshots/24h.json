@@ -4045,5 +4045,62 @@
    "ig_reels_video_view_total_time": 240327,
    "reels_skip_rate": 82.9
   }
+ },
+ "main:17907235707373467": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-15T21:02:57+0000",
+  "snapshot_utc": "2026-12-16T21:39:52Z",
+  "age_h": 24.6,
+  "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
+  "metrics": {
+   "views": 14,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18596110816069486": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-15T12:54:47+0000",
+  "snapshot_utc": "2026-12-16T21:39:52Z",
+  "age_h": 32.8,
+  "first_line": "[💰 머니] 석유 상한 60원↓인데 주유소 휘발유는 8.02원↓ · 우리은행 5년 고정 5.24% · 6개월 무이자는 농협뿐 💰",
+  "metrics": {
+   "views": 33,
+   "reach": 29,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1550,
+   "ig_reels_video_view_total_time": 44965,
+   "reels_skip_rate": 89.7
+  }
+ },
+ "main:17986380623944260": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-15T12:53:55+0000",
+  "snapshot_utc": "2026-12-16T21:39:52Z",
+  "age_h": 32.8,
+  "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 혈액 대장암 검사 초기 연구 🩺",
+  "metrics": {
+   "views": 21,
+   "reach": 18,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2511,
+   "ig_reels_video_view_total_time": 45200,
+   "reels_skip_rate": 94.4
+  }
  }
 }
