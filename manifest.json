@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T20:58:05Z",
-  "count": 419,
+  "generated": "2026-12-16T00:55:01Z",
+  "count": 420,
   "files": [
     {
       "date": "2026-12-16",
@@ -19,6 +19,15 @@
       "day": "16",
       "type": "culture",
       "path": "2026-12-16_culture-brief.html"
+    },
+    {
+      "date": "2026-12-16",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "16",
+      "type": "ott",
+      "path": "2026-12-16_ott-brief.html"
     },
     {
       "date": "2026-12-15",
