@@ -2,20 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-17_activity-brief",
-   "caption": "captions/2026-12-17_activity.txt",
-   "dry_run": "false",
-   "is_ai": "true",
-   "review": "required"
-  },
-  {
-   "kind": "carousel",
-   "media": "cards/2026-12/2026-12-17_food-brief",
-   "caption": "captions/2026-12-17_food.txt",
+   "media": "cards/2026-12/2026-12-18_weekend",
+   "caption": "captions/2026-12-18_weekend.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/17 목 06:00 액티비티 캐러셀(유지) + 09:30 푸드 캐러셀 8장(AI 그림 6장). 푸드: 팩트체크 FAIL 4 수정, 카드 2단계 3회차 PASS, 실물 JPG PASS·캡션 1건 수정. 릴스 없음(목요일)."
+ "note": "12/18 금 주말 뭐하지 캐러셀 10장(목 액티비티 4 + 금 여행 2 + 수 문화 2, 실물 검수 2회 PASS). 여행 캐러셀은 카드4 AI 그림 실물 검수 FAIL(창밖 여객기 실루엣)로 이번 요청에서 뺌. 릴스 없음(금요일)."
 }
