@@ -4102,5 +4102,22 @@
    "ig_reels_video_view_total_time": 45200,
    "reels_skip_rate": 94.4
   }
+ },
+ "main:18117722714271224": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-16T01:46:03+0000",
+  "snapshot_utc": "2026-12-17T02:15:11Z",
+  "age_h": 24.5,
+  "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 전국 7.0% · 패스 오브 엑자일 2 스팀 동접 68만",
+  "metrics": {
+   "views": 9,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
