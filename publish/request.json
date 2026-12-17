@@ -7,7 +7,15 @@
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-17_food-brief",
+   "caption": "captions/2026-12-17_food.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
   }
  ],
- "note": "12/17 목 06:00 — 액티비티 캐러셀 7장(AI 그림 5장). 카드 2단계 메인 2회·액티비티 3회 PASS, 실물 JPG 1회차 FAIL 1(카드3 문구) → 2회차 PASS(카드2 그림 재생성). 릴스 없음(목요일). 12/16 문화·OTT 항목은 지난 날짜라 삭제."
+ "note": "12/17 목 06:00 액티비티 캐러셀(유지) + 09:30 푸드 캐러셀 8장(AI 그림 6장). 푸드: 팩트체크 FAIL 4 수정, 카드 2단계 3회차 PASS, 실물 JPG PASS·캡션 1건 수정. 릴스 없음(목요일)."
 }
