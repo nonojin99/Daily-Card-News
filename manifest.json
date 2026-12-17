@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:55:11Z",
+  "generated": "2026-12-17T21:00:17Z",
   "count": 425,
   "files": [
     {
@@ -134,8 +134,8 @@
       "year": "2026",
       "mon": "12",
       "day": "08",
-      "type": "money",
-      "path": "2026-12-08_money-brief.html"
+      "type": "health",
+      "path": "2026-12-08_health-brief.html"
     },
     {
       "date": "2026-12-08",
@@ -143,8 +143,8 @@
       "year": "2026",
       "mon": "12",
       "day": "08",
-      "type": "health",
-      "path": "2026-12-08_health-brief.html"
+      "type": "money",
+      "path": "2026-12-08_money-brief.html"
     },
     {
       "date": "2026-12-07",
@@ -224,8 +224,8 @@
       "year": "2026",
       "mon": "12",
       "day": "03",
-      "type": "food",
-      "path": "2026-12-03_food-brief.html"
+      "type": "activity",
+      "path": "2026-12-03_activity-brief.html"
     },
     {
       "date": "2026-12-03",
@@ -233,8 +233,8 @@
       "year": "2026",
       "mon": "12",
       "day": "03",
-      "type": "activity",
-      "path": "2026-12-03_activity-brief.html"
+      "type": "food",
+      "path": "2026-12-03_food-brief.html"
     },
     {
       "date": "2026-12-02",
@@ -395,8 +395,8 @@
       "year": "2026",
       "mon": "11",
       "day": "25",
-      "type": "culture",
-      "path": "2026-11-25_culture-brief.html"
+      "type": "ott",
+      "path": "2026-11-25_ott-brief.html"
     },
     {
       "date": "2026-11-25",
@@ -404,8 +404,8 @@
       "year": "2026",
       "mon": "11",
       "day": "25",
-      "type": "ott",
-      "path": "2026-11-25_ott-brief.html"
+      "type": "culture",
+      "path": "2026-11-25_culture-brief.html"
     },
     {
       "date": "2026-11-24",
@@ -422,8 +422,8 @@
       "year": "2026",
       "mon": "11",
       "day": "24",
-      "type": "money",
-      "path": "2026-11-24_money-brief.html"
+      "type": "health",
+      "path": "2026-11-24_health-brief.html"
     },
     {
       "date": "2026-11-24",
@@ -431,8 +431,8 @@
       "year": "2026",
       "mon": "11",
       "day": "24",
-      "type": "health",
-      "path": "2026-11-24_health-brief.html"
+      "type": "money",
+      "path": "2026-11-24_money-brief.html"
     },
     {
       "date": "2026-11-23",
@@ -512,6 +512,15 @@
       "year": "2026",
       "mon": "11",
       "day": "19",
+      "type": "food",
+      "path": "2026-11-19_food-brief.html"
+    },
+    {
+      "date": "2026-11-19",
+      "month": "2026-11",
+      "year": "2026",
+      "mon": "11",
+      "day": "19",
       "type": "activity",
       "path": "2026-11-19_activity-brief.html"
     },
@@ -523,15 +532,6 @@
       "day": "19",
       "type": "esports",
       "path": "2026-11-19_esports-brief.html"
-    },
-    {
-      "date": "2026-11-19",
-      "month": "2026-11",
-      "year": "2026",
-      "mon": "11",
-      "day": "19",
-      "type": "food",
-      "path": "2026-11-19_food-brief.html"
     },
     {
       "date": "2026-11-19",
@@ -584,24 +584,6 @@
       "year": "2026",
       "mon": "11",
       "day": "17",
-      "type": "money",
-      "path": "2026-11-17_money-brief.html"
-    },
-    {
-      "date": "2026-11-17",
-      "month": "2026-11",
-      "year": "2026",
-      "mon": "11",
-      "day": "17",
-      "type": "baseball",
-      "path": "2026-11-17_baseball-brief.html"
-    },
-    {
-      "date": "2026-11-17",
-      "month": "2026-11",
-      "year": "2026",
-      "mon": "11",
-      "day": "17",
       "type": "esports",
       "path": "2026-11-17_esports-brief.html"
     },
@@ -622,6 +604,24 @@
       "day": "17",
       "type": "football",
       "path": "2026-11-17_football-brief.html"
+    },
+    {
+      "date": "2026-11-17",
+      "month": "2026-11",
+      "year": "2026",
+      "mon": "11",
+      "day": "17",
+      "type": "money",
+      "path": "2026-11-17_money-brief.html"
+    },
+    {
+      "date": "2026-11-17",
+      "month": "2026-11",
+      "year": "2026",
+      "mon": "11",
+      "day": "17",
+      "type": "baseball",
+      "path": "2026-11-17_baseball-brief.html"
     },
     {
       "date": "2026-11-16",
@@ -647,8 +647,8 @@
       "year": "2026",
       "mon": "11",
       "day": "16",
-      "type": "event",
-      "path": "2026-11-16_event-brief.html"
+      "type": "football",
+      "path": "2026-11-16_football-brief.html"
     },
     {
       "date": "2026-11-16",
@@ -665,8 +665,8 @@
       "year": "2026",
       "mon": "11",
       "day": "16",
-      "type": "football",
-      "path": "2026-11-16_football-brief.html"
+      "type": "event",
+      "path": "2026-11-16_event-brief.html"
     },
     {
       "date": "2026-11-14",
@@ -701,8 +701,8 @@
       "year": "2026",
       "mon": "11",
       "day": "13",
-      "type": "esports",
-      "path": "2026-11-13_esports-brief.html"
+      "type": "travel",
+      "path": "2026-11-13_travel-brief.html"
     },
     {
       "date": "2026-11-13",
@@ -710,8 +710,8 @@
       "year": "2026",
       "mon": "11",
       "day": "13",
-      "type": "football",
-      "path": "2026-11-13_football-brief.html"
+      "type": "esports",
+      "path": "2026-11-13_esports-brief.html"
     },
     {
       "date": "2026-11-13",
@@ -728,8 +728,8 @@
       "year": "2026",
       "mon": "11",
       "day": "13",
-      "type": "travel",
-      "path": "2026-11-13_travel-brief.html"
+      "type": "football",
+      "path": "2026-11-13_football-brief.html"
     },
     {
       "date": "2026-11-12",
@@ -791,15 +791,6 @@
       "year": "2026",
       "mon": "11",
       "day": "11",
-      "type": "culture",
-      "path": "2026-11-11_culture-brief.html"
-    },
-    {
-      "date": "2026-11-11",
-      "month": "2026-11",
-      "year": "2026",
-      "mon": "11",
-      "day": "11",
       "type": "ott",
       "path": "2026-11-11_ott-brief.html"
     },
@@ -811,6 +802,15 @@
       "day": "11",
       "type": "football",
       "path": "2026-11-11_football-brief.html"
+    },
+    {
+      "date": "2026-11-11",
+      "month": "2026-11",
+      "year": "2026",
+      "mon": "11",
+      "day": "11",
+      "type": "culture",
+      "path": "2026-11-11_culture-brief.html"
     },
     {
       "date": "2026-11-10",
@@ -827,8 +827,8 @@
       "year": "2026",
       "mon": "11",
       "day": "10",
-      "type": "baseball",
-      "path": "2026-11-10_baseball-brief.html"
+      "type": "money",
+      "path": "2026-11-10_money-brief.html"
     },
     {
       "date": "2026-11-10",
@@ -845,8 +845,8 @@
       "year": "2026",
       "mon": "11",
       "day": "10",
-      "type": "money",
-      "path": "2026-11-10_money-brief.html"
+      "type": "baseball",
+      "path": "2026-11-10_baseball-brief.html"
     },
     {
       "date": "2026-11-09",
@@ -890,8 +890,8 @@
       "year": "2026",
       "mon": "11",
       "day": "08",
-      "type": "football",
-      "path": "2026-11-08_football-brief.html"
+      "type": "science",
+      "path": "2026-11-08_science-brief.html"
     },
     {
       "date": "2026-11-08",
@@ -908,8 +908,8 @@
       "year": "2026",
       "mon": "11",
       "day": "08",
-      "type": "science",
-      "path": "2026-11-08_science-brief.html"
+      "type": "football",
+      "path": "2026-11-08_football-brief.html"
     },
     {
       "date": "2026-11-07",
@@ -944,8 +944,8 @@
       "year": "2026",
       "mon": "11",
       "day": "06",
-      "type": "baseball",
-      "path": "2026-11-06_baseball-brief.html"
+      "type": "football",
+      "path": "2026-11-06_football-brief.html"
     },
     {
       "date": "2026-11-06",
@@ -962,8 +962,8 @@
       "year": "2026",
       "mon": "11",
       "day": "06",
-      "type": "football",
-      "path": "2026-11-06_football-brief.html"
+      "type": "baseball",
+      "path": "2026-11-06_baseball-brief.html"
     },
     {
       "date": "2026-11-05",
@@ -973,6 +973,15 @@
       "day": "05",
       "type": "daily",
       "path": "2026-11-05_daily-brief.html"
+    },
+    {
+      "date": "2026-11-05",
+      "month": "2026-11",
+      "year": "2026",
+      "mon": "11",
+      "day": "05",
+      "type": "football",
+      "path": "2026-11-05_football-brief.html"
     },
     {
       "date": "2026-11-05",
@@ -993,15 +1002,6 @@
       "path": "2026-11-05_food-brief.html"
     },
     {
-      "date": "2026-11-05",
-      "month": "2026-11",
-      "year": "2026",
-      "mon": "11",
-      "day": "05",
-      "type": "football",
-      "path": "2026-11-05_football-brief.html"
-    },
-    {
       "date": "2026-11-04",
       "month": "2026-11",
       "year": "2026",
@@ -1016,8 +1016,8 @@
       "year": "2026",
       "mon": "11",
       "day": "04",
-      "type": "football",
-      "path": "2026-11-04_football-brief.html"
+      "type": "culture",
+      "path": "2026-11-04_culture-brief.html"
     },
     {
       "date": "2026-11-04",
@@ -1034,8 +1034,8 @@
       "year": "2026",
       "mon": "11",
       "day": "04",
-      "type": "ott",
-      "path": "2026-11-04_ott-brief.html"
+      "type": "football",
+      "path": "2026-11-04_football-brief.html"
     },
     {
       "date": "2026-11-04",
@@ -1043,8 +1043,8 @@
       "year": "2026",
       "mon": "11",
       "day": "04",
-      "type": "culture",
-      "path": "2026-11-04_culture-brief.html"
+      "type": "ott",
+      "path": "2026-11-04_ott-brief.html"
     },
     {
       "date": "2026-11-03",
@@ -1061,17 +1061,8 @@
       "year": "2026",
       "mon": "11",
       "day": "03",
-      "type": "health",
-      "path": "2026-11-03_health-brief.html"
-    },
-    {
-      "date": "2026-11-03",
-      "month": "2026-11",
-      "year": "2026",
-      "mon": "11",
-      "day": "03",
-      "type": "baseball",
-      "path": "2026-11-03_baseball-brief.html"
+      "type": "football",
+      "path": "2026-11-03_football-brief.html"
     },
     {
       "date": "2026-11-03",
@@ -1088,8 +1079,17 @@
       "year": "2026",
       "mon": "11",
       "day": "03",
-      "type": "football",
-      "path": "2026-11-03_football-brief.html"
+      "type": "baseball",
+      "path": "2026-11-03_baseball-brief.html"
+    },
+    {
+      "date": "2026-11-03",
+      "month": "2026-11",
+      "year": "2026",
+      "mon": "11",
+      "day": "03",
+      "type": "health",
+      "path": "2026-11-03_health-brief.html"
     },
     {
       "date": "2026-11-02",
@@ -1106,8 +1106,8 @@
       "year": "2026",
       "mon": "11",
       "day": "02",
-      "type": "ai",
-      "path": "2026-11-02_ai-brief.html"
+      "type": "football",
+      "path": "2026-11-02_football-brief.html"
     },
     {
       "date": "2026-11-02",
@@ -1115,8 +1115,8 @@
       "year": "2026",
       "mon": "11",
       "day": "02",
-      "type": "football",
-      "path": "2026-11-02_football-brief.html"
+      "type": "ai",
+      "path": "2026-11-02_ai-brief.html"
     },
     {
       "date": "2026-11-01",
@@ -1187,15 +1187,6 @@
       "year": "2026",
       "mon": "10",
       "day": "30",
-      "type": "baseball",
-      "path": "2026-10-30_baseball-brief.html"
-    },
-    {
-      "date": "2026-10-30",
-      "month": "2026-10",
-      "year": "2026",
-      "mon": "10",
-      "day": "30",
       "type": "football",
       "path": "2026-10-30_football-brief.html"
     },
@@ -1209,13 +1200,13 @@
       "path": "2026-10-30_travel-brief.html"
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-10-30",
       "month": "2026-10",
       "year": "2026",
       "mon": "10",
-      "day": "29",
-      "type": "daily",
-      "path": "2026-10-29_daily-brief.html"
+      "day": "30",
+      "type": "baseball",
+      "path": "2026-10-30_baseball-brief.html"
     },
     {
       "date": "2026-10-29",
@@ -1223,8 +1214,8 @@
       "year": "2026",
       "mon": "10",
       "day": "29",
-      "type": "baseball",
-      "path": "2026-10-29_baseball-brief.html"
+      "type": "daily",
+      "path": "2026-10-29_daily-brief.html"
     },
     {
       "date": "2026-10-29",
@@ -1250,6 +1241,15 @@
       "year": "2026",
       "mon": "10",
       "day": "29",
+      "type": "baseball",
+      "path": "2026-10-29_baseball-brief.html"
+    },
+    {
+      "date": "2026-10-29",
+      "month": "2026-10",
+      "year": "2026",
+      "mon": "10",
+      "day": "29",
       "type": "football",
       "path": "2026-10-29_football-brief.html"
     },
@@ -1259,8 +1259,8 @@
       "year": "2026",
       "mon": "10",
       "day": "28",
-      "type": "baseball",
-      "path": "2026-10-28_baseball-brief.html"
+      "type": "ott",
+      "path": "2026-10-28_ott-brief.html"
     },
     {
       "date": "2026-10-28",
@@ -1268,8 +1268,8 @@
       "year": "2026",
       "mon": "10",
       "day": "28",
-      "type": "ott",
-      "path": "2026-10-28_ott-brief.html"
+      "type": "baseball",
+      "path": "2026-10-28_baseball-brief.html"
     },
     {
       "date": "2026-10-27",
@@ -1304,8 +1304,8 @@
       "year": "2026",
       "mon": "10",
       "day": "27",
-      "type": "money",
-      "path": "2026-10-27_money-brief.html"
+      "type": "health",
+      "path": "2026-10-27_health-brief.html"
     },
     {
       "date": "2026-10-27",
@@ -1313,8 +1313,8 @@
       "year": "2026",
       "mon": "10",
       "day": "27",
-      "type": "health",
-      "path": "2026-10-27_health-brief.html"
+      "type": "money",
+      "path": "2026-10-27_money-brief.html"
     },
     {
       "date": "2026-10-26",
@@ -1331,17 +1331,8 @@
       "year": "2026",
       "mon": "10",
       "day": "26",
-      "type": "esports",
-      "path": "2026-10-26_esports-brief.html"
-    },
-    {
-      "date": "2026-10-26",
-      "month": "2026-10",
-      "year": "2026",
-      "mon": "10",
-      "day": "26",
-      "type": "event",
-      "path": "2026-10-26_event-brief.html"
+      "type": "baseball",
+      "path": "2026-10-26_baseball-brief.html"
     },
     {
       "date": "2026-10-26",
@@ -1358,8 +1349,8 @@
       "year": "2026",
       "mon": "10",
       "day": "26",
-      "type": "baseball",
-      "path": "2026-10-26_baseball-brief.html"
+      "type": "event",
+      "path": "2026-10-26_event-brief.html"
     },
     {
       "date": "2026-10-26",
@@ -1369,6 +1360,15 @@
       "day": "26",
       "type": "ai",
       "path": "2026-10-26_ai-brief.html"
+    },
+    {
+      "date": "2026-10-26",
+      "month": "2026-10",
+      "year": "2026",
+      "mon": "10",
+      "day": "26",
+      "type": "esports",
+      "path": "2026-10-26_esports-brief.html"
     },
     {
       "date": "2026-10-25",
@@ -1385,8 +1385,8 @@
       "year": "2026",
       "mon": "10",
       "day": "25",
-      "type": "baseball",
-      "path": "2026-10-25_baseball-brief.html"
+      "type": "football",
+      "path": "2026-10-25_football-brief.html"
     },
     {
       "date": "2026-10-25",
@@ -1394,8 +1394,8 @@
       "year": "2026",
       "mon": "10",
       "day": "25",
-      "type": "football",
-      "path": "2026-10-25_football-brief.html"
+      "type": "baseball",
+      "path": "2026-10-25_baseball-brief.html"
     },
     {
       "date": "2026-10-25",
@@ -1421,8 +1421,8 @@
       "year": "2026",
       "mon": "10",
       "day": "24",
-      "type": "baseball",
-      "path": "2026-10-24_baseball-brief.html"
+      "type": "music",
+      "path": "2026-10-24_music-brief.html"
     },
     {
       "date": "2026-10-24",
@@ -1430,8 +1430,8 @@
       "year": "2026",
       "mon": "10",
       "day": "24",
-      "type": "music",
-      "path": "2026-10-24_music-brief.html"
+      "type": "baseball",
+      "path": "2026-10-24_baseball-brief.html"
     },
     {
       "date": "2026-10-24",
@@ -1457,6 +1457,15 @@
       "year": "2026",
       "mon": "10",
       "day": "23",
+      "type": "baseball",
+      "path": "2026-10-23_baseball-brief.html"
+    },
+    {
+      "date": "2026-10-23",
+      "month": "2026-10",
+      "year": "2026",
+      "mon": "10",
+      "day": "23",
       "type": "travel",
       "path": "2026-10-23_travel-brief.html"
     },
@@ -1468,15 +1477,6 @@
       "day": "23",
       "type": "football",
       "path": "2026-10-23_football-brief.html"
-    },
-    {
-      "date": "2026-10-23",
-      "month": "2026-10",
-      "year": "2026",
-      "mon": "10",
-      "day": "23",
-      "type": "baseball",
-      "path": "2026-10-23_baseball-brief.html"
     },
     {
       "date": "2026-10-22",
@@ -1493,26 +1493,8 @@
       "year": "2026",
       "mon": "10",
       "day": "22",
-      "type": "food",
-      "path": "2026-10-22_food-brief.html"
-    },
-    {
-      "date": "2026-10-22",
-      "month": "2026-10",
-      "year": "2026",
-      "mon": "10",
-      "day": "22",
       "type": "activity",
       "path": "2026-10-22_activity-brief.html"
-    },
-    {
-      "date": "2026-10-22",
-      "month": "2026-10",
-      "year": "2026",
-      "mon": "10",
-      "day": "22",
-      "type": "football",
-      "path": "2026-10-22_football-brief.html"
     },
     {
       "date": "2026-10-22",
@@ -1524,13 +1506,22 @@
       "path": "2026-10-22_event-brief.html"
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-10-22",
       "month": "2026-10",
       "year": "2026",
       "mon": "10",
-      "day": "21",
-      "type": "daily",
-      "path": "2026-10-21_daily-brief.html"
+      "day": "22",
+      "type": "food",
+      "path": "2026-10-22_food-brief.html"
+    },
+    {
+      "date": "2026-10-22",
+      "month": "2026-10",
+      "year": "2026",
+      "mon": "10",
+      "day": "22",
+      "type": "football",
+      "path": "2026-10-22_football-brief.html"
     },
     {
       "date": "2026-10-21",
@@ -1538,8 +1529,8 @@
       "year": "2026",
       "mon": "10",
       "day": "21",
-      "type": "culture",
-      "path": "2026-10-21_culture-brief.html"
+      "type": "daily",
+      "path": "2026-10-21_daily-brief.html"
     },
     {
       "date": "2026-10-21",
@@ -1567,6 +1558,15 @@
       "day": "21",
       "type": "ott",
       "path": "2026-10-21_ott-brief.html"
+    },
+    {
+      "date": "2026-10-21",
+      "month": "2026-10",
+      "year": "2026",
+      "mon": "10",
+      "day": "21",
+      "type": "culture",
+      "path": "2026-10-21_culture-brief.html"
     },
     {
       "date": "2026-10-20",
@@ -2145,8 +2145,9 @@
       "year": "2026",
       "mon": "09",
       "day": "21",
-      "type": "ai",
-      "path": "2026-09-21_ai-brief.html"
+      "type": "foundry",
+      "issue": 15,
+      "path": "파운드리_주간_15_20260921.html"
     },
     {
       "date": "2026-09-21",
@@ -2154,9 +2155,8 @@
       "year": "2026",
       "mon": "09",
       "day": "21",
-      "type": "foundry",
-      "issue": 15,
-      "path": "파운드리_주간_15_20260921.html"
+      "type": "ai",
+      "path": "2026-09-21_ai-brief.html"
     },
     {
       "date": "2026-09-20",
@@ -2417,8 +2417,9 @@
       "year": "2026",
       "mon": "09",
       "day": "07",
-      "type": "ai",
-      "path": "2026-09-07_ai-brief.html"
+      "type": "foundry",
+      "issue": 13,
+      "path": "파운드리_주간_13_20260907.html"
     },
     {
       "date": "2026-09-07",
@@ -2426,9 +2427,8 @@
       "year": "2026",
       "mon": "09",
       "day": "07",
-      "type": "foundry",
-      "issue": 13,
-      "path": "파운드리_주간_13_20260907.html"
+      "type": "ai",
+      "path": "2026-09-07_ai-brief.html"
     },
     {
       "date": "2026-09-06",
@@ -2689,8 +2689,9 @@
       "year": "2026",
       "mon": "08",
       "day": "24",
-      "type": "ai",
-      "path": "2026-08-24_ai-brief.html"
+      "type": "foundry",
+      "issue": 11,
+      "path": "파운드리_주간_11_20260824.html"
     },
     {
       "date": "2026-08-24",
@@ -2698,9 +2699,8 @@
       "year": "2026",
       "mon": "08",
       "day": "24",
-      "type": "foundry",
-      "issue": 11,
-      "path": "파운드리_주간_11_20260824.html"
+      "type": "ai",
+      "path": "2026-08-24_ai-brief.html"
     },
     {
       "date": "2026-08-23",
@@ -2825,8 +2825,9 @@
       "year": "2026",
       "mon": "08",
       "day": "17",
-      "type": "ai",
-      "path": "2026-08-17_ai-brief.html"
+      "type": "foundry",
+      "issue": 10,
+      "path": "파운드리_주간_10_20260817.html"
     },
     {
       "date": "2026-08-17",
@@ -2834,9 +2835,8 @@
       "year": "2026",
       "mon": "08",
       "day": "17",
-      "type": "foundry",
-      "issue": 10,
-      "path": "파운드리_주간_10_20260817.html"
+      "type": "ai",
+      "path": "2026-08-17_ai-brief.html"
     },
     {
       "date": "2026-08-16",
@@ -3079,8 +3079,9 @@
       "year": "2026",
       "mon": "08",
       "day": "03",
-      "type": "ai",
-      "path": "2026-08-03_ai-brief.html"
+      "type": "foundry",
+      "issue": 8,
+      "path": "파운드리_주간_08_20260803.html"
     },
     {
       "date": "2026-08-03",
@@ -3088,9 +3089,8 @@
       "year": "2026",
       "mon": "08",
       "day": "03",
-      "type": "foundry",
-      "issue": 8,
-      "path": "파운드리_주간_08_20260803.html"
+      "type": "ai",
+      "path": "2026-08-03_ai-brief.html"
     },
     {
       "date": "2026-08-02",
@@ -3197,8 +3197,9 @@
       "year": "2026",
       "mon": "07",
       "day": "28",
-      "type": "sports",
-      "path": "2026-07-28_sports-brief.html"
+      "type": "foundry",
+      "issue": 7,
+      "path": "파운드리_주간_07_20260728.html"
     },
     {
       "date": "2026-07-28",
@@ -3206,9 +3207,8 @@
       "year": "2026",
       "mon": "07",
       "day": "28",
-      "type": "foundry",
-      "issue": 7,
-      "path": "파운드리_주간_07_20260728.html"
+      "type": "sports",
+      "path": "2026-07-28_sports-brief.html"
     },
     {
       "date": "2026-07-27",
@@ -3315,8 +3315,9 @@
       "year": "2026",
       "mon": "07",
       "day": "22",
-      "type": "culture",
-      "path": "2026-07-22_culture-brief.html"
+      "type": "foundry",
+      "issue": 6,
+      "path": "파운드리_주간_06_20260722.html"
     },
     {
       "date": "2026-07-22",
@@ -3324,9 +3325,8 @@
       "year": "2026",
       "mon": "07",
       "day": "22",
-      "type": "foundry",
-      "issue": 6,
-      "path": "파운드리_주간_06_20260722.html"
+      "type": "culture",
+      "path": "2026-07-22_culture-brief.html"
     },
     {
       "date": "2026-07-21",
