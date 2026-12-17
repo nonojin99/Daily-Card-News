@@ -4119,5 +4119,25 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:17930633145201020": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-16T12:11:02+0000",
+  "snapshot_utc": "2026-12-17T16:27:36Z",
+  "age_h": 28.3,
+  "first_line": "[📺 OTT·게임] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 7.0% · 패스 오브 엑자일 2 무료 전환 📺",
+  "metrics": {
+   "views": 14,
+   "reach": 9,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2679,
+   "ig_reels_video_view_total_time": 24117,
+   "reels_skip_rate": 88.9
+  }
  }
 }
