@@ -1,11 +1,43 @@
 {
- "collected_kst": "2026-12-16 21:39",
+ "collected_kst": "2026-12-17 16:29",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-16T12:38:48.100828Z",
+   "checked_at": "2026-12-17T07:29:25.560540Z",
    "media": [
+    {
+     "id": "17977503270192509",
+     "type": "FEED",
+     "timestamp": "2026-12-17T00:56:36+0000",
+     "permalink": "https://www.instagram.com/p/DhB8Pv6m3W9/",
+     "first_line": "[🍜 푸드] 머랭롤 팝업 첫날 300개 2시간여 만에 매진 · CU 머랭롤 4,900원 · 칸쵸 초코호빵 주문 3,000상자",
+     "metrics": {
+      "views": 5,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18148733134610434",
+     "type": "FEED",
+     "timestamp": "2026-12-17T00:55:15+0000",
+     "permalink": "https://www.instagram.com/p/DhB8F4lGw1O/",
+     "first_line": "[주말 액티비티] 한강 단청 돔 쉼터 무료 · 성남 스케이트장 회당 1,000원 · 하이원 20일 선착순 230명 — 12월 17일 액티비티 브",
+     "metrics": {
+      "views": 4,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17930633145201020",
      "type": "REELS",
@@ -16,16 +48,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 2,
-      "reach": 0,
+      "views": 10,
+      "reach": 8,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0,
-      "reels_skip_rate": 0
+      "ig_reels_avg_watch_time": 1957,
+      "ig_reels_video_view_total_time": 15661,
+      "reels_skip_rate": 87.5
      }
     },
     {
@@ -35,8 +67,8 @@
      "permalink": "https://www.instagram.com/p/Dg_dG7OG0K4/",
      "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 전국 7.0% · 패스 오브 엑자일 2 스팀 동접 68만",
      "metrics": {
-      "views": 5,
-      "reach": 2,
+      "views": 9,
+      "reach": 3,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -51,8 +83,8 @@
      "permalink": "https://www.instagram.com/p/Dg-8tlCiezg/",
      "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
      "metrics": {
-      "views": 9,
-      "reach": 3,
+      "views": 14,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -114,16 +146,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 118,
-      "reach": 111,
+      "views": 119,
+      "reach": 112,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2165,
-      "ig_reels_video_view_total_time": 240327,
-      "reels_skip_rate": 82.9
+      "ig_reels_avg_watch_time": 2184,
+      "ig_reels_video_view_total_time": 244708,
+      "reels_skip_rate": 82.1
      }
     },
     {
@@ -165,8 +197,8 @@
      "permalink": "https://www.instagram.com/p/Dg6b5GAFGHa/",
      "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
      "metrics": {
-      "views": 5,
-      "reach": 2,
+      "views": 6,
+      "reach": 3,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -513,49 +545,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18112569845211609",
-     "type": "FEED",
-     "timestamp": "2026-11-26T21:02:35+0000",
-     "permalink": "https://www.instagram.com/p/DgOBlZCiVH2/",
-     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(11/28~29)에 쓸 카드만 모았어요 · 해운대 빛축제 28일 점등 · ",
-     "metrics": {
-      "views": 15,
-      "reach": 4,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18128210518832764",
-     "type": "FEED",
-     "timestamp": "2026-11-26T21:01:51+0000",
-     "permalink": "https://www.instagram.com/p/DgOBgJ2iSa3/",
-     "first_line": "[여행] 주말 서울 토 아침 3도 → 일 영하 2도 · 엘리시안강촌 28일(토) 개장 첫날 1만 원 · 서울윈터페스티벌 12월 11일부터 52일",
-     "metrics": {
-      "views": 17,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 146
+   "posts": 150
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-16T12:39:07.147414Z",
+   "checked_at": "2026-12-17T07:29:34.832630Z",
    "media": [
     {
      "id": "18159099655528996",
