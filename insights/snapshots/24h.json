@@ -4173,5 +4173,22 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18119521823132761": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-17T21:04:29+0000",
+  "snapshot_utc": "2026-12-18T23:35:42Z",
+  "age_h": 26.5,
+  "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/19~20)에 쓸 카드만 모았어요 · 한강 겨울 축제 19~27일 ·",
+  "metrics": {
+   "views": 9,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
