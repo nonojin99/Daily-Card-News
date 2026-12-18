@@ -4139,5 +4139,39 @@
    "ig_reels_video_view_total_time": 24117,
    "reels_skip_rate": 88.9
   }
+ },
+ "main:17977503270192509": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-17T00:56:36+0000",
+  "snapshot_utc": "2026-12-18T01:25:04Z",
+  "age_h": 24.5,
+  "first_line": "[🍜 푸드] 머랭롤 팝업 첫날 300개 2시간여 만에 매진 · CU 머랭롤 4,900원 · 칸쵸 초코호빵 주문 3,000상자",
+  "metrics": {
+   "views": 14,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18148733134610434": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-17T00:55:15+0000",
+  "snapshot_utc": "2026-12-18T01:25:04Z",
+  "age_h": 24.5,
+  "first_line": "[주말 액티비티] 한강 단청 돔 쉼터 무료 · 성남 스케이트장 회당 1,000원 · 하이원 20일 선착순 230명 — 12월 17일 액티비티 브",
+  "metrics": {
+   "views": 10,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
