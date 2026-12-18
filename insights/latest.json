@@ -1,11 +1,27 @@
 {
- "collected_kst": "2026-12-17 16:29",
+ "collected_kst": "2026-12-18 15:53",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-17T07:29:25.560540Z",
+   "checked_at": "2026-12-18T06:53:02.468767Z",
    "media": [
+    {
+     "id": "18119521823132761",
+     "type": "FEED",
+     "timestamp": "2026-12-17T21:04:29+0000",
+     "permalink": "https://www.instagram.com/p/DhEGePlo_kk/",
+     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/19~20)에 쓸 카드만 모았어요 · 한강 겨울 축제 19~27일 ·",
+     "metrics": {
+      "views": 8,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17977503270192509",
      "type": "FEED",
@@ -13,8 +29,8 @@
      "permalink": "https://www.instagram.com/p/DhB8Pv6m3W9/",
      "first_line": "[🍜 푸드] 머랭롤 팝업 첫날 300개 2시간여 만에 매진 · CU 머랭롤 4,900원 · 칸쵸 초코호빵 주문 3,000상자",
      "metrics": {
-      "views": 5,
-      "reach": 2,
+      "views": 15,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -29,8 +45,8 @@
      "permalink": "https://www.instagram.com/p/DhB8F4lGw1O/",
      "first_line": "[주말 액티비티] 한강 단청 돔 쉼터 무료 · 성남 스케이트장 회당 1,000원 · 하이원 20일 선착순 230명 — 12월 17일 액티비티 브",
      "metrics": {
-      "views": 4,
-      "reach": 1,
+      "views": 10,
+      "reach": 3,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -48,16 +64,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 10,
-      "reach": 8,
+      "views": 14,
+      "reach": 9,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1957,
-      "ig_reels_video_view_total_time": 15661,
-      "reels_skip_rate": 87.5
+      "ig_reels_avg_watch_time": 2679,
+      "ig_reels_video_view_total_time": 24117,
+      "reels_skip_rate": 88.9
      }
     },
     {
@@ -67,8 +83,8 @@
      "permalink": "https://www.instagram.com/p/Dg_dG7OG0K4/",
      "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 전국 7.0% · 패스 오브 엑자일 2 스팀 동접 68만",
      "metrics": {
-      "views": 9,
-      "reach": 3,
+      "views": 14,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -83,7 +99,7 @@
      "permalink": "https://www.instagram.com/p/Dg-8tlCiezg/",
      "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
      "metrics": {
-      "views": 14,
+      "views": 15,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -146,16 +162,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 119,
-      "reach": 112,
+      "views": 120,
+      "reach": 113,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2184,
-      "ig_reels_video_view_total_time": 244708,
-      "reels_skip_rate": 82.1
+      "ig_reels_avg_watch_time": 2168,
+      "ig_reels_video_view_total_time": 245028,
+      "reels_skip_rate": 82.3
      }
     },
     {
@@ -181,7 +197,7 @@
      "permalink": "https://www.instagram.com/p/Dg8yw9PlJkB/",
      "first_line": "[💰 머니] 석유 상한 60원↓·주유소 휘발유 8.02원↓ · 우리은행 5년 고정 5.24% · 고향사랑기부 12/31 마감",
      "metrics": {
-      "views": 5,
+      "views": 6,
       "reach": 3,
       "likes": 0,
       "comments": 0,
@@ -529,33 +545,17 @@
       "saved": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18111264881311301",
-     "type": "FEED",
-     "timestamp": "2026-11-27T20:59:56+0000",
-     "permalink": "https://www.instagram.com/p/DgQmDeQn7ps/",
-     "first_line": "[이번 주 숫자] 11/23~11/27, 한 주를 숫자 7개로 — 코스피 하루 6.16% 급락, 서울지하철 신규채용 500명, 기준금리 3.25",
-     "metrics": {
-      "views": 17,
-      "reach": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 150
+   "posts": 152
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-17T07:29:34.832630Z",
+   "checked_at": "2026-12-18T06:53:15.722551Z",
    "media": [
     {
      "id": "18159099655528996",
