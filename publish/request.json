@@ -2,12 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-18_weekend",
-   "caption": "captions/2026-12-18_weekend.txt",
+   "media": "cards/2026-12/2026-12-20_science-brief",
+   "caption": "captions/2026-12-20_science.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/18 금 주말 뭐하지 캐러셀 10장(목 액티비티 4 + 금 여행 2 + 수 문화 2, 실물 검수 2회 PASS). 여행 캐러셀은 카드4 AI 그림 실물 검수 FAIL(창밖 여객기 실루엣)로 이번 요청에서 뺌. 릴스 없음(금요일)."
+ "note": "12/20 일 우주·과학 캐러셀 7장(헤베 첫 세대 별) — 실물 검수 2회차 PASS(1회차 카드2 AI 그림 나선은하·캡션 0.0001% 표현 FAIL → 재생성·수정). 릴스는 publish/evening/2026-12-20_science.json(21:07). 12/18 주말 뭐하지 항목(지난 날짜)은 지움."
 }
