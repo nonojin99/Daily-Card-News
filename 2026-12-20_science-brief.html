@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="우주·과학 브리프 — 2026.12.20">
+<meta property="og:description" content="우주 나이 4억 4,000만 년 무렵의 작은 은하 '헤베'에서 웹 망원경이 우주 첫 세대 별의 흔적을 찾은 이야기를 다섯 장으로 따라갑니다.">
+<meta property="og:type" content="article">
+<title>Science Brief — 2026.12.20</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+KR:wght@600;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#3d4a7c; --accent-soft:#eceef5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  .photo{margin:4px 0 18px}
+  .photo img{display:block;width:100%;height:auto;min-height:140px;border-radius:10px;
+        background:#0d1020;color:#8f96b3;font-size:12px}
+  .photo figcaption{padding:10px 2px 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .photo .credit{display:block;margin-top:5px;font-size:11px;color:var(--faint)}
+  .photo .credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;
+        text-decoration-color:var(--line)}
+
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+</head>
+<body><div class="wrap">
+
+  <header>
+    <div class="kicker">Long-read · 우주·과학</div>
+    <h1>수소와 헬륨만으로 빛나는 별 — 웹 망원경이 작은 은하 '헤베'에서 찾은 우주 첫 세대 별의 흔적</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 20일 일요일</span>
+      <span class="count">One Topic · 롱리드</span>
+    </div>
+    <p class="lede">유럽우주국(ESA)과 케임브리지대 등 연구진이 12월 18일 제임스 웹 우주망원경의 관측 결과를 발표했습니다. 우주 나이가 약 4억 4,000만 년이던 때의 작은 은하 <strong>헤베</strong>에 우주에서 처음 생긴 별, 이른바 '3세대 별(Population III)'이 많이 들어 있을 수 있다는 내용입니다. 2023년 처음 포착된 신호를 3년 동안 다시 확인한 논문 세 편이 올해 학술지에 실렸습니다. 처음 본 장면, 3년의 추적, 증거를 읽는 법, 지워진 다른 설명, 그리고 별이 얼마나 무거웠는지를 다섯 장으로 따라갑니다. 연구진은 이것을 '증명'이 아니라 '가장 그럴듯한 설명'으로 적었다는 점을 함께 담았습니다.</p>
+  </header>
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 20일 일요일, 우주·과학 브리프입니다. 오늘은 우주에서 가장 먼저 태어난 별의 흔적 이야기입니다.</p>
+    <p>우주 첫 세대 별은 어떤 모습이었을까요. 지금까지는 이론과 컴퓨터 시뮬레이션으로만 짐작해 왔습니다. 유럽우주국과 연구진은 12월 18일, 제임스 웹 우주망원경이 작은 은하 헤베에서 이런 별의 증거를 찾았다고 발표했습니다. 헤베는 우주 나이가 약 4억 4,000만 년이던 때의 은하이고, 이름은 그리스 신화의 젊음의 여신에서 따왔습니다. 천문학자들은 처음 생긴 별을 3세대 별이라고 부릅니다. 거의 수소와 헬륨으로만 이뤄져, 무거운 원소인 금속의 비율이 0.0001퍼센트도 안 되는 별입니다. 태양 같은 별에 섞인 금속은 앞 세대 별이 만들어 뿌린 것이라, 금속이 거의 없다는 건 앞 세대가 없던 시절에 태어났다는 뜻입니다. 연구를 이끈 케임브리지대 로베르토 마이올리노는 헤베는 웹 이전에는 전혀 볼 수 없었다고 말했습니다.</p>
+    <p>이번 발표는 하루아침에 나온 게 아닙니다. 2023년 연구진은 밝은 은하 GN-z11 근처에서 헬륨이 내는 빛의 신호를 처음 포착했고, 이 내용은 2024년 논문으로 나왔습니다. 그때는 블랙홀일 가능성도 열어 뒀습니다. 그래서 2025년 5월, 같은 곳을 더 정밀한 분광 장비로 38.8시간 동안 다시 봤습니다. 가이드 카메라가 뜨거운 픽셀에 고정되는 바람에 한 장은 빼야 했습니다. 헤베는 GN-z11에서 투영 거리로 약 1만 광년 떨어진 곳에 있습니다. 그 결과를 담은 논문 세 편이 올해 3월 사전 공개됐고, 한 편은 5월에, 나머지 두 편은 12월 3일과 18일 학술지에 실린 뒤 공식 발표가 나왔습니다.</p>
+    <p>증거는 무엇이 보이고 무엇이 안 보이는지에 있습니다. 헤베의 빛을 무지개처럼 나눠 보니 헬륨과 수소의 선은 뚜렷했지만, 네온과 산소 같은 금속의 선은 나오지 않았습니다. 헬륨 선은 등가폭이 20옹스트롬을 넘을 만큼 강했고, 같은 위치에서 수소 선도 잡혀 거리를 정밀하게 정할 수 있었습니다. 가스의 금속 함량은 많아야 태양의 0.02배라는 상한이 나왔습니다. 다만 상한은 이보다 적다는 뜻이지, 금속이 아예 없다는 뜻은 아닙니다.</p>
+    <p>연구진은 다른 설명도 하나씩 따져 봤습니다. 아주 뜨겁고 무거운 울프-레이에 별이라면 헬륨 신호의 모양이 달라야 합니다. 헤베 안의 작은 블랙홀로는 헬륨과 수소가 너무 밝게 빛나는 것을 설명하기 어렵고, 옆 은하 GN-z11의 블랙홀은 너무 멀리 있습니다. 남은 것 가운데 3세대 별 모형이 가장 잘 맞았습니다. 별도로 분석한 다른 연구진도 블랙홀 모형은 덜 자연스럽고, 3세대 별 무리가 가장 그럴듯하다고 봤습니다. 다만 마이올리노 연구진은 작은 블랙홀 쪽을 불가능하다고 하지 않고, 큰 문제가 있다고만 적었습니다. 2024년 논문이 열어 뒀던 블랙홀 가능성은 이번에 좁혀졌지만 사라진 건 아닙니다.</p>
+    <p>그렇다면 이 별들은 얼마나 무거웠을까요. 금속은 가스를 식혀 잘게 쪼개는 역할을 합니다. 금속이 없으면 가스가 덩어리째 뭉쳐 더 무거운 별이 생긴다는 게 연구진의 설명입니다. 실제로 연구진은 헤베의 별이 평균 태양 질량의 100배를 넘을 수 있다고 추정했습니다. 헤베 안 별 무리 두 곳은 적어도 절반이 3세대 별로 보입니다. 이렇게 무거운 별은 수백만 년밖에 살지 못했을 것으로 보이고, 터지면서 만든 무거운 원소를 다음 세대 별에 남깁니다. 피렌체대 엘카 루스타는 처음에 무거울수록 다음 세대 별의 화학적 성분을 더 많이 바꿀 수 있다고 말했습니다. 헤베가 GN-z11 둘레를 돌고 있을 수 있다는 해석도 함께 나왔습니다. 연구진은 별의 질량 분포와 나이를 아직 따로 떼어 정하기 어렵다고 밝혀, 이번 결과는 증명이 아니라 지금까지 가장 잘 맞는 설명이라는 점도 기억할 만합니다.</p>
+    <p>이상 우주·과학 브리프였습니다. 좋은 한 주 보내세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Discovery — 첫 장면</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">初</span>
+    <div class="card-top"><span class="topic">ESA/Webb 발표</span></div>
+    <h2>우주 나이 4억 4,000만 년 무렵의 은하 '헤베' — 수소와 헬륨만으로 빛나는 첫 세대 별이 많이 들어 있을 수 있다</h2>
+    <div class="summary">
+      <p>ESA(ESA/Webb)와 케임브리지대는 18일 제임스 웹 우주망원경이 우주 나이 약 <strong>4억 4,000만 년</strong> 무렵의 은하 헤베에서 우주 최초의 별, 이른바 '3세대 별'(종족 III, Population III)이 많이 들어 있다는 증거를 찾았다고 발표했다(케임브리지대 발표, phys.org 게재). 3세대 별은 거의 수소와 헬륨으로만 이뤄져 금속(헬륨보다 무거운 원소) 비율이 0.0001% 미만인 별이다(phys.org).</p>
+      <p>이런 별은 그동안 이론과 시뮬레이션으로만 다뤄졌다. 헤베라는 이름은 그리스 신화의 젊음의 여신에서 따왔다. 연구를 이끈 케임브리지대 로베르토 마이올리노는 "헤베는 웹 이전에는 전혀 검출할 수 없었다"고 말했다(phys.org).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">발표</span><span>2026-12-18 · ESA/Webb weic2623 · 케임브리지대</span></li>
+      <li><span class="k">대상</span><span>은하 헤베(Hebe) · 우주 나이 약 4억 4,000만 년 무렵</span></li>
+      <li><span class="k">3세대 별</span><span>거의 수소·헬륨 · 금속 비율 0.0001% 미만</span></li>
+      <li><span class="k">관측</span><span>제임스 웹 우주망원경 NIRSpec·NIRCam</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>태양 같은 별에도 금속이 2% 안팎 섞여 있는데, 이 금속은 앞 세대 별이 만들어 우주에 뿌린 것이다. 그러니 금속이 거의 없는 별은 '앞 세대가 없던 시절'에 태어났다는 뜻이 된다. 헤베가 주목받는 이유는 별 하나가 아니라 그런 별이 모인 은하 전체의 빛을 봤다는 데 있다.</p>
+    </div>
+    <a class="source" href="https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html">phys.org — 케임브리지대 발표</a>  <a class="source" href="https://esawebb.org/images/weic2623b/">ESA/Webb — 별 세대 설명 그림</a>
+    <span class="ref-note">케임브리지대 발표(phys.org 게재 12/18)·ESA/Webb weic2623(12/18) · 금속 0.0001% 미만은 ESA/Webb weic2623b, 4억 4,000만 년은 ESA/Webb 발표문·weic2623a·c 와 같음 (확인 2026-12-20)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">우주 첫 세대 별,<br>그 흔적을 봤다</p>
+      <p class="cn-s">웹 망원경이 아주 먼 작은 은하 헤베에서 우주 최초의 별이 많이 있다는 증거를 찾았어요. 거의 수소와 헬륨으로만 이뤄진 별이에요.</p>
+      <p class="cn-num">0.0001% 미만|3세대 별의 금속 비율(정의)</p>
+      <p class="cn-note">'3세대 별' = 종족 III, 가장 먼저 생긴 별 / 그림은 AI 개념도</p>
+      <p class="cn-img">A small cluster of brilliant blue-white giant stars glowing inside a dark, smooth cloud of hydrogen and helium gas, no dust lanes, no planets, deep black early universe background, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Chase — 3년의 추적</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">追</span>
+    <div class="card-top"><span class="topic">GN-z11 근처</span></div>
+    <h2>2023년의 희미한 헬륨 신호에서 시작됐다 — 2025년 5월 38.8시간 재관측, 2026년 논문 세 편으로</h2>
+    <div class="summary">
+      <p>연구진은 2023년 밝은 은하 GN-z11 주변을 웹 분광 장비로 관측하다 헬륨이 내는 빛(HeII 1640Å)과 맞는 신호를 5σ 넘게 포착했다. 당시 논문은 3세대 별을 가리킨다고 보면서도 블랙홀이 직접 붕괴해 생긴 경우도 가능한 설명으로 남겼다(2024년 A&amp;A 게재 논문, arXiv 2023-06-01).</p>
+      <p>확인을 위해 2025년 5월 15~17일 같은 곳을 고분해능 분광(NIRSpec IFU G235H)으로 다시 봤다. 가이드 카메라가 뜨거운 픽셀에 고정된 한 장을 빼고 노출 시간은 <strong>38.8시간</strong>이었다(MNRAS 논문 2절). 결과를 담은 논문 세 편은 2026년 3월 사전 공개됐고, MNRAS(12월 3일 온라인)와 A&amp;A(12월 18일 온라인) 게재 뒤 공식 발표가 나왔다. ApJL 논문은 5월에 실렸다. 헤베는 GN-z11에서 투영 거리로 약 3킬로파섹(약 1만 광년) 떨어져 있다(MNRAS 논문).</p>
+    </div>
+    <div class="timeline">
+      <div class="row"><span class="when">2023-06</span><span>GN-z11 근처 헬륨 신호 첫 포착(5σ 초과) · 2024년 A&amp;A 게재</span></div>
+      <div class="row"><span class="when">2025-05-15~17</span><span>고분해능 재관측 · 노출 38.8시간</span></div>
+      <div class="row"><span class="when">2026-03</span><span>논문 세 편 사전 공개(arXiv) · ApJL 5월 게재</span></div>
+      <div class="row"><span class="when">2026-12</span><span>MNRAS 12/3 · A&amp;A 12/18 온라인 게재 · ESA·케임브리지대 발표 12/18</span></div>
+    </div>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>이번 '발견' 소식의 핵심 관측은 2025년 5월에 이미 끝났고, 사전 논문도 3월에 나왔다. 12월에 달라진 건 동료 심사를 거친 학술지 게재와 기관의 공식 발표다. 천문학에서 '처음 봤다'와 '확인됐다' 사이에는 이렇게 몇 년이 걸린다.</p>
+    </div>
+    <a class="source" href="https://arxiv.org/abs/2306.00953">arXiv — 2023년 첫 포착 논문</a>  <a class="source" href="https://arxiv.org/html/2603.20362v4">arXiv — MNRAS 논문 본문(관측)</a>
+    <span class="ref-note">Maiolino 외, A&amp;A 687, A67(2024)·arXiv:2306.00953 / Maiolino 외, MNRAS(2026-12-03 온라인, DOI 10.1093/mnras/stag2336)·arXiv:2603.20362 · 학술지 게재일은 DOI 등록 정보 기준 · 1만 광년은 3킬로파섹을 환산한 값 (확인 2026-12-20)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">희미한 신호 하나,<br>3년의 추적</p>
+      <p class="cn-s">2023년 밝은 은하 GN-z11 근처에서 헬륨 신호가 처음 잡혔어요. 확인하려고 2025년 5월 같은 곳을 다시 오래 들여다봤어요.</p>
+      <p class="cn-steps" data-now="3">2023년 첫 포착|2025년 재관측|2026년 논문 게재</p>
+      <p class="cn-note">재관측 노출 38.8시간 / 그림은 AI 개념도</p>
+      <p class="cn-img">A tiny faint pinkish clump of gas floating beside a bright compact galaxy in a dark field of distant galaxies, the clump clearly separate from the galaxy, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Evidence — 증거 읽기</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">譜</span>
+    <div class="card-top"><span class="topic">분광 관측</span></div>
+    <h2>헬륨과 수소는 보이고 금속은 안 보인다 — 네온·산소 선이 나와야 할 자리가 비어 있었다</h2>
+    <div class="summary">
+      <p>고분해능 스펙트럼에서 헬륨 선(HeII 1640Å)이 확인됐고, 등가폭이 20Å을 넘을 만큼 매우 강했다. 금속 선은 검출되지 않았다(MNRAS 논문 초록). A&amp;A 논문은 같은 위치에서 수소 선(Hγ)을 신호 대 잡음비 5.9로 검출해 적색편이 10.5862를 얻었고, 가스 금속 함량의 상한을 <strong>태양의 0.02배</strong>(3σ)로 잡았다(A&amp;A 논문 초록).</p>
+      <p>ESA가 공개한 스펙트럼 그림에는 헬륨(약 1.9μm)과 수소(약 5.03μm) 봉우리가 솟아 있고, 네온과 산소가 나타나야 할 자리는 점선으로 표시돼 비어 있다(ESA/Webb weic2623c).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">검출</span><span>헬륨 HeII 1640Å(등가폭 20Å 초과) · 수소 Hγ(S/N 5.9)</span></li>
+      <li><span class="k">미검출</span><span>네온 · 산소 등 금속 선</span></li>
+      <li><span class="k">금속 상한</span><span>가스 금속 함량 태양의 0.02배 미만(3σ)</span></li>
+      <li><span class="k">적색편이</span><span>z = 10.5862 ± 0.0003</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>이 증거의 절반은 '없는 것'이다. 보통 은하라면 산소·네온 선이 밝게 나와야 하는데 그 자리가 비어 있다. 다만 검출이 안 됐다는 건 '이보다 적다'는 상한이라, 금속이 아예 없다는 뜻은 아니다.</p>
+    </div>
+    <a class="source" href="https://arxiv.org/abs/2603.20362">arXiv — MNRAS 논문 초록</a>  <a class="source" href="https://arxiv.org/abs/2603.20360">arXiv — A&amp;A 논문 초록</a>  <a class="source" href="https://esawebb.org/images/weic2623c/">ESA/Webb — 스펙트럼 그림</a>
+    <span class="ref-note">Maiolino 외 MNRAS·arXiv:2603.20362 / Übler 외, A&amp;A 716, L12(2026-12-18 온라인)·arXiv:2603.20360 / ESA/Webb weic2623c(12/18) · 학술지 페이지는 접속 차단돼 arXiv 로 확인 (확인 2026-12-20)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">헬륨은 있고<br>금속은 없었다</p>
+      <p class="cn-s">헤베의 빛을 무지개처럼 나눠 보니 헬륨과 수소 선은 뚜렷했어요. 반면 네온·산소 같은 금속 선이 나와야 할 자리는 비어 있었어요.</p>
+      <p class="cn-num">0.02배 미만|가스 금속 함량 상한(태양 대비)</p>
+      <p class="cn-note">상한값 = 이보다 적다는 뜻 / 그림은 AI 개념도</p>
+      <p class="cn-img">Abstract spectrum ribbon on a dark background with two bright emission peaks glowing purple and yellow, and two clearly empty gray gaps where other peaks are absent, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Suspects — 다른 설명</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">證</span>
+    <div class="card-top"><span class="topic">대안 검토</span></div>
+    <h2>울프-레이에 별·작은 블랙홀·옆 은하 블랙홀 — 다른 설명을 하나씩 지우자 3세대 별 모형이 가장 잘 맞았다</h2>
+    <div class="summary">
+      <p>연구진은 헬륨 신호를 낼 수 있는 다른 후보를 따졌다. 아주 뜨겁고 무거운 울프-레이에 별은 헬륨 신호의 모양이 달라야 하고, 헤베 안의 작은 블랙홀은 헬륨·수소가 그만큼 밝게 빛나는 것을 설명하기 어려우며, GN-z11 중심의 초대질량 블랙홀은 너무 멀다고 봤다. 남은 설명 가운데 3세대 별 모형이 가장 잘 맞았다(ESA/Webb weic2623). 다만 MNRAS 논문은 헤베 안 블랙홀 시나리오를 '큰 문제가 있다'고 적었을 뿐 불가능하다고 하지는 않았다(MNRAS 논문 결론).</p>
+      <p>다른 연구진(전·브롬 외)의 독립 분석도 블랙홀 모형은 '덜 자연스러운 맞춤'이고, 3세대 별 무리가 가장 그럴듯하다고 결론지었다. 다만 그 경우도 표준 모형이 허용하는 한계에 있다고 적었다(arXiv:2604.19075, ApJ 게재 승인).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">울프-레이에 별</span><span>헬륨 신호 모양이 달라야 함 → 가능성 낮음</span></li>
+      <li><span class="k">헤베 안 작은 블랙홀</span><span>헬륨·수소가 너무 밝음 → 큰 문제(불가능 판정은 아님)</span></li>
+      <li><span class="k">GN-z11 블랙홀</span><span>너무 멂 → 제외</span></li>
+      <li><span class="k">3세대 별</span><span>가장 잘 맞는 모형</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>'3세대 별을 찾았다'는 말은 정확히는 '다른 설명들이 더 안 맞는다'는 뜻이다. 2024년 논문이 열어 뒀던 블랙홀 가능성은 이번에 좁혀졌지만 0이 된 건 아니다. 그래서 발표문도 '증거', '가장 그럴듯한 설명'이라는 말을 쓴다.</p>
+    </div>
+    <a class="source" href="https://esawebb.org/news/weic2623/">ESA/Webb — 대안 검토</a>  <a class="source" href="https://arxiv.org/abs/2604.19075">arXiv — 독립 분석(전·브롬 외)</a>  <a class="source" href="https://arxiv.org/html/2603.20362v4">arXiv — MNRAS 논문 결론(대안 검토)</a>
+    <span class="ref-note">ESA/Webb weic2623(12/18) · Jeon, Jeong, Zhang, Bromm, arXiv:2604.19075(ApJ 게재 승인) · 작은 블랙홀 시나리오는 MNRAS 논문 결론의 'face significant issues' 표현 기준 (확인 2026-12-20)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">다른 용의자를<br>하나씩 지웠다</p>
+      <p class="cn-s">아주 뜨겁고 무거운 별, 작은 블랙홀, 옆 은하의 블랙홀을 차례로 따져 봤어요. 남은 설명 가운데 3세대 별 모형이 가장 잘 맞았어요.</p>
+      <p class="cn-steps" data-now="4">울프-레이에 별|작은 블랙홀|옆 은하 블랙홀|3세대 별</p>
+      <p class="cn-note">✕ 울프-레이에·옆 은하 블랙홀 · △ 작은 블랙홀('큰 문제') / 그림은 AI 개념도</p>
+      <p class="cn-img">Three dim translucent gray orbs fading into a dark background, beside one compact cluster of bright blue-white stars that stays sharp and clear, no black hole, no galaxy spiral, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Mass — 얼마나 무거웠나</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">重</span>
+    <div class="card-top"><span class="topic">질량 추정</span></div>
+    <h2>평균 질량이 태양의 100배를 넘을 수 있다 — 짧게 살다 터지며 다음 세대 별에 원소를 남긴 별들</h2>
+    <div class="summary">
+      <p>연구진은 헤베의 별이 평균 <strong>태양 질량의 100배</strong>를 넘을 수 있다고 추정했다(케임브리지대 발표, phys.org 게재). 헤베 안 별 무리 두 곳은 적어도 절반이 3세대 별로 보이고, 이런 별은 수백만 년밖에 살지 못했을 것으로 본다. 연구진은 금속이 가스를 식혀 잘게 쪼개는데, 금속이 없으면 더 무거운 별이 생긴다고 설명했다. 헤베는 GN-z11 둘레를 돌고 있을 수 있다(ESA/Webb weic2623).</p>
+      <p>ApJL 논문은 헬륨과 수소 선의 세기 비가 무거운 별이 많은 질량 분포(top-heavy IMF)를 가리킨다고 봤다. 다만 질량 분포와 별의 나이, 질량이 서로 맞물려 따로 정하기 어렵다고 밝혔다(ApJL 논문 초록). 피렌체대 엘카 루스타는 "처음에 무거울수록 다음 세대 별의 화학적 증강을 더 많이 일으킬 수 있다"고 말했다(ESA/Webb weic2623).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">평균 질량</span><span>태양의 100배 초과 가능(추정)</span></li>
+      <li><span class="k">3세대 별 비중</span><span>별 무리 두 곳에서 각각 절반 이상</span></li>
+      <li><span class="k">수명</span><span>수백만 년</span></li>
+      <li><span class="k">한계</span><span>질량 분포·나이·질량이 맞물려 분리 어려움</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>무거운 별일수록 빨리 타고 크게 터진다. 이 별들이 터지며 뿌린 원소가 다음 세대 별과 행성의 재료가 됐다. 그래서 첫 세대 별의 질량은 '우주에 금속이 얼마나 빨리 퍼졌나'를 정하는 숫자다. 별의 질량 추정은 논문마다 폭이 있어, 이번 값은 출발점으로 보는 게 맞다.</p>
+    </div>
+    <a class="source" href="https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html">phys.org — 평균 질량</a>  <a class="source" href="https://esawebb.org/news/weic2623/">ESA/Webb — 수명·별 무리·인용</a>  <a class="source" href="https://arxiv.org/abs/2603.20363">arXiv — ApJL 논문 초록</a>
+    <span class="ref-note">케임브리지대 발표(phys.org 게재 12/18)·ESA/Webb weic2623(12/18) · Rusta, Salvadori, Maiolino 외, ApJL 1003, L14(2026-05-18)·arXiv:2603.20363 · ESA 이미지 설명(weic2623b)은 '수백 배'로 적어 발표문(100배 초과)과 표현이 달라 '100배 초과'로 씀 (확인 2026-12-20)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">짧고 굵게 살다 간<br>거대한 첫 별들</p>
+      <p class="cn-s">이 별들은 수백만 년밖에 못 살고 터졌을 것으로 봐요. 그때 뿌린 원소가 다음 세대 별의 재료가 됐을 거예요. 질량 추정에는 아직 폭이 있어요.</p>
+      <p class="cn-num">절반 이상|별 무리 두 곳의 3세대 별 비중</p>
+      <p class="cn-note">헤베는 GN-z11 둘레를 돌고 있을 수 있다 / 그림은 AI 개념도</p>
+      <p class="cn-img">Several massive blue stars exploding as supernovae, spreading colorful clouds of gas into the surroundings where a new generation of smaller yellow stars is forming, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 12/6(가이아 블랙홀 쌍성)·11/29(카시오페이아 A)·11/8(QSO1) 등 지난 회차와 겹치지 않는 이번 주 소식(ESA/Webb·케임브리지대 12/18 발표, A&amp;A 12/18·MNRAS 12/3 게재)입니다. 사전 논문은 3월에 공개됐다는 점을 2번 카드에 밝혔습니다. LIGO-Virgo-KAGRA 중력파 목록 GWTC(라이선스 분명한 사진 없음), 로먼 망원경 첫 이미지(8/30 회차와 겹침), '가장 무거운 잠자는 블랙홀'(12/6 회차와 가까움), 별 DESI 1917(단일 출처)은 뺐습니다.<br>
+    📷 그림: 이번 발표의 실제 관측 사진(ESA/Webb weic2623a)은 크레디트가 기관·연구자 13개 이름으로 길어 출처 장이 넘쳐(렌더 확인) 쓰지 않았습니다. 그 밖의 공개 이미지는 일러스트·도표라 1~5번 모두 AI 개념도(실제 천체 모습 아님)로 그렸습니다.<br>
+    📊 도표: 2번 추적 단계, 4번 대안 검토 단계, 1·3·5번 큰 숫자를 그렸습니다. 본문 도표는 같은 단위로 견줄 수 있는 수치 쌍이 없어(헬륨·수소 선 위치는 비교 대상이 아님, 3세대 별 총질량 추정은 논문마다 범위라 로그 축이 필요) 생략했습니다.<br>
+    모든 수치는 보도·논문 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-20
+         [오늘 다룬 주제] 헤베(Hebe) 3세대 별 증거 — ESA/Webb weic2623·케임브리지대(2026-12-18). 논문: Übler 외 A&A 716 L12(12/18 온라인, arXiv:2603.20360) · Maiolino 외 MNRAS(12/3 온라인, DOI 10.1093/mnras/stag2336, arXiv:2603.20362) · Rusta 외 ApJL 1003 L14(5/18, arXiv:2603.20363) · 독립 분석 Jeon 외 arXiv:2604.19075(ApJ 승인) · 첫 포착 Maiolino 외 A&A 687 A67(2024, arXiv:2306.00953).
+         핵심: 우주 나이 ~4.4억 년 · 금속 <0.0001% · 2023 HeII 5σ 초과 · 2025-05-15~17 G235H 38.8h · HeII EW>20Å, 금속 선 없음 · Hγ S/N 5.9, z=10.5862 · Z<0.02Z☉(3σ) · 대안 3개 검토 · 평균 >100 태양질량 · 별 무리 2곳 ≥50% · 수명 수백만 년 · GN-z11 공전 가능.
+         [지난 회차와 중복 회피] 12/6 가이아 DR4, 11/29 Cas A, 11/22 AT 2025abao, 11/8 QSO1, 11/1 백색왜성 이중 원반, 10/25 AT 2026abck, 10/18 WASP-17b, 10/11 FRB 20240304B, 10/4 잔해 원반, 9/27 베수비오, 9/20 디키노돈트, 9/13 데니소바인, 9/6 토성 십각형, 8/30 로먼, 8/23 별인 척하는 블랙홀, 8/16 3I/ATLAS.
+         [탈락 후보] GWTC 중력파 목록(사진 없음) · 로먼 첫 이미지(8/30 중복) · 가장 무거운 잠자는 블랙홀(12/6 근접) · DESI 1917(단일).
+         [이미지] weic2623a(NIRCam 실제 관측 모음, 12/18) 시도 → 크레디트 13개 이름으로 길어 출처 장 넘침(render FAIL) → 제외 · weic2406b(스펙트럼 그래픽, 사진 아님)·weic2623b/c(일러스트) 미사용 · 카드 1~5 cn-img AI 개념도(카드 4는 검토 FAIL 반영해 추가).
+         [확인 못 해 제외] 3세대 별 총질량 추정(논문별 2×10^4~6×10^5, 범위만) · 평균 '수백 배'(weic2623b 표현, 발표문과 달라 100배 초과로) · DESI 1917 연결(논문 미확인).
+         [출처 분산] ①phys.org·weic2623b ②arXiv 2306.00953·2603.20362 html ③2603.20362 abs·2603.20360 abs·weic2623c ④weic2623·2604.19075·2603.20362 html ⑤phys.org·weic2623·2603.20363 — 각 URL 최대 2카드.
+         [reel-opening: 장면] 카드 1은 AI 개념도 + 큰 숫자.
+         [리서치 도구] mcp__Firecrawl__* 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
