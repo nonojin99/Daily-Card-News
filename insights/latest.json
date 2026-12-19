@@ -1,10 +1,10 @@
 {
- "collected_kst": "2026-12-18 15:53",
+ "collected_kst": "2026-12-19 15:37",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-18T06:53:02.468767Z",
+   "checked_at": "2026-12-19T06:37:27.343985Z",
    "media": [
     {
      "id": "18119521823132761",
@@ -13,8 +13,8 @@
      "permalink": "https://www.instagram.com/p/DhEGePlo_kk/",
      "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/19~20)에 쓸 카드만 모았어요 · 한강 겨울 축제 19~27일 ·",
      "metrics": {
-      "views": 8,
-      "reach": 3,
+      "views": 10,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -29,8 +29,8 @@
      "permalink": "https://www.instagram.com/p/DhB8Pv6m3W9/",
      "first_line": "[🍜 푸드] 머랭롤 팝업 첫날 300개 2시간여 만에 매진 · CU 머랭롤 4,900원 · 칸쵸 초코호빵 주문 3,000상자",
      "metrics": {
-      "views": 15,
-      "reach": 4,
+      "views": 16,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -45,8 +45,8 @@
      "permalink": "https://www.instagram.com/p/DhB8F4lGw1O/",
      "first_line": "[주말 액티비티] 한강 단청 돔 쉼터 무료 · 성남 스케이트장 회당 1,000원 · 하이원 20일 선착순 230명 — 12월 17일 액티비티 브",
      "metrics": {
-      "views": 10,
-      "reach": 3,
+      "views": 14,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -99,8 +99,8 @@
      "permalink": "https://www.instagram.com/p/Dg-8tlCiezg/",
      "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
      "metrics": {
-      "views": 15,
-      "reach": 5,
+      "views": 16,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -162,16 +162,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 120,
-      "reach": 113,
+      "views": 121,
+      "reach": 114,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2168,
-      "ig_reels_video_view_total_time": 245028,
-      "reels_skip_rate": 82.3
+      "ig_reels_avg_watch_time": 2162,
+      "ig_reels_video_view_total_time": 246566,
+      "reels_skip_rate": 82.5
      }
     },
     {
@@ -327,7 +327,7 @@
      "permalink": "https://www.instagram.com/p/DgnxBc8G6xr/",
      "first_line": "[AI·테크] 오픈AI·앤트로픽이 찾은 암호 약점, 클라우드플레어 양자내성암호 전환 2027년으로 · TSMC 애리조나 1,000억 달러 추가 ",
      "metrics": {
-      "views": 16,
+      "views": 20,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -346,16 +346,16 @@
      "variant": "short",
      "opening": "motion",
      "metrics": {
-      "views": 133,
-      "reach": 115,
+      "views": 134,
+      "reach": 116,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3719,
-      "ig_reels_video_view_total_time": 431446,
-      "reels_skip_rate": 54.3
+      "ig_reels_avg_watch_time": 3699,
+      "ig_reels_video_view_total_time": 432861,
+      "reels_skip_rate": 54.7
      }
     },
     {
@@ -555,7 +555,7 @@
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-18T06:53:15.722551Z",
+   "checked_at": "2026-12-19T06:37:38.217694Z",
    "media": [
     {
      "id": "18159099655528996",
