@@ -1,0 +1,4 @@
+⚠ [운영 감시] 문제 1건 — 토 이번 주 숫자 미게시
+카드 9장은 있으나 출처 장에 종료 계정 @hannun.sports 줄(app/cards.html 851행)로 06시 루틴이 보류. 캡션·요청 없음.
+할 일: 템플릿 줄 삭제 요청 또는 그대로 게시 지시
+nonojin99.github.io/Daily-Card-News/app/
