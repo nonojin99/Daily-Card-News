@@ -1,7 +1,25 @@
 {
-  "generated": "2026-12-18T20:54:02Z",
-  "count": 426,
+  "generated": "2026-12-19T20:55:06Z",
+  "count": 428,
   "files": [
+    {
+      "date": "2026-12-20",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "20",
+      "type": "daily",
+      "path": "2026-12-20_daily-brief.html"
+    },
+    {
+      "date": "2026-12-20",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "20",
+      "type": "science",
+      "path": "2026-12-20_science-brief.html"
+    },
     {
       "date": "2026-12-19",
       "month": "2026-12",
