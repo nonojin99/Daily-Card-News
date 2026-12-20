@@ -1,0 +1,5 @@
+⚠ [운영 감시] 문제 3건 — 일 과학 릴스 21:07 게시 실패 기록(재시도 없음)
+1) @hannun.brief에서 릴스 확인, 없으면 재요청 결정
+2) app/cards.html 851행 종료 계정 @hannun.sports 줄 삭제 요청
+3) 토 이번 주 숫자 미게시 — 게시·건너뛰기 결정
+nonojin99.github.io/Daily-Card-News/app/
