@@ -1,11 +1,27 @@
 {
- "collected_kst": "2026-12-19 15:37",
+ "collected_kst": "2026-12-20 15:45",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-19T06:37:27.343985Z",
+   "checked_at": "2026-12-20T06:45:34.317181Z",
    "media": [
+    {
+     "id": "18142226809728858",
+     "type": "FEED",
+     "timestamp": "2026-12-19T21:03:56+0000",
+     "permalink": "https://www.instagram.com/p/DhJQAEJiZX_/",
+     "first_line": "[우주·과학] 우주 나이 4억 4,000만 년 무렵의 작은 은하 '헤베' — 웹 망원경이 찾은 우주 첫 세대 별의 흔적, 가스 금속은 태양의 0",
+     "metrics": {
+      "views": 16,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18119521823132761",
      "type": "FEED",
@@ -13,8 +29,8 @@
      "permalink": "https://www.instagram.com/p/DhEGePlo_kk/",
      "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/19~20)에 쓸 카드만 모았어요 · 한강 겨울 축제 19~27일 ·",
      "metrics": {
-      "views": 10,
-      "reach": 5,
+      "views": 13,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -29,7 +45,7 @@
      "permalink": "https://www.instagram.com/p/DhB8Pv6m3W9/",
      "first_line": "[🍜 푸드] 머랭롤 팝업 첫날 300개 2시간여 만에 매진 · CU 머랭롤 4,900원 · 칸쵸 초코호빵 주문 3,000상자",
      "metrics": {
-      "views": 16,
+      "views": 18,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -99,8 +115,8 @@
      "permalink": "https://www.instagram.com/p/Dg-8tlCiezg/",
      "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
      "metrics": {
-      "views": 16,
-      "reach": 6,
+      "views": 22,
+      "reach": 7,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -529,33 +545,17 @@
       "ig_reels_video_view_total_time": 298868,
       "reels_skip_rate": 73.9
      }
-    },
-    {
-     "id": "17957341164348582",
-     "type": "FEED",
-     "timestamp": "2026-11-28T21:02:38+0000",
-     "permalink": "https://www.instagram.com/p/DgTLLqNiSN4/",
-     "first_line": "[우주·과학] 1만 1,000광년 밖 카시오페이아 A — 제임스 웹이 본 먼지, 폭발 직전 별 속 탄소층·산소층이 섞였다는 흔적 🔭",
-     "metrics": {
-      "views": 17,
-      "reach": 4,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0
-     }
     }
    ],
    "errors": [],
    "username": "hannun.brief",
    "account_type": "MEDIA_CREATOR",
    "followers": 8,
-   "posts": 152
+   "posts": 154
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-19T06:37:38.217694Z",
+   "checked_at": "2026-12-20T06:45:46.255310Z",
    "media": [
     {
      "id": "18159099655528996",
