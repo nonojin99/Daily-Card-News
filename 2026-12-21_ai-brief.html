@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="AI 브리프 — 2026.12.21">
+<meta property="og:description" content="모두의 AI 사흘, 접속 203만 중 질문 63만 · 구글 보안 전용 AI 티타늄은 심사 통과자만 · 미스트랄 오픈 모델, 대기업은 별도 계약 · 미국 '중국 가면 꺼지는 칩' 규칙 예고 · 대기업 해킹 신고 보름 새 68건">
+<meta property="og:type" content="article">
+<title>AI Brief — 2026.12.21</title>
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#2a6b7c; --accent-soft:#e9f0f2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  /* ── 오디오 (2026-10-11 도입) — 낭독 원고는 <details>, 재생기는 Actions 가 삽입. JS 없음 ── */
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+</head>
+<body><div class="wrap">
+  <header>
+    <div class="kicker">AI Brief · AI·테크 서브</div>
+    <h1>전 국민 AI는 접속자 중 3분의 1도 안 되는 사람만 질문했고, 구글 보안 AI는 심사 통과자에게만 열렸다 — 미국은 '중국 가면 꺼지는 칩'을 예고</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 21일 월요일</span>
+      <span class="count">5 Picks · AI·테크</span>
+    </div>
+    <p class="lede">15일 문을 연 '모두의 AI'는 사흘 동안 하루 평균 203만 명이 접속했지만, 실제로 질문을 입력한 사람은 63만 명이었습니다. 구글은 사이버보안 전용 모델 '티타늄'을 내놨지만 보안 심사를 통과한 곳만 쓸 수 있고, 미스트랄의 새 오픈 웨이트 모델은 연매출 10억 달러가 넘는 기업에 별도 계약을 요구합니다. 미국 상무장관은 중국으로 밀반출된 칩을 끄게 하는 규칙을 예고했고, 국내에선 12월 보름 사이 대기업 해킹 신고가 1년 전의 10배 가까이로 늘었습니다.</p>
+  </header>
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 21일 월요일, AI 브리프입니다. 지난 한 주 쌓인 테크 소식 다섯 가지를 전해 드립니다.</p>
+    <p>전 국민 AI 서비스에 접속한 사람 가운데 실제로 질문을 한 사람은 3분의 1이 안 됐습니다. 과학기술정보통신부가 15일 출시한 '모두의 AI'는 사흘 동안 하루 평균 203만 3천 명이 접속했고, 질문이나 명령어를 실제로 입력한 활성 이용자는 63만 1천 명이었습니다. SK텔레콤의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브 세 서비스로 운영됩니다. 셈과 한국 역사 질문에서 틀린 답이 나오는 등의 문제도 지적됐습니다. 내년 GPU 임차 지원 1,700억 원은 컨소시엄별 이용 실적에 따라 나눠 줍니다.</p>
+    <p>구글이 첫 사이버보안 전용 프런티어 모델 '티타늄'을 내놨습니다. 취약점 찾기와 패치, 악성코드 분석 같은 보안 작업용인데, 일부 파트너에게만 제한적으로 공개하고, 쓰려면 강화된 보안 심사를 통과해야 합니다. 사전 시험에서 5곳이 48시간 안에 알려지지 않은 취약점 100개 이상을 찾았다는 것은 구글의 주장이고, 외부에서 독립적으로 확인된 수치는 아닙니다. 보안 매체 CSO 온라인은 AI가 취약점을 찾는 속도와 기업이 고치는 속도는 다르다는 분석을 전했습니다.</p>
+    <p>프랑스 미스트랄이 오픈 웨이트 모델 두 종을 공개했습니다. 큰 모델 '플래시'는 매개변수 4,220억 개 가운데 토큰마다 240억 개만 쓰고, 작은 모델 '나노'는 GPU 한 장에서 돌아갑니다. 인포월드에 따르면 내려받아 쓸 수는 있지만, 연매출 10억 달러가 넘는 조직이나 모델을 서비스로 파는 사업자는 미스트랄과 따로 계약해야 합니다.</p>
+    <p>러트닉 미국 상무장관은 17일 상원 청문회에서, 중국으로 밀반출된 칩이 작동을 멈추게 하는 규칙을 준비하고 있다고 말했습니다. 칩 소프트웨어에 GPS 같은 위치 확인 기능을 넣게 하는 방식이고, 앞으로 한 달 안에 보게 될 것이라고 했습니다. 엔비디아만이 아니라 칩 제조사 전반이 대상입니다. 아직 발표된 규칙은 아닙니다.</p>
+    <p>마지막으로, 12월 1일부터 15일까지 국내 대기업의 해킹 피해 신고가 68건으로, 1년 전 같은 기간 7건의 10배 가까이로 늘었습니다. 황정아 의원이 한국인터넷진흥원 자료를 분석한 결과로, 68건 중 63건이 시스템 해킹이었습니다. 황 의원은 등록된 화이트해커가 미리 신고한 범위 안에서 AI로 점검하면 처벌하지 않는 법안을 낼 예정입니다.</p>
+    <p>지금까지 12월 21일 AI 브리프였습니다. 자세한 내용과 출처는 카드뉴스에서 확인하세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Service — 전 국민 AI</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">問</span>
+    <div class="card-top"><span class="topic">통신3사 운영</span></div>
+    <h2>'모두의 AI' 사흘 성적 — 하루 평균 접속 203만 명, 실제로 질문한 사람은 63만 명</h2>
+    <div class="summary">
+      <p>과학기술정보통신부가 15일 출시한 전 국민 AI 서비스 '모두의 AI'는 출시 후 사흘 동안 하루 평균 이용자(접속 기준) <strong>203만 3,000명</strong>, 질문·명령어를 실제로 입력한 활성 이용자 <strong>63만 1,000명</strong>을 기록했다(지디넷코리아·SBS Biz). SK텔레콤 '에이닷올', 카카오 '톡톡박사'(카카오톡 안에서 사용), KT '이음큐브' 세 컨소시엄이 운영한다. 누적 앱 다운로드는 120만 1,000건, 톡톡박사 누적 가입자는 123만 5,000명이고, 하루 평균 증명서 발급 1만 5,032건·KTX 승차권 예매 2,659건이 이뤄졌다(지디넷코리아).</p>
+      <p>연산·논리 추론과 한국 역사·문화 질문에서 부정확한 답이 나오고, 에이닷올은 1분 넘는 음성 답변 중 통화가 끊기는 등의 문제가 지적됐다. 에이닷올 통화 끊김 등은 해결됐고, 답변 정확도는 개선 중이라고 지디넷코리아는 전했다. 국민체험단의 '칭찬왕' 이벤트는 30일까지 진행된다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">출시</span><span>12월 15일 · 에이닷올(SKT) · 톡톡박사(카카오) · 이음큐브(KT)</span></li>
+      <li><span class="k">하루 평균</span><span>접속 203.3만 명 · 활성(질문 입력) 63.1만 명 · 사흘 기준</span></li>
+      <li><span class="k">누적</span><span>앱 다운로드 120만 1,000건 · 톡톡박사 가입 123만 5,000명</span></li>
+      <li><span class="k">생활 기능</span><span>하루 평균 증명서 발급 1만 5,032건 · KTX 예매 2,659건</span></li>
+      <li><span class="k">내년 지원</span><span>GPU 임차 1,700억 원(이용 실적·성과 따라 차등) · 특화 서비스 500억 원</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>203만은 '접속자'이고, 실제로 질문한 사람은 그 3분의 1이 안 된다(약 31%). 이 숫자가 단순한 홍보 지표가 아닌 이유는 돈이다. 내년 GPU 임차 지원 1,700억 원은 컨소시엄별 이용 실적과 성과에 따라 차등 배분된다(지디넷코리아). 앞으로 나올 이용 통계는 세 회사의 내년 지원 몫을 가르는 성적표가 된다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261218151227">지디넷코리아 — 사흘 이용 실적·문제·내년 지원</a>  <a class="source" href="https://biz.sbs.co.kr/amp/article/20000353834">SBS Biz — 접속·활성 이용자</a>
+    <span class="ref-note">지디넷코리아(12/18 15:13)·SBS Biz(12/18 18:14) · 203만 3,000명·63만 1,000명은 두 매체 일치 · 다운로드·가입자·증명서·KTX·예산 수치는 지디넷코리아 단일 · 정부 발표 기준 (확인 2026-12-21)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">모두의 AI 접속자 중<br>질문은 3분의 1도 안 돼</p>
+      <p class="cn-s">출시 사흘 동안 하루 평균 접속자 가운데 실제로 질문한 사람은 3분의 1이 안 됐어요. 내년 GPU 지원 1,700억 원은 이용 실적에 따라 나눠요.</p>
+      <p class="cn-bars" data-hl="2" data-unit="만 명">접속:203.3|질문 입력:63.1</p>
+      <p class="cn-note">출시 후 사흘 하루 평균 / 에이닷올·톡톡박사·이음큐브 합계</p>
+      <p class="cn-img">A wide glass funnel standing on a plain desk, many small glowing spheres pouring into the wide top and only a few spheres coming out of the narrow bottom, soft blue and warm light, calm conceptual illustration, no people, no text, no letters, no numbers, no symbols, no logos, no screens</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Security — 보안 전용 모델</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">鍵</span>
+    <div class="card-top"><span class="topic">구글 · 제한 공개</span></div>
+    <h2>구글, 사이버보안 전용 AI '티타늄' 공개 — 보안 심사 통과한 곳만 쓴다, 성능 수치는 외부 확인 안 된 구글 주장</h2>
+    <div class="summary">
+      <p>구글이 16일(현지) 첫 사이버보안 전용 프런티어 모델 '티타늄'을 공개했다. 취약점 발견·익스플로잇·모의해킹·패치·악성코드 역분석·보안관제 지원·AI 레드팀 등 7개 작업용이며, 일부 파트너에게만 제한 공개한다(테크크런치). 새 접근 등급 '페어윈드 비컨'은 일부 정부기관·레드팀·기반시설 운영자로 한정된다(테크크런치·CSO 온라인). 쓰려면 강화된 보안 평가를 통과하고 CISO 같은 보안 책임자를 둬야 한다(CSO 온라인).</p>
+      <p>구글은 사전 시험에서 5개 연구자·연구그룹이 <strong>48시간 안에 제로데이 취약점 100개 이상</strong>을 찾았다고 주장했다. 찾은 취약점은 책임 있는 공개 절차 중이라 대상 제품·식별번호는 공개되지 않았다(CSO 온라인). 외부에서 독립적으로 확인된 수치는 아니다. CSO 온라인에 따르면 보안 벤치마크 SEC-bench Pro 점수는 티타늄 92.2%, 범용 모델 제미나이 4 네온 90.5%이고, 가격은 100만 토큰당 입력 6달러·출력 30달러로 네온의 두 배다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">공개</span><span>16일(현지) · 일부 파트너 제한 공개 · 보안 심사·보안 책임자 필요</span></li>
+      <li><span class="k">용도</span><span>취약점 발견·익스플로잇·모의해킹·패치·악성코드 역분석 등 7개</span></li>
+      <li><span class="k">구글 주장</span><span>5곳이 48시간 안에 제로데이 100개 이상 · 외부 확인 안 됨</span></li>
+      <li><span class="k">벤치마크</span><span>SEC-bench Pro 티타늄 92.2% · 네온 90.5%(CSO 온라인)</span></li>
+      <li><span class="k">가격 ⚠</span><span>100만 토큰당 입력 6달러 · 출력 30달러(네온의 두 배) · 변동 가능</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>범용 모델과의 벤치마크 차이는 1.7%p이고, CSO 온라인은 취약점 발견 쪽 향상이 '덜 두드러졌다'고 짚었다. 진짜 병목은 찾은 뒤다. 같은 기사에 따르면 앤트로픽이 클로드로 오픈소스 718개 프로젝트에서 찾은 취약점 5,279건(12/5 기준) 가운데 수정이 확인된 것은 1,424건이다. 한 분석가는 "AI는 몇 시간 만에 취약점을 찾지만, 고치는 데는 여전히 몇 주가 걸릴 수 있다"고 말했다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">TechCrunch — 공개·용도·접근 등급</a>  <a class="source" href="https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html">CSO Online — 벤치마크·가격·수정 병목</a>
+    <span class="ref-note">테크크런치(12/16 14:01 PST)·CSO 온라인(12/17) · 제로데이 100개 이상·48시간·5곳·페어윈드 비컨은 두 매체 일치 · 벤치마크·가격·앤트로픽 수치는 CSO 온라인 단일 · 모델명은 매체별로 '티타늄'/'제미나이 티타늄' (확인 2026-12-21)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">구글 보안 AI 티타늄,<br>아무나 못 쓴다</p>
+      <p class="cn-s">취약점 찾기·패치·악성코드 분석용 전용 모델인데, 보안 심사를 통과한 파트너에게만 열어요. 성능은 구글 주장이고 외부에서 확인된 수치는 아니에요.</p>
+      <p class="cn-num">100개 이상|48시간 안 찾았다는 제로데이(구글 주장)</p>
+      <p class="cn-note">사전 시험 5곳 · 대상 제품 비공개 / 범용 모델과 벤치마크 차이 1.7%p</p>
+      <p class="cn-img">A heavy bank-vault style steel door slightly ajar in a dim concrete room, a single key resting on a small pedestal in front of it, cool blue light, calm conceptual illustration, no people, no text, no letters, no numbers, no symbols, no logos, no screens</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Open model — 라이선스</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">約</span>
+    <div class="card-top"><span class="topic">프랑스 미스트랄</span></div>
+    <h2>미스트랄, 오픈 웨이트 모델 '5 플래시'·'5 나노' 공개 — 연매출 10억 달러 넘는 기업은 별도 계약해야</h2>
+    <div class="summary">
+      <p>프랑스 AI 기업 미스트랄이 17일(현지) 새 오픈 웨이트 모델 두 종을 공개했다. 큰 모델 플래시는 매개변수 4,220억 개로 H100 8장·H200 4장 또는 B200·B300 2장에서, 나노는 H100 한 장에서 돌아간다(테크크런치·인포월드). 엔비디아와 함께 처음부터 사전학습했고, 테크크런치는 플래시가 딥시크 V4.1 플래시와 비슷한 수준이며 키미 K3.1보다는 못하지만 크기는 약 7분의 1이라고 전했다.</p>
+      <p>인포월드에 따르면 플래시는 토큰마다 실제로 쓰는 활성 매개변수가 <strong>240억 개</strong>이고 한 번에 100만 토큰을 읽는다. 나노는 전체 950억 개, 활성 70억 개다. API 가격은 100만 토큰당 플래시 입력 0.21달러·출력 0.60달러다. 미스트랄 사내 코딩 시험 200문제에서 플래시는 77%로, 이전 라지 4(60%)보다 높았다(회사 주장).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">공개</span><span>17일(현지) · 5 플래시 · 5 나노 · 오픈 웨이트</span></li>
+      <li><span class="k">크기</span><span>플래시 전체 4,220억·활성 240억 · 나노 전체 950억·활성 70억</span></li>
+      <li><span class="k">필요 GPU</span><span>플래시 GPU 8장(H100 기준) · H200 4장 · B200/B300 2장 / 나노 GPU 1장(H100)</span></li>
+      <li><span class="k">가격 ⚠</span><span>100만 토큰당 플래시 0.21/0.60달러 · 나노 0.105/0.30달러(입력/출력) · 변동 가능</span></li>
+      <li><span class="k">사용 조건</span><span>연매출 10억 달러 초과 조직·모델 서비스 사업자는 별도 계약</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>'오픈 웨이트'라고 누구나 그냥 쓰는 건 아니다. 수정 MIT 라이선스는 연매출 10억 달러가 넘는 조직이나 모델을 서비스로 파는 사업자에게 별도 계약을 요구한다(인포월드). 미스트랄 측은 "고객 대부분은 모델을 자체 서버에 두는 것을 중요하게 여긴다"고 말했다(테크크런치). 무료로 풀되, 돈을 낼 수 있는 대기업은 계약 테이블로 부르는 구조다.</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch — 공개·GPU·비교</a>  <a class="source" href="https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html">InfoWorld — 활성 매개변수·라이선스·가격</a>
+    <span class="ref-note">테크크런치(12/17 10:29 PST)·인포월드(12/18) · 4,220억 개·GPU 구성은 두 매체 일치 · 활성 매개변수·라이선스 조건·가격·코딩 점수는 인포월드 단일(코딩 점수는 회사 자체 시험) · 모델명은 매체별로 'Mistral Flash 5'/'Mistral 5 Flash' (확인 2026-12-21)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">미스트랄 새 오픈 모델,<br>대기업은 따로 계약</p>
+      <p class="cn-s">내려받아 쓰는 오픈 웨이트지만, 연매출 10억 달러가 넘는 기업은 별도 계약이 필요해요. 작은 나노는 GPU 한 장에서 돌아가요.</p>
+      <p class="cn-vs" data-unit="억">플래시|나노 / 전체 매개변수:4220:950 / 활성 매개변수:240:70</p>
+      <p class="cn-note">활성 = 토큰마다 실제로 쓰는 매개변수 / 플래시 GPU 8장 · 나노 1장(H100 기준)</p>
+      <p class="cn-img">A tall wooden cabinet with many small closed drawers in a calm workshop, only a few drawers pulled open and glowing softly from inside, warm light, calm conceptual illustration, no people, no text, no letters, no numbers, no symbols, no logos</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Policy — 칩 수출 통제</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">止</span>
+    <div class="card-top"><span class="topic">상원 청문회</span></div>
+    <h2>러트닉 "중국 가면 꺼지는 칩" 규칙 준비 중 — "앞으로 한 달 안에 보게 될 것", 엔비디아 넘어 칩 제조사 전반 대상</h2>
+    <div class="summary">
+      <p>하워드 러트닉 미국 상무장관은 17일(현지) 상원 은행위원회 청문회에서 칩 제조사에 위치 추적 소프트웨어를 넣게 해 칩이 중국에 들어가면 작동을 멈추게 하는 규칙을 "작업 중"이라며 "앞으로 한 달 안에 보게 될 것"이라고 말했다(테크크런치·넥스트거브). 그는 이를 "소프트웨어 속 GPS와 같은 것"에 비유했고, 밀수가 "일어나고 있다"고 인정했다(테크크런치).</p>
+      <p>테크크런치는 규칙이 엔비디아만이 아니라 칩 제조사 전반에 적용된다고 전했다. 엔비디아가 2025년 선택 도구로 내놓고 지난달 미국 밖 클라우드 업체에 의무화하겠다고 밝힌 '플릿 인텔리전스'는 위치를 추적만 하고 칩을 끄지는 않는다. 넥스트거브에 따르면 청문회에선 엔비디아 칩을 중국으로 빼돌린 혐의를 받는 싱가포르 클라우드 업체 메가스피드도 거론됐다. 엔비디아는 2025년 6월 이 업체를 자체 판매금지 목록에 올렸고, 상무부는 11월 거래제한 목록(Entity List)에 추가했다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">발언</span><span>17일(현지) 상원 은행위 · "규칙 작업 중, 앞으로 한 달 안에 보게 될 것"</span></li>
+      <li><span class="k">방식</span><span>칩 소프트웨어에 위치 확인 → 중국이면 작동 중지</span></li>
+      <li><span class="k">대상</span><span>엔비디아만이 아닌 칩 제조사 전반(테크크런치)</span></li>
+      <li><span class="k">지금은</span><span>엔비디아 '플릿 인텔리전스' — 위치 추적만, 차단 없음</span></li>
+      <li><span class="k">관련 사례</span><span>메가스피드 · 2025년 6월 엔비디아 판매금지 · 11월 상무부 거래제한 목록</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>아직 발표된 규칙이 아니라 '작업 중'이라는 장관 발언이다. 새로운 건 '추적'에서 '차단'으로 넘어간다는 점이다. 지금 엔비디아 도구는 칩이 어디 있는지 알려 줄 뿐 끄지 않는다. 원격으로 끄는 기능이 들어가면, 오작동으로 정상 고객의 칩이 멈출 때의 비용도 함께 따져야 한다는 지적이 나온다(테크크런치).</p>
+    </div>
+    <a class="source" href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/">TechCrunch — 규칙 예고·대상·플릿 인텔리전스</a>  <a class="source" href="https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/">Nextgov — 청문회 발언·메가스피드</a>
+    <span class="ref-note">테크크런치(12/17 11:55 PST)·넥스트거브(12/17) · '앞으로 한 달 안(over the next month)' 시점은 두 매체 일치 · 메가스피드 경과는 넥스트거브 단일 · 규칙은 발표·시행 전 (확인 2026-12-21)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">중국 가면 꺼지는 칩,<br>미국이 규칙 예고</p>
+      <p class="cn-s">러트닉 상무장관이 칩 위치를 확인해 중국이면 작동을 멈추게 하는 규칙을 준비 중이라고 했어요. 아직 발표 전이고, 엔비디아 외 제조사도 대상이에요.</p>
+      <p class="cn-shift">위치 추적만|중국 간 칩|작동 중지까지</p>
+      <p class="cn-note">지금 엔비디아 도구는 추적만 / 새 규칙은 '한 달 안' 예고 · 발표 전</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Korea — 해킹 신고</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">侵</span>
+    <div class="card-top"><span class="topic">KISA 자료</span></div>
+    <h2>대기업 해킹 신고, 12월 보름 새 1년 전의 10배 가까이 — 'AI 화이트해커 제도화법' 발의 예정</h2>
+    <div class="summary">
+      <p>황정아 더불어민주당 의원이 한국인터넷진흥원(KISA) 자료를 분석한 결과, 12월 1~15일 대기업 침해사고 신고는 <strong>68건</strong>(지디넷코리아·뉴스1)으로, 지난해 같은 기간 7건의 9.7배, 2년 전 2건의 34배다(지디넷코리아). 올해 68건 중 63건(92.6%)이 시스템 해킹, 5건이 악성코드 감염·유포였고, 2024년 2건은 모두 디도스였다. 피해 기업(중복 제외)은 지난해 최소 6곳에서 올해 최소 31곳으로 늘었는데, KISA가 기업명 첫 글자만 제출해 실제는 더 많을 수 있다(지디넷코리아).</p>
+      <p>황 의원은 'AI 화이트해커 제도화법'(정보통신망법 일부개정안)을 대표발의할 예정이다(뉴스1). 지디넷코리아에 따르면 등록된 화이트해커가 KISA에 미리 신고한 범위·준수사항 안에서 AI 등으로 점검하면 정당한 접근 권한을 인정하고, 통지받은 취약점을 기한 안에 고친 기업은 과징금을 줄여 준다. 점검 중 알게 된 정보를 유출하거나 금품을 요구하면 처벌한다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">신고</span><span>12월 1~15일 대기업 68건 · 지난해 7건 · 2년 전 2건</span></li>
+      <li><span class="k">유형</span><span>시스템 해킹 63건(92.6%) · 악성코드 5건 · 2024년 2건은 디도스</span></li>
+      <li><span class="k">피해 기업</span><span>지난해 최소 6곳 → 올해 최소 31곳(기업명 첫 글자만 제출)</span></li>
+      <li><span class="k">법안</span><span>AI 화이트해커 제도화법 · 대표발의 예정(발의 전)</span></li>
+      <li><span class="k">조건</span><span>등록 + KISA 사전 신고 범위 안 점검만 인정 · 기한 내 수정 시 과징금 감경</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>법안은 아직 발의 전이고, 아무 해커나 허용하는 법도 아니다. '등록'과 'KISA 사전 신고 범위'라는 두 조건 안에서만 점검이 합법이 된다. 지디넷코리아는 현행법상 운영자 허락 없는 점검이 침입으로 처벌받을 수 있어 선제 대응이 위축돼 왔다고 짚었다. 공격 쪽이 AI로 빨라진 만큼, 방어 쪽 점검을 어디까지 열어 줄지가 쟁점이다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261220121818">지디넷코리아 — 신고 통계·법안 내용</a>  <a class="source" href="https://www.news1.kr/it-science/security-hacking/6392704">뉴스1 — 68건·대표발의 예정</a>
+    <span class="ref-note">지디넷코리아(12/20 12:28)·뉴스1(12/20 11:41) · 68건·발의 예정은 두 매체 일치 · '10배 가까이'는 뉴스1 표현(지디넷코리아는 9.7배) · 7건·2건·92.6%·피해 기업 수·법안 세부는 지디넷코리아 단일 · 의원실 분석 기준 (확인 2026-12-21)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">대기업 해킹 신고,<br>보름 새 10배 가까이</p>
+      <p class="cn-s">12월 1~15일 대기업 침해 신고가 1년 전 같은 기간의 10배 가까이로 늘었어요. 등록 화이트해커의 AI 점검을 허용하는 법안이 발의될 예정이에요.</p>
+      <p class="cn-bars" data-hl="1" data-unit="건">올해:68|지난해:7|2년 전:2</p>
+      <p class="cn-note">매년 12월 1~15일 같은 기간 / 올해 92.6%가 시스템 해킹</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 12/14 AI 브리프 이후 한 주를 국내 서비스·보안 모델·오픈 모델·칩 정책·국내 보안으로 고르게 골랐습니다. 챗GPT 실시간 영상 대화(유료 요금제·국내 제공 여부 기사에 없음, 다음 호 후보), 국회입법조사처 AI 고용영향 보고서(한국 수치 없음·단일 출처), 원익머트리얼즈–SK하이닉스 공동 특허(단일 출처·계약 아님), 메타 뮤즈 새 기능(12/14 중복), 젠슨 황 관련 인물 보도(브리프 성격과 다름)는 제외했습니다.<br>
+    📊 도표(대체 그림 포함): 1번 접속 vs 질문 막대, 2번 제로데이 큰 숫자, 3번 매개변수 맞대결, 4번 추적→차단 전환 그림, 5번 연도별 신고 막대를 카드에 그렸습니다. 본문 인라인 도표는 카드 그림과 같은 값을 반복하게 돼 생략했습니다.<br>
+    모든 수치는 보도·회사 발표 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-21 ai-brief
+         [추적 중인 스토리 현재 상태]
+         모두의 AI: 12/15 출시 · 사흘 하루 평균 접속 203.3만·활성 63.1만 · 국민체험단 칭찬왕 이벤트 12/30까지 · 내년 GPU 1,700억 실적 따라 차등 — 다음 이용 통계 추적.
+         구글 티타늄: 12/16 제한 공개 · 제로데이 100개+ 구글 주장 · 외부 확인 안 됨.
+         미스트랄 5: 12/17 공개 · 연매출 10억 달러 초과 별도 계약.
+         칩 원격 차단 규칙: 12/17 러트닉 '앞으로 한 달 안' 예고 — 1/17 무렵까지 발표 여부 확인.
+         AI 화이트해커 제도화법: 황정아 의원 대표발의 예정 — 발의 여부 확인.
+         [기존 추적 — 새 전개] 엔비디아 수출 → 러트닉 칩 차단 규칙(4번에 반영). 오픈AI → 챗GPT 실시간 영상(이번 호 제외).
+         [오늘 다룬 항목] ①모두의 AI 사흘 성적 ②구글 티타늄 ③미스트랄 5 플래시·나노 ④러트닉 칩 차단 규칙 ⑤대기업 해킹 신고·AI 화이트해커법
+         [제외한 항목] 챗GPT 실시간 영상(국내 제공 여부 불명) · 입법조사처 AI 고용영향(한국 수치 없음) · 원익-하이닉스 특허(단일) · 메타 뮤즈 새 기능(중복) · 젠슨 황 인물 보도 · 가트너 클라우드(수치 없음)
+         [이미지 시도] AI 그림 cn-img 3장(1·2·3번, 대체 그림 함께) · 4번 정책, 5번 보안 사건 통계라 AI 금지 → 전환 그림·막대 · 라이선스 분명한 실제 사진 없음
+         [reel-opening: 읽는정보] 카드 1~3 이 막대·큰 숫자·맞대결 카드
+         [reel-scores] 코너 릴스 = 짧은판(카드 1~3). 깊게 파는 릴스는 deep-reel 수습 중이라 무인 루틴에서 만들지 않음.
+         [리서치 도구] mcp__Firecrawl__* 호출 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
