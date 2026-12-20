@@ -2,12 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-20_science-brief",
-   "caption": "captions/2026-12-20_science.txt",
+   "media": "cards/2026-12/2026-12-21_ai-brief",
+   "caption": "captions/2026-12-21_ai.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/20 일 우주·과학 캐러셀 7장(헤베 첫 세대 별) — 실물 검수 2회차 PASS(1회차 카드2 AI 그림 나선은하·캡션 0.0001% 표현 FAIL → 재생성·수정). 릴스는 publish/evening/2026-12-20_science.json(21:07). 12/18 주말 뭐하지 항목(지난 날짜)은 지움."
+ "note": "12/21 월 AI 캐러셀 7장(모두의 AI·구글 티타늄·미스트랄·칩 차단 규칙·대기업 해킹 신고) — 카드 검토 2단계 2회차 PASS, 실물 검수 1회차 PASS. 릴스는 publish/evening/2026-12-21_ai.json(21:07). 12/20 과학 항목(지난 날짜)은 지움."
 }
