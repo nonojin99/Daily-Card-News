@@ -2,12 +2,20 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-21_ai-brief",
-   "caption": "captions/2026-12-21_ai.txt",
+   "media": "cards/2026-12/2026-12-22_money-brief",
+   "caption": "captions/2026-12-22_money.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-22_health-brief",
+   "caption": "captions/2026-12-22_health.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/21 월 AI 캐러셀 7장(모두의 AI·구글 티타늄·미스트랄·칩 차단 규칙·대기업 해킹 신고) — 카드 검토 2단계 2회차 PASS, 실물 검수 1회차 PASS. 릴스는 publish/evening/2026-12-21_ai.json(21:07). 12/20 과학 항목(지난 날짜)은 지움."
+ "note": "12/22 화 머니 캐러셀 8장(5년 고정형 47.8%·6개월 예금 역전·전기요금 동결·실손 전망·청약 가점·국민연금 10%) → 헬스 캐러셀 7장(비대면진료·미세먼지 예보 연구·독감 50주·우루무치 메르스·외래 300회). 카드 2단계 머니 2회·헬스 3회차 PASS, 실물 검수 2회차(AI 그림 재생성 후). 릴스는 publish/evening/2026-12-22_money.json·_health.json(21:07). 12/21 AI 항목(지난 날짜)은 지움."
 }
