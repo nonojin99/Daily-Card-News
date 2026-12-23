@@ -1,6 +1,31 @@
 {
  "requests": [
   {
+   "kind": "reel",
+   "media": "reels/2026-12/2026-12-20_science.mp4",
+   "caption": "captions/2026-12-20_science_reel.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "ab": "short",
+   "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-22_money-brief",
+   "caption": "captions/2026-12-22_money.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-22_health-brief",
+   "caption": "captions/2026-12-22_health.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
+  },
+  {
    "kind": "carousel",
    "media": "cards/2026-12/2026-12-23_culture-brief",
    "caption": "captions/2026-12-23_culture.txt",
@@ -17,5 +42,5 @@
    "review": "required"
   }
  ],
- "note": "12/23 수 문화 캐러셀 8장(둠스데이 300만·마리 앙투아네트 스타일·호두까기인형·도둑맞은 책·면면·회고록 50권). 카드 2단계 3회+재확인 2회 PASS, 실물 검수 3회차 PASS(카드5 AI 가면 2회 재생성). 메인은 앱 전용. 12/22 머니·헬스 항목(지난 날짜)은 지움. 09:30 OTT 루틴 항목은 그 루틴이 추가. / 12/23 수 OTT 캐러셀 8장(천천히 강렬하게 2위·기프트 6회·해리 포터 12/25·로스트아크 2부·용과 같이 극 할인·현혹) 추가 — 카드 2단계 3회차 PASS, 실물 검수 1회차 PASS. 릴스는 publish/evening/2026-12-23_ott.json(21:07)."
+ "note": "토큰 만료(12/20 16:08~)로 못 올라간 10건 중 날짜를 덜 타는 5건 재요청 — 12/20 과학 릴스, 12/22 머니·헬스 캐러셀, 12/23 문화·OTT 캐러셀. 승인 기록은 기존 것(지문 일치). 12/21 AI 캐러셀·릴스, 12/22 머니·헬스 릴스, 12/23 OTT 릴스는 건너뜀."
 }
