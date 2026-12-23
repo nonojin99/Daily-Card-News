@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T21:09:57Z",
-  "count": 435,
+  "generated": "2026-12-23T00:53:54Z",
+  "count": 436,
   "files": [
     {
       "date": "2026-12-23",
@@ -10,6 +10,15 @@
       "day": "23",
       "type": "daily",
       "path": "2026-12-23_daily-brief.html"
+    },
+    {
+      "date": "2026-12-23",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "23",
+      "type": "ott",
+      "path": "2026-12-23_ott-brief.html"
     },
     {
       "date": "2026-12-23",
