@@ -2,20 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-23_culture-brief",
-   "caption": "captions/2026-12-23_culture.txt",
+   "media": "cards/2026-12/2026-12-24_activity-brief",
+   "caption": "captions/2026-12-24_activity.txt",
    "dry_run": "false",
-   "is_ai": "true",
-   "review": "required"
-  },
-  {
-   "kind": "carousel",
-   "media": "cards/2026-12/2026-12-23_ott-brief",
-   "caption": "captions/2026-12-23_ott.txt",
-   "dry_run": "false",
-   "is_ai": "true",
+   "is_ai": "false",
    "review": "required"
   }
  ],
- "note": "12/23 수 문화 캐러셀 8장(둠스데이 300만·마리 앙투아네트 스타일·호두까기인형·도둑맞은 책·면면·회고록 50권). 카드 2단계 3회+재확인 2회 PASS, 실물 검수 3회차 PASS(카드5 AI 가면 2회 재생성). 메인은 앱 전용. 12/22 머니·헬스 항목(지난 날짜)은 지움. 09:30 OTT 루틴 항목은 그 루틴이 추가. / 12/23 수 OTT 캐러셀 8장(천천히 강렬하게 2위·기프트 6회·해리 포터 12/25·로스트아크 2부·용과 같이 극 할인·현혹) 추가 — 카드 2단계 3회차 PASS, 실물 검수 1회차 PASS. 릴스는 publish/evening/2026-12-23_ott.json(21:07)."
+ "note": "12/24 목 액티비티 캐러셀 7장(뚝섬 크리스마스 마켓·서울광장 스케이트장·강릉 크리스마스겨울축제·서울랜드 선물 찾기·한강 눈썰매장 연기). 카드 2단계 3회차 PASS, 실물 검수 1회차 PASS. Actions AI 그림 단계가 건너뛰어져 정보 그림만으로 게시(is_ai false). 메인은 앱 전용. 12/23 문화·OTT 항목(지난 날짜)은 지움. 09:30 푸드 루틴 항목은 그 루틴이 추가."
 }
