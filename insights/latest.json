@@ -1,24 +1,24 @@
 {
- "collected_kst": "2026-12-24 16:36",
+ "collected_kst": "2026-12-25 16:50",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-24T07:36:58.480603Z",
+   "checked_at": "2026-12-25T07:50:30.223233Z",
    "media": [],
    "errors": [
     {
      "step": "me",
-     "http": 400,
-     "code": 190,
-     "subcode": 0,
-     "message": "Error validating access token: Session has expired on Saturday, 19-Dec-26 23:08:28 PST. The current time is Wednesday, 23-Dec-26 23:36:58 PST."
+     "http": 500,
+     "code": 2500,
+     "subcode": null,
+     "message": "An active access token must be used to query information about the current user."
     }
    ]
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-24T07:36:58.607082Z",
+   "checked_at": "2026-12-25T07:50:30.315896Z",
    "media": [],
    "errors": [
     {
@@ -26,7 +26,7 @@
      "http": 400,
      "code": 190,
      "subcode": 0,
-     "message": "Error validating access token: Session has expired on Saturday, 19-Dec-26 23:13:11 PST. The current time is Wednesday, 23-Dec-26 23:36:58 PST."
+     "message": "Error validating access token: Session has expired on Saturday, 19-Dec-26 23:13:11 PST. The current time is Thursday, 24-Dec-26 23:50:30 PST."
     }
    ]
   }
