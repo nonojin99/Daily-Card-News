@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="우주·과학 브리프 — 2026.12.27">
+<meta property="og:description" content="제임스 웹 우주망원경이 오리온 성운의 아기 행성 STORM 58 주위에서 태양계 밖 첫 위성 후보 3개를 찾은 이야기를 다섯 장으로 따라갑니다.">
+<meta property="og:type" content="article">
+<title>Science Brief — 2026.12.27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+KR:wght@600;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#3d4a7c; --accent-soft:#eceef5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  .photo{margin:4px 0 18px}
+  .photo img{display:block;width:100%;height:auto;min-height:140px;border-radius:10px;
+        background:#0d1020;color:#8f96b3;font-size:12px}
+  .photo figcaption{padding:10px 2px 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .photo .credit{display:block;margin-top:5px;font-size:11px;color:var(--faint)}
+  .photo .credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;
+        text-decoration-color:var(--line)}
+
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+</head>
+<body><div class="wrap">
+
+  <header>
+    <div class="kicker">Long-read · 우주·과학</div>
+    <h1>행성은 6,000개 넘게 찾았는데 위성은 0개 — 웹 망원경이 오리온의 아기 행성 곁에서 찾은 '첫 외계 위성' 후보 셋</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 27일 일요일</span>
+      <span class="count">One Topic · 롱리드</span>
+    </div>
+    <p class="lede">하버드-스미스소니언 천체물리학센터(CfA) 등 연구진이 12월 9일, 제임스 웹 우주망원경으로 오리온 성운의 아기 행성 <strong>STORM 58</strong> 앞을 지나가는 것으로 보이는 위성 후보 3개를 찾았다고 발표했습니다. 태양계 밖에서 확인된 행성은 6,000개가 넘지만, 확정된 외계 위성은 아직 하나도 없습니다. 별이 아니라 행성 스스로의 빛을 배경으로 그림자를 잡은 방법, 36시간 관측, 후보들의 모습, 그리고 '먼지일 수도 있다'는 한계까지 다섯 장으로 따라갑니다. 모두 아직 '후보'라는 점을 함께 담았습니다.</p>
+  </header>
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 27일 일요일, 우주·과학 브리프입니다. 오늘은 태양계 밖에서 처음 찾았을지도 모르는 위성 이야기입니다.</p>
+    <p>태양계 밖에서 찾은 행성은 6,000개가 넘습니다. 그런데 확정된 위성은 아직 하나도 없습니다. 하버드-스미스소니언 천체물리학센터 등 연구진은 12월 9일, 제임스 웹 우주망원경으로 오리온 성운의 아기 행성 STORM 58 앞을 지나가는 것으로 보이는 위성 후보 3개를 찾았다고 발표했습니다. 논문은 같은 날 미국 천체물리학회지 레터에 실렸습니다. 후보들의 나이는 약 100만 년으로, 지금까지 보고된 외계 위성 후보 가운데 가장 어립니다. 연구진도 아직 확인된 것은 아니라고 분명히 했습니다. 그런데 왜 그동안 위성은 못 찾았을까요. 위성은 작아서 별빛 앞을 지나가도 줄어드는 빛이 너무 적기 때문입니다. 이번 연구는 별 대신 스스로 빛나는 아기 행성을 배경으로 삼아 이 문제를 비켜 갔습니다.</p>
+    <p>주인공 STORM 58은 목성보다 8배 넘게 무거운 아기 행성입니다. 약 1,500광년 떨어진 오리온 성운의 트라페지움 성단에 있고, 표면 온도는 약 2,250켈빈입니다. 이 행성은 별빛을 받아서가 아니라 태어날 때 남은 열로 스스로 빛납니다. 연구를 이끈 메리 앤 림바크는 이런 천체가 젊어야 하고, 적외선 망원경이 볼 만큼 열을 내야 한다고 설명했습니다. 스스로 빛나는 행성이라 그 앞을 지나가는 위성의 그림자를 잡을 수 있었습니다. 함께 나온 다른 논문은 2003년과 2022년 영상을 비교해, 이 행성이 99.9퍼센트 넘는 확률로 오리온 성단에 속한다고 밝혔습니다. 이 논문은 학술지에 다시 제출돼 아직 심사 중입니다. 다만 이 행성이 홀로 떠도는 행성인지, 가까운 별에 묶여 있는지는 아직 모릅니다.</p>
+    <p>방법은 끈기였습니다. 웹 망원경은 2025년 9월, 18시간씩 두 번, 모두 약 36시간 동안 오리온 성단을 지켜봤습니다. 한 번에 1,000번씩 64.4초 간격으로 찍었습니다. 행성 질량 천체 약 40개를 포함한 수백 개 천체를 한꺼번에 살폈는데, 밝기가 뚜렷하게 여러 번 줄어든 행성 질량 천체는 STORM 58 하나뿐이었습니다. 1시간에서 2시간쯤 이어진 밝기 감소가 네 번 잡혔고, 그중 두 번은 깊이와 길이가 거의 같아 같은 위성이 두 번 지나간 것으로 봤습니다. 수십 개 행성 질량 천체 가운데 하나에서만 반복된 감소가 나왔다는 점이, 장비 잡음이 아니라 그 천체 자체의 신호라는 근거가 됩니다. 하버드 대학원생 두 명이 이끈 연구팀이 다섯 달 동안 다른 원인을 찾아봤습니다.</p>
+    <p>후보들은 어떤 모습일까요. 위성이라고 가정하면, 셋 다 지구보다 크고 부푼 모습입니다. 반지름은 지구의 3배에서 7배쯤으로 추정됐지만 오차가 큽니다. 공전 주기는 가장 가능성 높은 값으로 0.82일, 약 1.5일, 약 3일이고, 목성의 위성 이오가 약 1.8일, 유로파가 약 3.6일입니다. 질량은 지구의 0.5배에서 10배로 추정됩니다. 연구진은 행성 가까이의 고리나 원반과 맞는 신호도 보였다고 적었고, 확인된다면 목성 갈릴레이 위성의 아기 버전일 수 있다고 적었습니다. 공동 책임저자 앤드루 밴더버그는 위성이라면 크고 부푼 위성이라고 말했습니다.</p>
+    <p>남은 숙제는 세 번째 그림자입니다. 확정하려면 보통 같은 천체가 세 번 이상 지나가는 것을 봐야 하는데, 이번에는 가장 빠른 후보만 두 번, 나머지 둘은 한 번씩 잡혔습니다. 행성 주위를 도는 먼지 덩어리가 같은 신호를 낼 수도 있습니다. 논문은 이번 감소의 모양이 위성 쪽에 더 가깝다고 봤지만 먼지 가능성을 지우지 않았습니다. 지금까지의 외계 위성 주장은 모두 반박되거나, 이의가 제기되거나, 확인이 어려웠습니다. 연구에 참여하지 않은 에릭 아골은 검출이 더해질수록 확신은 기하급수적으로 커진다고 말했습니다. 연구팀은 세 번째 통과를 잡으려고 웹 관측 시간을 더 신청하고 있습니다.</p>
+    <p>이상 우주·과학 브리프였습니다. 한 해 마무리 잘 하세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Discovery — 빈칸</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">衛</span>
+    <div class="card-top"><span class="topic">CfA 발표</span></div>
+    <h2>행성은 6,000개 넘게, 위성은 아직 0개 — 웹 망원경이 아기 행성 STORM 58 곁에서 찾은 외계 위성 후보 셋</h2>
+    <div class="summary">
+      <p>하버드-스미스소니언 천체물리학센터(CfA) 등 연구진은 9일 제임스 웹 우주망원경으로 오리온 성운의 아기 행성 STORM 58 앞을 지나가는 것으로 보이는 위성 후보 <strong>3개</strong>를 찾았다고 발표했다. 후보의 나이는 약 100만 년으로, 지금까지 보고된 외계 위성 후보 가운데 가장 어리다(CfA 보도자료). 논문은 같은 날 ApJL(미국 천체물리학회지 레터)에 실렸다.</p>
+      <p>태양계 밖에서 확인된 행성은 6,000개가 넘지만, 지금까지 어떤 외계 위성 후보도 "모호함 없는 확인"을 받지 못했다(arXiv 2612.13876 초록). CfA 보도자료는 확인된 행성을 약 6,500개로 적었다. 연구진은 이번 셋도 '후보'라고 밝혔다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">발표</span><span>2026-12-09 · CfA 보도자료 · ApJL 1013권 L14 게재</span></li>
+      <li><span class="k">대상</span><span>행성 STORM 58 · 오리온 성운 트라페지움 성단</span></li>
+      <li><span class="k">찾은 것</span><span>통과(밝기 감소)로 잡힌 위성 후보 3개 · 나이 약 100만 년</span></li>
+      <li><span class="k">배경</span><span>확인된 외계행성 6,000개 이상(arXiv 2612.13876) · 약 6,500개(CfA) · 확정 외계 위성 0개</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>태양계에서는 위성이 행성보다 훨씬 많다. 그런데도 다른 별 쪽에서 위성을 못 찾은 건, 위성이 작아서 별빛 앞을 지날 때 줄이는 빛이 너무 적기 때문이다. 이번 연구는 별 대신 '스스로 빛나는 아기 행성'을 배경으로 삼아 이 문제를 비켜 갔다는 데 새로움이 있다.</p>
+    </div>
+    <a class="source" href="https://www.eurekalert.org/news-releases/1154656">CfA 보도자료(EurekAlert) — 발표·후보 3개·나이</a>  <a class="source" href="https://arxiv.org/abs/2612.13876">arXiv 2612.13876 — 확인된 행성 수·확정 위성 없음</a>
+    <span class="ref-note">CfA 보도자료(12/9)·ApJL 논문 초록 · 약 6,500개는 CfA 보도자료·스미스소니언 해설(12/15) 표기 · '가장 어린 후보'는 CfA·스미스소니언 일치 (확인 2026-12-26)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">태양계 밖 위성,<br>후보 셋이 잡혔다</p>
+      <p class="cn-s">웹 망원경이 오리온 성운의 아기 행성 앞을 지나는 위성 후보를 찾았어요. 행성은 6,000개 넘게 찾았지만 확정된 위성은 아직 없어요.</p>
+      <p class="cn-num">약 100만 년|위성 후보의 나이 · 역대 가장 어림</p>
+      <p class="cn-over">약 100만 년|위성 후보의 나이 · 역대 가장 어림</p>
+      <p class="cn-note">모두 '후보' — 아직 확인 전 / 그림은 AI 개념도</p>
+      <p class="cn-img">Wide view of a vast dusty purple and blue nebula, far away a tiny glowing deep-red young gas giant planet with three tiny faint companion dots, distant cluster stars faintly in the background, no star lighting the planet, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Host — 아기 행성</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">星</span>
+    <div class="card-top"><span class="topic">트라페지움</span></div>
+    <h2>별빛 없이 스스로 빛나는 목성 8배 넘는 아기 행성 — 그 빛을 배경으로 위성의 그림자를 잡았다</h2>
+    <div class="summary">
+      <p>STORM 58은 질량이 목성의 약 8.5배, 표면 온도 약 <strong>2,250K</strong>, 나이 약 100만 년인 '슈퍼 목성'이다(ApJL 논문 본문·표 1, ScienceAlert). CfA 보도자료는 질량을 '목성의 약 8배'로, 거리를 약 1,500광년으로 적었다. 별빛을 받는 게 아니라 태어날 때 남은 열로 스스로 빛난다.</p>
+      <p>연구를 이끈 메리 앤 림바크(미시간대)는 이런 천체가 "젊어야 하고, 적외선 망원경이 볼 만큼 열을 내야 한다"고 설명했다(ScienceAlert). 함께 나온 논문은 2003년과 2022년 영상을 비교해 STORM 58이 99.9% 넘는 확률로 오리온 성단 소속이라고 밝혔다(arXiv 2612.13874, 학술지에 다시 제출돼 심사 중). 홀로 떠도는 행성인지, 가까운 별에 묶여 있는지는 아직 모른다(CfA).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">질량</span><span>목성의 약 8.5배(논문) · 약 8배(CfA 보도자료)</span></li>
+      <li><span class="k">온도·나이</span><span>약 2,250K · 약 100만 년</span></li>
+      <li><span class="k">위치</span><span>오리온 성운 트라페지움 성단 · 약 1,500광년(CfA)</span></li>
+      <li><span class="k">소속 확인</span><span>2003·2022년 영상 비교, 성단 소속 확률 99.9% 이상(심사 중 논문)</span></li>
+      <li><span class="k">미정</span><span>떠돌이 행성인지, 별에 묶인 행성인지</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>보통 행성 찾기는 별빛이 살짝 어두워지는 걸 본다. 별은 위성보다 수백 배 커서 위성 하나가 줄이는 빛은 티가 안 난다. 반면 STORM 58은 별보다 훨씬 작고 스스로 빛나니, 같은 위성이 지나가도 줄어드는 빛의 비율이 커진다. '젊음'이 관측 조건이 된 셈이다.</p>
+    </div>
+    <a class="source" href="https://www.eurekalert.org/news-releases/1154656">CfA 보도자료 — 약 8배·거리·미정</a>  <a class="source" href="https://arxiv.org/abs/2612.13875">arXiv 2612.13875(ApJL 논문) — 질량·온도·나이</a>  <a class="source" href="https://sciencealert.com/huge-discovery-could-be-the-first-moons-ever-seen-outside-our-solar-system">ScienceAlert — 림바크 발언</a>  <a class="source" href="https://arxiv.org/abs/2612.13874">arXiv 2612.13874 — 성단 소속</a>
+    <span class="ref-note">ApJL 논문 초록·CfA 보도자료(12/9)·ScienceAlert(12/10) · 질량은 논문 8.5배·CfA 약 8배로 표기 다름 · 거리 1,500광년은 CfA 표기(매체별로 1,270광년도 있음) · 성단 소속 논문은 재심사 중 · (확인 2026-12-26)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">별빛 없이 빛나는<br>오리온의 아기 행성</p>
+      <p class="cn-s">STORM 58은 목성보다 8배 넘게 무거운 아기 행성이에요. 태어날 때 남은 열로 스스로 빛나서, 그 앞을 지나는 위성 그림자를 잡을 수 있었어요.</p>
+      <p class="cn-num">약 2,250K|STORM 58 표면 온도</p>
+      <p class="cn-over">약 2,250K|STORM 58 표면 온도</p>
+      <p class="cn-note">약 1,500광년(CfA) · 떠돌이 행성인지는 아직 몰라요</p>
+      <p class="cn-img">Close-up of a single young glowing deep-red gas giant planet radiating its own heat, swirling cloud bands, no moons visible, no star close to the planet, dark background, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Method — 36시간</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">影</span>
+    <div class="card-top"><span class="topic">웹 NIRCam</span></div>
+    <h2>36시간 동안 네 번 어두워졌다 — 수백 개 천체를 함께 지켜봤는데, 여러 번 뚜렷하게 흐려진 행성 질량 천체는 하나뿐</h2>
+    <div class="summary">
+      <p>웹 망원경은 2025년 9월 NIRCam으로 오리온 성단을 18시간씩 두 번, 모두 약 <strong>36시간</strong> 관측했다. 한 번에 1,000번씩 64.4초 간격으로 찍었다(ApJL 논문 본문). 스미스소니언 해설은 이를 '사진 약 2,000장'으로 적었다. 행성 질량 천체 약 40개를 포함한 수백 개 천체를 한꺼번에 살핀 관측이다(arXiv 2612.13877).</p>
+      <p>STORM 58에서는 1~2시간 이어진 밝기 감소가 네 번 잡혔고, 신호 유의도는 4.1σ·10.0σ·23.8σ·4.7σ였다. 전체 표본을 맹검색했을 때 유의한 감소가 여러 번 나온 천체는 STORM 58뿐이었다(arXiv 2612.13876). 첫 번째와 네 번째 감소는 깊이와 길이가 오차 범위 안에서 같아, 같은 위성이 두 번 지나간 것으로 봤다(ApJL 논문 본문). 하버드 대학원생 두 명이 이끈 연구팀은 다섯 달 동안 다른 원인을 찾아봤다(스미스소니언).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">관측</span><span>2025년 9월 · 18시간×2회(사이 29.5시간 공백) · 노출 1,000회×2, 64.4초 간격</span></li>
+      <li><span class="k">표본</span><span>행성 질량 천체 약 40개 포함 수백 개 천체</span></li>
+      <li><span class="k">신호</span><span>밝기 감소 4건(1~2시간) · 4.1σ · 10.0σ · 23.8σ · 4.7σ</span></li>
+      <li><span class="k">해석</span><span>1·4번째 감소가 같은 위성 → 후보 3개</span></li>
+      <li><span class="k">점검</span><span>하버드 대학원생 2명이 이끈 팀, 5개월간 다른 원인 검토(스미스소니언)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>이 관측은 처음부터 '위성 사냥'만을 위한 게 아니었다. 수백 개 천체의 밝기 변화를 한꺼번에 기록했기 때문에, 비교 대상이 많았다. 수십 개 행성 질량 천체 가운데 하나에서만 반복된 감소가 나왔다는 점이, 장비 잡음이 아니라 그 천체 자체의 신호라는 근거가 된다.</p>
+    </div>
+    <a class="source" href="https://arxiv.org/html/2612.13875">arXiv 2612.13875 본문 — 관측 일정·노출·같은 위성</a>  <a class="source" href="https://arxiv.org/abs/2612.13876">arXiv 2612.13876 — 감소 4건·유의도</a>  <a class="source" href="https://arxiv.org/abs/2612.13877">arXiv 2612.13877 — 표본 규모</a>  <a class="source" href="https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/15/three-baby-moons-in-a-star-nursery-close-to-earth/">스미스소니언 — 사진 수·5개월 점검</a>
+    <span class="ref-note">ApJL 논문 본문·초록(arXiv 2612.13875~77) · 36시간·사진 약 2,000장은 스미스소니언·CfA와 맞음(1,000×2) · 5개월 점검은 스미스소니언·CfA · 2612.13876은 게재 표기 미확인 (확인 2026-12-26)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">36시간 지켜보니<br>네 번 어두워졌다</p>
+      <p class="cn-s">웹 망원경이 수백 개 천체를 한꺼번에 지켜봤어요. 밝기가 여러 번 뚜렷하게 줄어든 행성 질량 천체는 STORM 58 하나뿐이었어요.</p>
+      <p class="cn-steps">1차 18시간 관측|29.5시간 공백|2차 18시간 관측</p>
+      <p class="cn-note">2025년 9월 관측 · 감소 4번 중 2번은 같은 위성 → 후보 3개</p>
+      <p class="cn-over">약 40개|함께 지켜본 행성 질량 천체</p>
+      <p class="cn-img">Wide field of a crowded young star cluster with dozens of faint reddish dots scattered across dark space, one small red dot gently highlighted by a thin circle, no planet close-up, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Portrait — 후보의 모습</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">月</span>
+    <div class="card-top"><span class="topic">목성과 비교</span></div>
+    <h2>지구보다 크고 대기로 부풀었다 — 공전 0.82일·1.5일·3일, '아기 갈릴레이 위성'일 수 있다</h2>
+    <div class="summary">
+      <p>위성이라고 가정할 때 후보 셋은 모두 지구보다 크다. 논문이 낸 반지름 중앙값은 지구의 4.56·6.52·8.88배이지만 오차가 크고(ApJL 논문 초록), ScienceAlert는 '약 3·5·7배'로 적었다. 공동 책임저자 앤드루 밴더버그(MIT)는 "위성이라면 크고 부푼(puffy) 위성"이라고 말했다(ScienceAlert). 질량은 지구의 0.5~10배로 추정된다.</p>
+      <p>공전 주기는 가장 가능성 높은 값으로 <strong>0.82일</strong>·약 1.5일·약 3일이다(ApJL 논문 초록). 목성의 위성 이오는 1.77일, 유로파는 3.55일에 한 바퀴 돈다(NASA). 논문은 행성 가까이의 원반이나 고리와 맞는 적외선 초과도 보였다고 적었고, 확인된다면 "목성 갈릴레이 위성의 아기 버전일 수 있다"고 적었다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">반지름</span><span>지구의 4.56·6.52·8.88배(논문 중앙값, 오차 큼) · 약 3·5·7배(ScienceAlert)</span></li>
+      <li><span class="k">공전 주기</span><span>0.82일 · 약 1.5일 · 약 3일(가장 가능성 높은 값)</span></li>
+      <li><span class="k">질량</span><span>지구의 0.5~10배 · 행성 질량의 1만분의 1~1천분의 1</span></li>
+      <li><span class="k">비교</span><span>이오 1.77일 · 유로파 3.55일(NASA 목성 위성 자료)</span></li>
+      <li><span class="k">추가 단서</span><span>원반·고리와 맞는 적외선 초과(논문)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>지금의 목성 위성들은 지구보다 작은데, 후보들은 지구보다 크다. 100만 년밖에 안 된 위성이라 아직 뜨거운 가스 대기를 두르고 부풀어 있다고 보면 설명이 된다. 공전 주기가 이오·유로파와 비슷한 범위라는 점도 '아기 갈릴레이 위성' 비유와 맞아떨어진다.</p>
+    </div>
+    <a class="source" href="https://sciencealert.com/huge-discovery-could-be-the-first-moons-ever-seen-outside-our-solar-system">ScienceAlert — 반지름·밴더버그 발언</a>  <a class="source" href="https://arxiv.org/abs/2612.13875">arXiv 2612.13875 — 반지름·주기·질량·고리·갈릴레이 비유</a>  <a class="source" href="https://www.jpl.nasa.gov/edu/pdfs/ss_jupitermoons.pdf">NASA JPL — 이오·유로파 공전 주기</a>
+    <span class="ref-note">ApJL 논문 초록·ScienceAlert(12/10)·NASA JPL 교육 자료(이오 1.769일·유로파 3.551일) · 반지름은 논문 중앙값과 보도 수치가 달라 둘 다 적음 · 공전 주기는 논문의 '가장 가능성 높은 값'(CfA는 하루 미만~약 5일) · 위성 해석은 논문 표현대로 '가정할 때' (확인 2026-12-26)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">지구보다 크고 부푼,<br>아기 위성일까</p>
+      <p class="cn-s">위성이라고 가정하면 셋 다 지구보다 훨씬 크고 부푼 모습일 거예요. 공전 주기도 목성의 위성 이오·유로파와 비슷한 범위에 있어요.</p>
+      <p class="cn-bars" data-unit="일" data-hl="1">후보 ①:0.82|이오:1.77|후보 ③:3|유로파:3.55</p>
+      <p class="cn-note">공전 주기 · 후보 ②는 약 1.5일·③은 약 3일 · 가장 가능성 높은 값(논문)</p>
+      <p class="cn-over">0.82일|가장 빠른 후보의 공전 주기</p>
+      <p class="cn-img">Three hazy puffy moons of different sizes with thick glowing gas atmospheres lined up in the foreground, a young deep-red gas giant planet partly visible behind them, no rings, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Limit — 세 번째 그림자</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">待</span>
+    <div class="card-top"><span class="topic">남은 숙제</span></div>
+    <h2>확정하려면 '세 번'을 봐야 한다 — 두 번 잡힌 건 하나뿐, 먼지 덩어리일 가능성도 남았다</h2>
+    <div class="summary">
+      <p>외계 위성을 확정하려면 보통 같은 천체가 세 번 이상 지나가는 것을 봐야 한다. 이번에는 가장 빠른 후보만 두 번, 나머지 둘은 한 번씩 잡혔다(스미스소니언). 지금까지의 외계 위성 주장은 모두 반박됐거나, 이의가 제기됐거나, 확인이 어려웠다(스미스소니언).</p>
+      <p>행성 주위를 지나는 먼지 덩어리도 같은 신호를 낼 수 있다. 논문은 먼지로 설명할 수 있다면서도, 감소 모양은 위성 쪽에 "더 잘 맞는다"고 적었다(ApJL 논문 초록). 연구에 참여하지 않은 에릭 아골(워싱턴대)은 "검출이 더해질수록 확신은 기하급수적으로 커진다"고 말했다(스미스소니언). 연구팀은 세 번째 통과를 잡기 위해 웹 관측 시간을 더 신청하고 있다(스미스소니언).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">확정 기준</span><span>보통 통과 3번 이상</span></li>
+      <li><span class="k">이번 관측</span><span>가장 빠른 후보 2번 · 나머지 둘 1번씩(통과 횟수)</span></li>
+      <li><span class="k">다른 설명</span><span>먼지 덩어리 통과 — 논문은 위성 쪽이 '더 잘 맞는다'</span></li>
+      <li><span class="k">다음 단계</span><span>추가 웹 관측 신청 중</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🔭 알고 보면 달라지는 것</span>
+      <p>외계 위성은 '찾았다'는 발표가 여러 번 나왔다가 다시 물음표가 붙은 분야다. 그래서 연구진도 스스로 해석을 '잠정적'이라고 불렀다. 이번 결과의 무게는 확정이 아니라, 다음 관측에서 무엇을 보면 되는지가 분명해졌다는 데 있다. 세 번째 그림자가 같은 자리에 오면 이야기가 달라진다.</p>
+    </div>
+    <a class="source" href="https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/15/three-baby-moons-in-a-star-nursery-close-to-earth/">스미스소니언 — 추가 관측 신청</a>  <a class="source" href="https://arxiv.org/html/2612.13875">arXiv 2612.13875 본문 — 먼지 가능성·잠정 해석</a>  <a class="source" href="https://www.skyatnightmagazine.com/news/storm-58-exomoons">BBC Sky at Night — 보도</a>
+    <span class="ref-note">스미스소니언 해설(12/15)·ApJL 논문 · 세 번 기준·통과 횟수·지난 주장들·아골 발언은 스미스소니언(CfA 보도자료와도 같음) · '잠정적(tentative)'은 논문 표현 (확인 2026-12-26)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">확정까지 남은 건<br>세 번째 그림자</p>
+      <p class="cn-s">확정하려면 보통 세 번 지나가는 걸 봐야 하는데, 두 번 잡힌 후보는 하나뿐이에요. 먼지 덩어리일 가능성도 남아 추가 관측을 신청했어요.</p>
+      <p class="cn-over">2번|가장 빠른 후보가 잡힌 통과 횟수</p>
+      <p class="cn-vs" data-unit="번">가장 빠른 후보|나머지 둘(각) / 잡힌 통과:2:1</p>
+      <p class="cn-note">확정 기준은 보통 3번 · 먼지 덩어리로도 설명 가능(논문)</p>
+      <p class="cn-img">A small crisp round moon silhouette and a smeared irregular dark dust clump side by side, both crossing in front of a glowing young deep-red gas giant planet, conceptual schematic, not a real photograph, no text</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 12/20(헤베 3세대 별)·12/6(가이아 블랙홀)·11/29(카시오페이아 A) 등 지난 회차와 겹치지 않는 주제로, 12월 9일 CfA 발표·ApJL 게재 연작(같은 날 4편)을 골랐습니다. 발표는 2주 남짓 전이지만 12/15 스미스소니언 해설 등 보도가 이어졌습니다. 허블의 DS Tucanae Ab 대기 유출(heic2615, 12/24 — 공개 이미지가 일러스트뿐이고 ESA/Hubble 본문 확인 실패), 가장 먼 '작은 붉은 점' CW-LRD-z10(11/8 QSO1 회차와 가까움)은 뺐습니다.<br>
+    📷 그림: 라이선스 분명한 실제 사진을 먼저 찾았습니다. STORM 58이 있는 트라페지움 영역의 웹 모자이크(ESA/Webb ann2301a·ann2301c)는 ESASky 프로그램 화면 캡처라 좌표·로고가 함께 찍혀 있어 뺐고, 다른 오리온 웹 사진(weic2315a 오리온 바, weic2411a 말머리 성운)은 크레디트가 길거나 주제 영역이 달라 쓰지 않았습니다. 이번 연구의 공개 그림은 CfA 상상도(일러스트)뿐이라, 1~5번 모두 AI 개념도(실제 천체 모습 아님)로 그렸고 핵심 숫자는 그림 위에 코드로 얹었습니다.<br>
+    📊 도표: 4번 공전 주기 막대(후보 3개와 이오·유로파, 같은 단위 '일'), 5번 통과 횟수 맞대결, 3번 관측 단계, 1·2번 큰 숫자입니다. 본문 인라인 도표는 4번 수치가 카드 그림과 같아 따로 만들지 않았습니다.<br>
+    모든 수치는 보도·논문 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-27
+         [오늘 다룬 주제] STORM 58 외계 위성 후보 3개 — CfA 보도자료(EurekAlert 1154656, 12/9) · Vanderburg·Limbach 외 ApJL 1013 L14(DOI 10.3847/2041-8213/aec1da, arXiv:2612.13875) · Ashtari 외 arXiv:2612.13876 · Limbach 외 관측 개요 arXiv:2612.13877 · Franson 외 성단 소속 arXiv:2612.13874(재심사 중).
+         핵심: 확인 외계행성 6,000+(논문)/~6,500(스미스소니언) · 확정 위성 0 · 후보 나이 ~100만 년 · 8.5 MJup(CfA ~8) · 2,250K · ~1,500광년(CfA) · 2025-09 18h×2(공백 29.5h), 1,000회×2, 64.4s · PMO ~40 · 감소 4건 4.1/10.0/23.8/4.7σ · A=D 동일 위성 · 반지름 중앙값 4.56/6.52/8.88 R⊕(CfA 3~7) · 주기 0.82/~1.5/~3일 · 질량 0.5~10 M⊕ · 이오 1.77·유로파 3.55일(NSSDC) · 확정 기준 3회.
+         [지난 회차와 중복 회피] 12/20 헤베, 12/6 가이아 DR4, 11/29 Cas A, 11/22 AT 2025abao, 11/8 QSO1, 11/1 백색왜성 이중 원반, 10/25 AT 2026abck, 10/18 WASP-17b, 10/11 FRB, 10/4 잔해 원반.
+         [탈락 후보] heic2615 DS Tuc Ab(일러스트뿐·본문 미확인) · CW-LRD-z10(QSO1 근접) · The Bazaar(프리프린트·사진 없음) · weic2624(창구 밖·Cas A 유사).
+         [이미지] ann2301a·ann2301c(ESASky 화면 캡처, 좌표·로고 포함 — 2단계 FAIL) 제외 · weic2315a(크레디트 김·오리온 바)·weic2411a(말머리 성운·크레디트 김) 제외 · CfA 상상도(일러스트) 미사용 · 카드 1~5 cn-img AI 개념도(구도 서로 다르게: 원경/행성 근접/통과 근접/위성 셋/위성 vs 먼지) + cn-over 숫자.
+         [확인 못 해 제외] Kipping·Kenworthy 인용(본문 미확인) · 거리 1,270광년 표기(매체별 불일치, CfA 값만).
+         [reel-opening: 장면] 카드 1은 AI 개념도 + 그림 위 숫자.
+         [리서치 도구] mcp__Firecrawl__* 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
