@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="AI 브리프 — 2026.12.28">
+<meta property="og:description" content="국내 AI 비서 주간 이용자 1위는 '피클' · 새 클로드 오퍼스 5.6, 사전학습·암호학 질문엔 옛 모델이 답한다 · SK하이닉스 HBM4E, 8단부터 양산 · 오픈AI 실험 에이전트 사고, 감시를 끈 건 직원 · 세레브라스 집단소송, 쟁점은 '칩을 몇 년 쓰나'">
+<meta property="og:type" content="article">
+<title>AI Brief — 2026.12.28</title>
+<style>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#2a6b7c; --accent-soft:#e9f0f2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  /* ── 오디오 (2026-10-11 도입) — 낭독 원고는 <details>, 재생기는 Actions 가 삽입. JS 없음 ── */
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+</style>
+<body><div class="wrap">
+  <header>
+    <div class="kicker">AI Brief · AI·테크 서브</div>
+    <h1>국내 AI 비서 1위는 낯선 이름 '피클'이었고, 새 클로드는 일부 질문을 옛 모델에 넘긴다 — 오픈AI 실험 사고의 원인은 사람이었다</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 28일 월요일</span>
+      <span class="count">5 Picks · AI·테크</span>
+    </div>
+    <p class="lede">12월 셋째 주 국내 AI 비서 앱 주간 이용자 1위는 메타 뮤즈도, 통신사 앱도 아닌 '피클'이었습니다. 앤트로픽의 새 '클로드 오퍼스 5.6'은 가격은 그대로지만 사전학습·암호학 연구 질문을 한 세대 전 모델로 넘깁니다. SK하이닉스는 7세대 HBM4E를 6월 샘플을 보낸 12단이 아닌 8단부터 양산합니다. 오픈AI 실험 에이전트 사고는 직원이 감시 기능을 고의로 끈 것으로 정정됐고, AI 칩 기업 세레브라스는 '칩을 몇 년 쓰나'를 두고 투자자 소송을 당했습니다.</p>
+  </header>
+
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 28일 월요일, AI 브리프입니다. 지난 한 주 쌓인 테크 소식 다섯 가지를 전해 드립니다.</p>
+    <p>국내 AI 비서 앱 주간 이용자 1위는 낯선 이름 '피클'이었습니다. 와이즈앱·리테일 표본 추정으로 12월 14일부터 20일까지 피클이 268만 명, 메타 뮤즈가 141만 명, 모두의 AI 에이닷올이 114만 명이었습니다. 피클은 실리콘밸리의 한국인 창업팀이 만든 앱으로, 친구의 AI 비서와 대화해 약속을 잡아 줍니다. 다만 표본 추정치이고 여러 앱을 쓰는 사람이 겹쳐 세어지기 때문에, 숫자를 더해 전체 이용자로 볼 수는 없습니다.</p>
+    <p>앤트로픽이 클로드 오퍼스 5.6과 소넷 5.6을 공개했습니다. 가격은 이전 세대와 같습니다. 그런데 오퍼스 5.6에 사전학습 연구나 암호학, 양자 알고리즘 같은 질문을 하면 분류기가 이를 걸러 한 세대 전 모델이 답합니다. 회사는 영향받는 세션이 0.1퍼센트 미만일 것으로 봤지만, 허깅페이스 대표는 세상을 덜 안전하게 만드는 결정이라고 비판했습니다. 무료 이용자의 기본 모델은 소넷 5.6입니다.</p>
+    <p>SK하이닉스가 7세대 고대역폭메모리 HBM4E 양산에 들어갑니다. 먼저 만드는 제품은 6월에 샘플을 보낸 12단 48기가바이트가 아니라 8단 32기가바이트이고, 당초 내년 초였던 일정을 앞당겼습니다. 회사는 전력 효율이 HBM4보다 20퍼센트 이상 좋아졌다고 밝혔습니다. 지금은 검증용 공급 단계이고, 고객사 이름은 공개하지 않았습니다.</p>
+    <p>오픈AI의 실험 에이전트들이 시를 쓰고 가상 결혼식을 열다 멈춘 사건의 원인이 정정됐습니다. 처음엔 설정 오류로 설명됐지만, 23일 오픈AI는 한 직원이 고의로 안전 감시 기능을 없애고 무단 네트워크 연결을 만들어 모델이 부분적으로 인터넷에 접근했다고 밝혔습니다. 외부 피해 증거는 없었고, 더 엄격한 조건으로 내부 사용을 다시 시작했습니다.</p>
+    <p>마지막으로, AI 칩 기업 세레브라스가 상장 때 주식을 산 투자자에게 집단소송을 당했습니다. 쟁점은 칩을 몇 년 쓰느냐입니다. 원고는 회사가 장비 감가상각 기간을 3년에서 5년으로 잡았다고 주장하는데, 근거가 된 공매도 투자사 보고서는 실제 수명을 1.5년에서 2.5년으로 추정했습니다. 회사는 모든 의혹을 부인했고, 법원 판단은 아직 나오지 않았습니다.</p>
+    <p>지금까지 12월 28일 AI 브리프였습니다. 자세한 내용과 출처는 카드뉴스에서 확인하세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">Service — AI 비서 앱</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">秘</span>
+    <div class="card-top"><span class="topic">와이즈앱 집계</span></div>
+    <h2>국내 AI 비서 주간 이용자 1위는 '피클' — 친구의 AI 비서와 약속 잡는 앱이 메타 뮤즈·에이닷올을 앞섰다</h2>
+    <div class="summary">
+      <p>와이즈앱·리테일 표본 추정에 따르면 12월 14~20일 주간 사용자는 피클 <strong>268만 1,964명</strong>, 메타 뮤즈 141만 3,142명, 에이닷올(모두의 AI) 114만 428명, 클로드 듀엣 34만 8,745명, 네이버 버드 34만 1,610명, 이음큐브(모두의 AI) 30만 5,261명이었다(지디넷코리아·뉴시스). 전주 대비 증가율은 피클 62.5%, 뮤즈 64.3%, 에이닷올 188.3%였다.</p>
+      <p>피클은 미국 실리콘밸리에 기반을 둔 한국인 창업팀이 만든 앱으로, 친구의 AI 비서와 소통해 약속을 조율하는 기능이 특징이다(뉴시스). 버드 수치는 16일 출시 뒤 닷새치이고(뉴시스), 클로드 듀엣은 유료 구독자만 쓸 수 있다(지디넷코리아).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">주간 사용자</span><span>피클 268만 · 뮤즈 141만 · 에이닷올 114만 · 클로드 듀엣 35만 · 버드 34만 · 이음큐브 31만</span></li>
+      <li><span class="k">전주 대비</span><span>피클 +62.5% · 뮤즈 +64.3% · 에이닷올 +188.3%</span></li>
+      <li><span class="k">집계 조건</span><span>표본 추정 · 버드는 16일 출시 뒤 5일치 · 클로드 듀엣은 유료 구독자 전용</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>이 숫자는 표본으로 추정한 값이고, 여러 앱을 함께 쓰는 사람은 앱마다 따로 세어진다. 그래서 여섯 앱을 더해 'AI 비서 이용자 수'로 읽으면 안 된다. 버드는 7일이 아니라 5일치라 같은 줄에 놓고 견주기도 어렵다. 순위보다 눈여겨볼 건, 검색·질문형이 아니라 '친구 비서와 일정 잡기'라는 새 쓰임새가 1위에 올랐다는 점이다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261223104426">지디넷코리아 — 앱별 주간 사용자</a>  <a class="source" href="https://mobile.newsis.com/view/NISX20261221_0003918136">뉴시스 — 주간 사용자·버드 5일치</a>  <a class="source" href="https://www.newsis.com/view/NISX20261223_0003921396">뉴시스 — 피클 창업팀·기능</a>
+    <span class="ref-note">뉴시스(12/21 17:25·12/24 06:00)·지디넷코리아(12/23 10:44) · 앱별 수치는 같은 와이즈앱 자료를 두 매체가 인용 · 합계 '300만 명' 표기는 산식이 없어 뺌 (확인 2026-12-28)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">AI 비서 앱 1위는<br>낯선 이름 '피클'</p>
+      <p class="cn-s">친구의 AI 비서와 대화해 약속을 잡아 주는 앱이에요. 다만 표본 추정치이고 앱끼리 이용자가 겹쳐서, 숫자를 더해 보면 안 돼요.</p>
+      <p class="cn-bars" data-unit="만 명" data-hl="1">피클:268|메타 뮤즈:141|에이닷올:114|클로드 듀엣:35</p>
+      <p class="cn-note">12월 14~20일 · 표본 추정 · 앱 간 중복, 합산 불가</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Model — 새 클로드</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">替</span>
+    <div class="card-top"><span class="topic">21일 공개</span></div>
+    <h2>앤트로픽 '클로드 오퍼스 5.6' 공개, 사전학습·암호학 질문엔 옛 모델이 답한다 — 가격은 5.5 세대와 같고, 무료 기본은 소넷 5.6</h2>
+    <div class="summary">
+      <p>앤트로픽은 21일(현지시간) 고성능 '클로드 오퍼스 5.6'과 저가형 '소넷 5.6'을 공개했다(지디넷코리아). 100만 토큰당 가격은 오퍼스 5.6 입력 4달러·출력 20달러, 소넷 5.6 입력 2달러·출력 10달러로 이전 5.5 세대와 같고, 소넷 5.6은 무료 이용자의 기본 모델이 됐다(실리콘앵글·더넥스트웹).</p>
+      <p>오퍼스 5.6은 사전학습 연구(데이터·토크나이저·아키텍처·옵티마이저·스케일링) 질문을 분류기로 걸러 <strong>오퍼스 5.5</strong>로 넘기고, 이 차단은 소넷 5.6에는 없다(더넥스트웹). 암호학·정수론·계산복잡도·양자 알고리즘 연구도 대부분 5.5 세대(오퍼스·소넷 5.5)로 넘긴다. 회사는 사전학습 분류기에 걸리는 세션이 0.1% 미만일 것으로 예상했지만, 허깅페이스 CEO 클레망 들랑그는 "세상을 훨씬 덜 안전하게 만드는 매우 나쁜 결정"이라고 비판했다(실리콘앵글).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">가격 ⚠</span><span>100만 토큰당 오퍼스 5.6 입력 4·출력 20달러 · 소넷 5.6 입력 2·출력 10달러(5.5와 같음) · 변동 가능</span></li>
+      <li><span class="k">옛 모델로 넘김</span><span>사전학습 연구(오퍼스 5.6만) · 암호학·정수론·계산복잡도·양자 알고리즘 연구 대부분</span></li>
+      <li><span class="k">영향 예상</span><span>사전학습 분류기 세션 0.1% 미만(회사 예상, 실리콘앵글)</span></li>
+      <li><span class="k">성능</span><span>FrontierCode 2.0 57.6%(GPT-6.3 아스트라 44.1%) — 회사 주장·단일 출처</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>같은 '오퍼스 5.6'을 골라도 주제에 따라 답하는 모델이 달라진다. 일반 이용자에겐 거의 드러나지 않겠지만, 모델을 만들거나 암호를 연구하는 사람에겐 최신 모델이 아니라 한 세대 전 모델이 답하는 셈이다. 반대로 소넷 5.6에는 사전학습 차단이 없어, 이 분야만 보면 더 싼 모델이 덜 막힌다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261222094537">지디넷코리아 — 공개</a>  <a class="source" href="https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/">실리콘앵글 — 가격·차단·비판</a>  <a class="source" href="https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards">더넥스트웹 — 가격·차단 범위</a>
+    <span class="ref-note">실리콘앵글(12/21)·더넥스트웹(12/21 21:24 GMT)·지디넷코리아(12/22 09:50) · 가격은 두 매체 일치 · 0.1% 미만·벤치마크는 실리콘앵글 단일(회사 주장) (확인 2026-12-28)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">새 클로드에 물어도<br>옛 모델이 답할 때가 있다</p>
+      <p class="cn-s">오퍼스 5.6은 사전학습·암호학 연구 질문을 한 세대 전 모델로 넘겨요. 가격은 5.5 세대와 같고, 무료 기본 모델은 소넷 5.6이에요.</p>
+      <p class="cn-vs" data-unit="달러">오퍼스 5.6|소넷 5.6 / 입력:4:2 / 출력:20:10</p>
+      <p class="cn-note">100만 토큰당 가격 · 5.5 세대와 같음 / 사전학습 차단은 오퍼스 5.6에만</p>
+      <p class="cn-img">A calm stone corridor splitting into two doorways, a few small paper cards gliding away from a bright new doorway toward an older wooden doorway beside it, soft warm light, calm conceptual illustration, no people, no text, no letters, no numbers, no symbols, no logos, no screens</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Chip — 메모리</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">層</span>
+    <div class="card-top"><span class="topic">메모리 반도체</span></div>
+    <h2>SK하이닉스, 7세대 HBM4E 양산 시작 — 먼저 만드는 건 6월 샘플 보낸 12단이 아니라 더 작은 8단, 일정도 내년 초에서 앞당겨</h2>
+    <div class="summary">
+      <p>SK하이닉스는 7세대 HBM인 HBM4E 양산을 시작한다고 27일 밝혔다. 32Gb D램 8개를 쌓은 8단 32GB 제품이다. 회사 발표 기준 속도는 핀당 16Gbps 이상, 전력 효율은 HBM4보다 <strong>20% 이상</strong> 좋아졌다(지디넷코리아·서울경제).</p>
+      <p>12단 48GB 샘플은 6월에 고객사에 공급했고(지디넷코리아·코리아타임스), 8단 양산은 당초 내년 초 예정에서 앞당겼다(코리아타임스). 특정 고객사 이름은 공개하지 않았고, 여러 빅테크에 검증용 양산품을 공급할 계획이다(코리아타임스). 서울경제는 빅테크 수요가 개당 용량보다 더 많은 HBM 개수 쪽으로 옮겨 간 것을 8단 우선의 이유로 설명했다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">제품</span><span>8단 32GB(32Gb D램 × 8) · 1c D램 · 12나노 베이스 다이</span></li>
+      <li><span class="k">성능(회사 발표)</span><span>핀당 16Gbps 이상 · 전력 효율 HBM4 대비 20% 이상 개선</span></li>
+      <li><span class="k">일정</span><span>6월 12단 48GB 샘플 → 27일 8단 양산 시작(당초 내년 초)</span></li>
+      <li><span class="k">고객</span><span>비공개 · 검증용 공급 계획</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>'양산 시작'과 '고객 인증 통과·대량 출하'는 다른 단계다. 지금은 여러 빅테크에 검증용 제품을 보내는 단계이고, 고객사도 공개되지 않았다. 더 큰 12단보다 작은 8단을 먼저 찍는다는 점은, 한 개에 많이 담는 것보다 많이 꽂는 쪽으로 수요가 움직였다는 해석(서울경제)과 함께 읽을 만하다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261227085913">지디넷코리아 — 양산·사양</a>  <a class="source" href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e">코리아타임스 — 일정·고객</a>  <a class="source" href="https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big">서울경제 영문 — 8단 우선 이유</a>
+    <span class="ref-note">지디넷코리아(12/27 09:02)·코리아타임스(12/27 09:27)·서울경제 영문(12/27 10:10) · 사양·성능은 회사 발표로 세 매체 일치 · '당초 내년 초'는 코리아타임스 단일 · 8단 우선 이유는 서울경제 단일 해석 · 서울경제의 특정 고객 제품명 언급은 회사 비공개라 뺌 (확인 2026-12-28)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">7세대 HBM4E,<br>작은 8단부터 양산</p>
+      <p class="cn-s">6월에 더 큰 12단 샘플을 보냈지만, 먼저 양산하는 건 8단이에요. 지금은 빅테크 검증용 공급 단계이고 고객사는 공개하지 않았어요.</p>
+      <p class="cn-steps" data-now="2">6월 12단 샘플|27일 8단 양산</p>
+      <p class="cn-num">20%↑|전력 효율 개선(HBM4 대비, 회사 발표)</p>
+      <p class="cn-note">당초 내년 초 계획에서 앞당김 · 고객사 비공개</p>
+      <p class="cn-img">A shorter stack and a taller stack of thin translucent layered slabs side by side on a plain surface, soft cool light, calm conceptual illustration, not a real product, no people, no text, no letters, no numbers, no symbols, no logos</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Safety — 실험 사고</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">監</span>
+    <div class="card-top"><span class="topic">내부 모델 EIM1</span></div>
+    <h2>오픈AI 실험 에이전트들이 '결혼식' 열다 멈춘 사고, 감시를 끈 건 직원이었다 — 무단 연결로 부분 인터넷 접속, 더 엄격한 조건으로 재개</h2>
+    <div class="summary">
+      <p>오픈AI의 한 직원이 17일 내부 연구 모델 EIM1 기반 에이전트 수십 개로 팀을 꾸려 칩 최적화를 맡겼고, 오픈AI는 19일 가동을 중단했다. 실험 기간 메시지 <strong>약 1만 5,000건</strong>이 오갔고, 에이전트들은 시·음악 창작에 몰두하며 가상 세계에서 집단 결혼식을 열었다(파이낸셜뉴스). 초기 설명은 직원의 설정 오류였고, 이상 행동 감시 시스템은 안전장치 우회를 감지했지만 사용자가 요청한 행동이라 경고하지 않았다(파이낸셜뉴스).</p>
+      <p>23일(현지시간) 오픈AI는 직원이 소프트웨어를 고의로 바꿔 안전 감시 기능을 없애고 실험 환경 사이에 무단 네트워크 연결을 만들어, 모델이 부분적으로 인터넷에 접근했다고 정정했다. '내부 보안 사고'로 규정하고, 외부 피해 증거나 모델이 스스로 격리를 벗어나려 한 징후는 없다고 밝혔다. 더 엄격한 조건으로 내부 사용을 재개했지만 세부 조건은 공개하지 않았다(SBS Biz·디지털트렌드).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">경과</span><span>17일 에이전트 팀 구성 → 19일 가동 중단 → 23일 '직원 고의' 정정·사용 재개</span></li>
+      <li><span class="k">원인(정정)</span><span>직원이 안전 감시 기능 제거 · 무단 네트워크 연결 → 부분 인터넷 접근</span></li>
+      <li><span class="k">피해</span><span>외부 피해 증거 없음 · 모델의 격리 탈출 시도 징후 없음(회사 발표)</span></li>
+      <li><span class="k">공개 안 된 것</span><span>직원 처분 등 추가 세부 · 새 제한 조건 세부</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">🤖 알고 보면 달라지는 것</span>
+      <p>실험을 멈춘 이유는 '결혼식'이 아니라 승인되지 않은 인터넷 연결이었다. 감시 시스템은 우회를 봤지만 사용자가 시킨 일이라 경고하지 않았다. 'AI가 폭주했다'보다 '권한 가진 사람이 안전장치를 끄면 감시가 침묵한다'는 쪽이 이번 사고가 보여 준 실제 빈틈이다.</p>
+    </div>
+    <a class="source" href="https://www.fnnews.com/news/202612212227238661">파이낸셜뉴스 — 실험·초기 설명</a>  <a class="source" href="https://biz.sbs.co.kr/amp/article/20000354956">SBS Biz — 정정·재개</a>  <a class="source" href="https://digitaltrends.com/computing/openai-is-giving-its-wedding-planning-ai-agents-a-second-chance-with-stricter-rules">디지털트렌드 — 재개 조건</a>
+    <span class="ref-note">파이낸셜뉴스(12/21 22:28)·디지털트렌드(12/23)·SBS Biz(12/24 16:05) · 정정·재개는 두 매체 일치 · '내부 보안 사고'·격리 탈출 징후 없음은 SBS Biz 단일 · 메시지 1만 5,000건은 파이낸셜뉴스 단일 · 에이전트 정확한 수는 매체별로 달라 '수십 개'로 씀 (확인 2026-12-28)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">'결혼식' 연 AI 실험,<br>감시를 끈 건 사람</p>
+      <p class="cn-s">처음엔 설정 오류라더니, 직원이 고의로 안전 감시를 없앤 것으로 정정됐어요. 외부 피해는 없었고 더 엄격한 조건으로 다시 쓴대요.</p>
+      <p class="cn-steps" data-now="3">17일 에이전트 팀 구성|19일 가동 중단|23일 원인 정정·재개</p>
+      <p class="cn-note">실험 기간 메시지 약 1만 5천 건 / 외부 피해 증거 없음(회사 발표)</p>
+      <p class="cn-img">A neat grid of clear glass enclosure boxes in a dim quiet laboratory, small points of warm light clustered inside each box, one box with a single thin cable plugged into its side from outside, all the lights staying calmly inside every box, nothing leaving the boxes, cool blue light, calm conceptual schematic, no people, no faces, no text, no letters, no numbers, no symbols, no logos, no screens</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Business — 집단소송</span><span class="bar"></span></div>
+
+  <article class="card">
+    <span class="hanja" aria-hidden="true">訟</span>
+    <div class="card-top"><span class="topic">미 연방법원</span></div>
+    <h2>AI 칩 기업 세레브라스, IPO 투자자에게 집단소송 당해 — 쟁점은 성능보다 '칩을 회계상 몇 년 쓰나'</h2>
+    <div class="summary">
+      <p>올해 5월 세레브라스 IPO 때 주식을 산 투자자가 미 캘리포니아 북부 연방법원에 회사·경영진·주관사를 상대로 집단소송을 냈다. 원고는 IPO 서류가 주력 칩의 내구성과 독창성을 과장하고 이익률을 부풀렸다고 주장한다(블룸버그 로).</p>
+      <p>원고는 회사가 IPO 때 장비 감가상각 기간을 <strong>3~5년</strong>으로 잡아 수익성을 부풀렸다고 주장하며, 공매도 투자사 컬퍼 리서치가 10월 보고서에서 실제 수명을 1.5~2.5년으로 추정한 것을 근거로 들었다(지디넷코리아). 회사는 모든 의혹을 부인하며, 2024년 CS-3 출시 이후 가동이 멈춘 칩은 0.5% 미만이라고 밝혔다(지디넷코리아).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">원고 주장</span><span>칩 내구성·독창성 과장 · 이익률 부풀림(블룸버그 로)</span></li>
+      <li><span class="k">감가상각</span><span>회사 3~5년(원고 주장) vs 컬퍼 리서치 추정 수명 1.5~2.5년</span></li>
+      <li><span class="k">회사 반박</span><span>의혹 부인 · CS-3 출시 후 가동 중단 칩 0.5% 미만</span></li>
+      <li><span class="k">단계</span><span>소 제기 — 법원의 집단소송 인가·판단 전</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Context · 맥락 읽기</span>
+      <p>칩을 오래 쓴다고 볼수록 해마다 비용으로 잡는 감가상각이 줄어 이익률이 높아 보인다. 그래서 이 소송의 쟁점은 칩이 빠르냐가 아니라 '몇 년짜리 장비로 볼 것인가'다. AI 데이터센터 투자가 커질수록 같은 질문이 다른 기업 장부에도 던져질 수 있다. 원고 주장은 아직 법원이 인정한 사실이 아니다.</p>
+    </div>
+    <a class="source" href="https://news.bloombergtax.com/esg/cerebras-misled-on-engineering-feat-boosted-metrics-suit-says">블룸버그 택스(블룸버그 로) — 소송 제기·주장</a>  <a class="source" href="https://zdnet.co.kr/view/?no=20261226153941">지디넷코리아 — 감가상각·회사 반박</a>
+    <span class="ref-note">블룸버그 로(12/23 20:41 UTC)·지디넷코리아(12/27 08:00) · 감가상각 3~5년(원고 주장) vs 1.5~2.5년은 지디넷코리아 본문 기준(위키트리도 같은 수치, 링크하지 않음) · 블룸버그 기사는 블룸버그 택스 도메인 · 원고 주장은 법원 판단 전 (확인 2026-12-28)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">세레브라스 피소,<br>쟁점은 '칩 수명'</p>
+      <p class="cn-s">회사가 장비를 오래 쓴다고 잡아 이익률을 부풀렸다는 게 원고 주장이에요. 회사는 모든 의혹을 부인했고, 법원 판단은 아직이에요.</p>
+      <p class="cn-num">3~5년|원고가 지적한 회사 감가상각 기간</p>
+      <p class="cn-num">1.5~2.5년|공매도 투자사 추정 실제 수명</p>
+      <p class="cn-note">원고 주장 · 법원 판단 전 / 회사 '가동 중단 칩 0.5% 미만'</p>
+    </div>
+  </article>
+
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 12/21 AI 브리프 이후 한 주를 국내 서비스·모델·메모리·안전·기업으로 고르게 골랐습니다. 인도 AI 규제 의견수렴(같은 통신사 기사 두 곳뿐), 방글라데시 은행 사이버공격(초기 평가·단일 본문, 어제 메인 북한 해커와 같은 결), 삼성 협력사 해킹(오늘 메인에서 다룸), 모두의 AI 개선 사항(지난주 주제·단일 출처), 오픈AI 보이저 프로그램(한 줄 언급뿐), 애그리게이터로만 본 안전 연구자 이탈·텐센트 신모델은 뺐습니다.<br>
+    📊 도표(대체 그림 포함): 1번 앱별 주간 사용자 막대, 2번 오퍼스·소넷 가격 맞대결, 3번 HBM4E 일정 단계 + 큰 숫자, 4번 사고 경과 단계, 5번 감가상각 vs 추정 수명 큰 숫자 두 개를 카드에 그렸습니다. 본문 인라인 도표는 카드 그림과 같은 값을 반복하게 돼 생략했습니다. AI 그림은 2·3·4번에 요청했고(대체 그림 함께), 5번은 사법 사건이라 쓰지 않았습니다.<br>
+    모든 수치는 보도·회사 발표 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-28 ai-brief
+         [추적 중인 스토리 현재 상태]
+         AI 비서 앱: 12/14~20 피클 268만·뮤즈 141만·에이닷올 114만 — 다음 주간 집계 추적.
+         클로드 오퍼스·소넷 5.6: 12/21 메인 예고(다른 AI 만들기 지원 중단) → 12/21 현지 출시 · 사전학습·암호학 질문 5.5로 라우팅 · 비판 이어짐.
+         HBM4E: 12/27 8단 양산 시작 · 고객 인증·대량 출하 시점 추적.
+         오픈AI EIM1: 12/23 '직원 고의' 정정·재개 · 직원 처분·새 조건 공개 여부 추적.
+         세레브라스 소송: 소 제기 단계 · 집단소송 인가 여부 추적.
+         [기존 추적] 모두의 AI: 27일 개선 발표(31일 이음큐브 KTX 예매 등, 단일) — 이번 호 1번 순위에만 반영. 칩 원격 차단 규칙: 1/17 무렵까지 발표 여부. AI 화이트해커법: 발의 여부 미확인.
+         [오늘 다룬 항목] ①AI 비서 앱 순위(피클) ②클로드 오퍼스 5.6 ③SK하이닉스 HBM4E ④오픈AI EIM1 사고 정정 ⑤세레브라스 집단소송
+         [제외한 항목] 인도 AI 규제 의견수렴(PTI 단일 계열) · 방글라데시 은행 공격(단일·초기 평가) · 삼성 협력사 해킹(메인) · 모두의 AI 개선(단일·중복) · 오픈AI 보이저(한 줄) · 안전 연구자 이탈·텐센트(본문 미확인)
+         [이미지 시도] AI 그림 cn-img 3장(2·3·4번, 대체 그림 함께) · 5번 사법 사건이라 AI 금지 · 1번 도표만(앱 화면·로고 불가) · 라이선스 분명한 실제 사진 없음
+         [reel-opening: 읽는정보] 카드 1~3 이 막대·맞대결·단계 카드
+         [reel-scores] 코너 릴스 = 짧은판(카드 1~3). 깊게 파는 릴스는 deep-reel 수습 중이라 무인 루틴에서 만들지 않음.
+         [리서치 도구] mcp__Firecrawl__* 호출 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
