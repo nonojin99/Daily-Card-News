@@ -13,6 +13,7 @@ on:
     workflows:
       - Build manifest
       - Instagram insights
+      - Instagram token refresh
       - Office art
       - Publish scheduled reels
       - Publish to Instagram
