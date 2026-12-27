@@ -1,0 +1,2 @@
+// 치지직(2.5kHz 위) 에너지 비율, 구간 음량
+const fs=require('fs');for(const f of process.argv.slice(2)){const b=fs.readFileSync(f+'.wav'),n=(b.length-44)/2,R=32000,x=new Float32Array(n);for(let i=0;i<n;i++)x[i]=b.readInt16LE(44+i*2)/32768;const w=Math.exp(-2*Math.PI*2500/R);const out=[];for(let s=0;s+2*R<=n;s+=2*R){let l1=0,l2=0,l3=0,a=0,h=0;for(let i=s;i<s+2*R;i++){l1+=(1-w)*(x[i]-l1);l2+=(1-w)*(l1-l2);const hp=x[i]-l2;a+=x[i]**2;h+=hp*hp}out.push((10*Math.log10(a/2/R)).toFixed(0)+'dB/'+(h/a*100).toFixed(0)+'%')}console.log(f,out.join(' '))}
