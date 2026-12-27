@@ -1,13 +1,14 @@
 {
  "requests": [
   {
-   "kind": "carousel",
-   "media": "cards/2026-12/2026-12-27_science-brief",
-   "caption": "captions/2026-12-27_science.txt",
+   "kind": "reel",
+   "media": "reels/2026-12/2026-12-27_science.mp4",
+   "caption": "captions/2026-12-27_science_reel.txt",
    "dry_run": "false",
    "is_ai": "true",
+   "ab": "short",
    "review": "required"
   }
  ],
- "note": "12/27 일 우주·과학 캐러셀 재게시 — 08:32Z 게시분(그림 없음)은 사용자가 삭제. Gemini 크레딧 회복 뒤 AI 개념도 5장 넣어 재굽기(Build manifest dispatch). 시각 검수 FAIL 1(카드 4 위성 하나 고리 모양), 사용자가 카드를 보고 그대로 게시 결정(승인 by user). 캡션에 AI 개념도 표기. 08:32Z 에 올라간 지난 5건(12/20 과학 릴스, 12/22 머니·헬스, 12/23 문화·OTT)은 게시 완료라 지움. 저녁 릴스는 다시 만들어져 미승인 — 올리지 않음."
+ "note": "12/27 일 우주·과학 짧은판 릴스 재게시 — AI 개념도 넣어 다시 만든 판(8.6초). check_reel FAIL 0 · reel-reviewer PASS, 승인 _short.review.json(by agent). 사용자 요청('현재버전 릴스 검수해서 등록'). 캡션 AI 개념도 표기로 고침. 21:07 시간대는 미승인으로 건너뛰어 여기서 올림. 우주·과학 캐러셀은 12:04Z 게시 완료라 지움."
 }
