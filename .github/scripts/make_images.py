@@ -12,6 +12,10 @@
 """
 import base64, datetime, io, json, os, re, sys, urllib.request, urllib.error
 
+
+class Billing(RuntimeError):
+    """선불 크레딧 소진·결제 문제(HTTP 402) — 남은 카드도 같은 답이 오므로 이번 실행은 멈춘다."""
+
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MODEL = os.environ.get("IMAGE_MODEL", "gemini-3.1-flash-lite-image").strip()
 MAX_N = int(os.environ.get("IMAGE_MAX", "8"))
@@ -45,6 +49,8 @@ def call(prompt):
                 data = json.load(r)
         except urllib.error.HTTPError as e:
             last = f"{e.code} {e.read()[:300]!r}"
+            if e.code == 402:
+                raise Billing(last)
             continue
         except Exception as e:  # noqa: BLE001
             last = str(e)
@@ -81,7 +87,7 @@ def main():
         return
     today = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
     cutoff = (today - datetime.timedelta(days=DAYS)).strftime("%Y-%m-%d")
-    made, n = [], 0
+    made, n, billing = [], 0, False
     # drafts/ — 시안: 같은 형식의 HTML 을 drafts/ 에 두면 그림만 만든다(앱·manifest 에는 안 보인다, README '카드 그림 우선순위')
     names = [(".", n) for n in sorted(os.listdir("."))] + [("drafts", n) for n in (sorted(os.listdir("drafts")) if os.path.isdir("drafts") else [])]
     for folder, name in names:
@@ -112,6 +118,10 @@ def main():
             rel = f"img/gen/{m[1]}-{m[2]}/{'' if folder == '.' else 'drafts-'}{name[:-5]}/{idx:02d}.jpg"
             try:
                 save(call(scene + ". " + STYLE.format(accent=accent)), rel)
+            except Billing as e:
+                print(f"::error::Gemini 크레딧 소진(402) — AI 그림을 만들지 못함: {e}")
+                billing = True
+                break
             except Exception as e:  # noqa: BLE001
                 print(f"::warning::image failed for {name} #{idx}: {e}")
                 continue
@@ -125,6 +135,17 @@ def main():
         if changed:
             open(fpath, "w", encoding="utf-8").write(html)
             made.append(fpath)
+        if billing:
+            break
+    if billing:
+        # 단계는 continue-on-error 라 실행이 성공으로 끝난다 → 하루 한 번 카카오로 알린다(매시 Kakao alert 가 outbox 를 읽음).
+        note = f"alerts/outbox/{today:%Y-%m-%d}_0000_images.txt"
+        if not os.path.exists(note):
+            os.makedirs(os.path.dirname(note), exist_ok=True)
+            open(note, "w", encoding="utf-8").write(
+                "⚠ [카드 AI 그림] Gemini 선불 크레딧이 바닥나 오늘 카드 그림을 못 만들었어요(402). "
+                "AI Studio 결제에서 크레딧을 채우면 다음 빌드부터 다시 만듭니다.\n")
+            made.append(note)
     if OUT and made:
         with open(OUT, "w", encoding="utf-8") as fp:
             fp.write("\n".join(made) + "\n")

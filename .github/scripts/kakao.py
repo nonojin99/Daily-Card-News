@@ -3,18 +3,27 @@
 환경 변수: KAKAO_REST_KEY · KAKAO_CLIENT_SECRET · KAKAO_REFRESH_TOKEN
            KAKAO_SECRETS_PAT(선택 — 있으면 새 refresh token 을 Secret 에 자동 저장) · GITHUB_REPOSITORY
 """
-import json, os, subprocess, urllib.error, urllib.parse, urllib.request
+import json, os, subprocess, time, urllib.error, urllib.parse, urllib.request
 
 APP = "https://nonojin99.github.io/Daily-Card-News/app/"
 
 
-def _post(url, data, headers=None):
-    req = urllib.request.Request(url, urllib.parse.urlencode(data).encode(), headers or {})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        return json.loads(e.read() or b"{}")
+def _post(url, data, headers=None, tries=3):
+    """연결 시간 초과·끊김(URLError)은 5초·15초 쉬고 다시 시도한다(12/18·12/24·12/26 kauth 시간 초과로 알림 실행 실패).
+    HTTP 오류 응답은 다시 보내지 않고 그 본문을 돌려준다."""
+    body = urllib.parse.urlencode(data).encode()
+    for i in range(tries):
+        req = urllib.request.Request(url, body, headers or {})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            return json.loads(e.read() or b"{}")
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if i == tries - 1:
+                raise
+            print(f"카카오 연결 실패({e}) — {5 * 3 ** i}초 뒤 다시 시도")
+            time.sleep(5 * 3 ** i)
 
 
 def access_token():
