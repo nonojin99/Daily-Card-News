@@ -90,7 +90,8 @@ def main():
     made, n, billing = [], 0, False
     # drafts/ — 시안: 같은 형식의 HTML 을 drafts/ 에 두면 그림만 만든다(앱·manifest 에는 안 보인다, README '카드 그림 우선순위')
     names = [(".", n) for n in sorted(os.listdir("."))] + [("drafts", n) for n in (sorted(os.listdir("drafts")) if os.path.isdir("drafts") else [])]
-    for folder, name in names:
+    # 최신 브리프부터 채운다 — 한 번에 IMAGE_MAX 장이라, 밀린 그림이 많으면 오래된 순으로는 그날 새 브리프가 빈손이 된다.
+    for folder, name in sorted(names, key=lambda x: x[1], reverse=True):
         m = P.match(name)
         if not m or (FORCE and name != FORCE) or (not FORCE and f"{m[1]}-{m[2]}-{m[3]}" < cutoff):
             continue
