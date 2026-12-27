@@ -1,14 +1,14 @@
 <meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script>
 const T={r:'#f4f6fa',d:'#1c2a52',n:'#1c2a52'},O={r:'#8a2140',d:'#d8e4f0'},t0=2,RUN=11,TS=t0+RUN,q=(a)=>a.map(([t,x,y])=>[t+t0,x,y]);
-const WY=[[0,34.5],[1.3,35.4],[4.55,42.2],[5.0,39.2],[8.55,33],[9.0,36],[9.75,35.4],[11,30.3]];const sy=t=>{let j=0;while(j<WY.length-2&&t>WY[j+1][0])j++;return lerp(WY[j][1],WY[j+1][1],cl((t-WY[j][0])/(WY[j+1][0]-WY[j][0])))},sx=t=>21.6+71.4*cl(t,0,11)/11;
-const path=[];for(let i=0;i<=110;i++){const t=i/10,y=(sy(t-.12)+sy(t)+sy(t+.12))/3;path.push([t+t0,sx(t),i==110?30.3:y])}
+const WY=[[0,34.5],[1.3,35.4],[4.55,42.2],[5.0,39.2],[8.55,33],[9.0,36],[9.75,35.4],[11,31.5]];const sy=t=>{let j=0;while(j<WY.length-2&&t>WY[j+1][0])j++;return lerp(WY[j][1],WY[j+1][1],cl((t-WY[j][0])/(WY[j+1][0]-WY[j][0])))},sx=t=>21.6+71.4*cl(t,0,11)/11;
+const path=[];for(let i=0;i<=110;i++){const t=i/10,y=(sy(t-.12)+sy(t)+sy(t+.12))/3;path.push([t+t0,sx(t),i==110?31.5:y])}
 const e=path.at(-1),P=(n,ko,kf,o={})=>({n,ko,c:O,kf:q(kf),opp:1,face:-1,...o});
 const son=({n:7,ko:'손흥민',c:T,kf:path,lean:[[t0+1.2,.4,-6],[t0+4.4,.55,10],[t0+8.45,.55,-10],[t0+9.7,.5,8]],star:1,h:'#14100e'}),ver=({n:5,ko:'페르통언',c:T,kf:[[0,18,41]],out:t0+2,h:'#6b4526'});
 // 다가와 부딪칠 듯하다가 제쳐지고, 느린 속도로 쫓다가 뒤처진다
 function ch(n,ko,st,bt,side,v){const kf=[[Math.min(st[0],bt-2.6),st[1],st[2]]];if(kf[0][0]<bt-2)kf.push([bt-2,st[1],st[2]]);const bx=sx(bt)+1,by=sy(bt)+side*3.5;kf.push([bt,bx,by]);let x=bx,y=by;kf.push([bt+.45,x-=.6,y+=side*.5]);for(let t=bt+.7;t<14;t+=.25){const f=cl((t-bt)/1.2)*cl(1-(t-bt-1.8)/1.4);x=Math.min(x+v*.6*f*.25,sx(t)-1.5);y+=cl(sy(t)+side*1.6-y,-.25,.25)*f;kf.push([t,x,y])}return P(n,ko,kf,{lab:[t0+bt-1,t0+bt-.02],ovT:t0+bt,beat:t0+bt,lean:[[t0+bt-.1,.6,side*8]]})}
 const SC={ghost:'#cfe0ff',hits:[{t:t0+1.45},{t:t0+4.7},{t:t0+8.75},{t:t0+9.85},{t:TS}],run:[t0,TS],rate:1.35,zoom:t=>1+.6*ss((t-t0+.6)/.8)*(1-ss((t-TS-1)/.5)),fy:.7,TG:TS+.8,TT:TS+3,runLen:71.4,look:9,quiet:[t0+.2,TS+.8],keep:2.2,side:12,crowd:['#f4f6fa','#e8c49a','#1c2a52','#f2efe4','#5d6a8c'],hud:'#1c2a52',hudD:'#0d1530',title:'토트넘 5:0 번리  2019.12.7',foot:['예시 · 상대는 경기 글 보고 배치','실제 위치와 다를 수 있음'],
 players:[son,ver,ch(12,'브레이디',[-1,30,24],1.3,-1,5.2),ch(5,'타코스키',[-1,31,45],1.8,1,4.7),ch(11,'맥닐',[1.5,66,50],4.7,1,5),ch(23,'피터스',[5.5,90,24],8.75,-1,4.6),ch(2,'로턴',[6,93,47],9.7,1,4.4),ch(6,'미',[6.5,93,24],10.15,-1,4.2),P(1,'포프',[[0,103,34],[9,102,33],[11,99,31.5],[12,98.5,31.4]],{c:{r:'#5fae4b',d:'#2b2b2b'},lab:[t0+11,t0+11.7],ovT:t0+11})],
-segs:[{t0,t1:TS,a:[path[0][1],path[0][2]],b:[e[1],e[2]],k:'carry',path},{t0:TS,t1:TS+.8,a:[e[1],e[2]],b:[105,47.9*.68],k:'shot',lift:1.6,gz:.6}],act:()=>son,
+segs:[{t0,t1:TS,a:[path[0][1],path[0][2]],b:[e[1],e[2]],k:'carry',path},{t0:TS,t1:TS+.8,a:[e[1],e[2]],b:[105,33],k:'shot',lift:1.6,gz:.6}],act:()=>son,
 head:t=>{const r=t-t0;return t<t0?{a:'수비를 혼자 뚫은 71m',b:'손흥민의 11초'}:t<TS?{big:Math.floor(71.4*r/11)+'m',small:''}:t<TS+.8?{a:'포프를 넘겨...',z:22}:t<TS+3?{big:'GOAL!!',col:Math.floor(t*8)%2?'#ffe36b':'#fff'}:{a:'71.4m, 11초',z:22,b:'2020 푸스카스상'}}};
 son.ovT=TS;const DUR=TS+6;
 document.fonts.load('700 11px G','가').then(()=>window.READY=1);</script>

@@ -1,5 +1,5 @@
 
-// 기록(이벤트 줄) → 장면. ev: [실제초, 'L'|'O', 종류, 등번호, x,y, x2,y2] (ESPN 좌표 0~100, 각 팀 공격 방향 기준)
+// 기록(이벤트 줄) → 장면. ev: [실제초, 'L'|'O', 종류, 등번호, x,y, x2,y2] (좌표 0~100, 각 팀 공격 방향 기준)
 function buildGoal(o){const M_=(tm,x,y)=>tm=='O'?[(100-x)*1.05,(100-y)*.68]:[x*1.05,y*.68];
  const E=o.ev.map(e=>({r:e[0],tm:e[1],k:e[2],n:e[3],a:M_(e[1],e[4],e[5]),b:e[6]==null?null:M_(e[1],e[6],e[7])})),N=E.length,T=[o.lead??.75],segs=[],hits=[],fx=[],KF={},ex=[];
  for(let i=0;i<N-1;i++)T.push(T[i]+Math.max(.32,Math.min(o.cap??1.15,(E[i+1].r-E[i].r)*(o.rate??.5)))*(E[i].slow||1));
