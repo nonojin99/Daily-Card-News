@@ -14,7 +14,7 @@ const at=(k,t)=>{if(t<=k[0][0])return[k[0][1],k[0][2]];for(let i=0;i<k.length-1;
 function ball(t){let last=null;for(const s of SC.segs){if(t<s.t0)break;last=s}if(!last)return{x:SC.segs[0].a[0],y:SC.segs[0].a[1],z:0};
  const s=last,u=cl((t-s.t0)/(s.t1-s.t0)),v=s.k=='pass'?1-(1-u)**1.35:u;if(s.path){const p=at(s.path,t);return{x:p[0],y:p[1],z:0,s,v}}
  return{x:lerp(s.a[0],s.b[0],v),y:lerp(s.a[1],s.b[1],v),z:s.k=='shot'?(s.lift?s.lift*4*u*(1-u):0)+(s.gz||.5)*u:(s.hi||0)*4*v*(1-v),s,v}}
-let WT=null;function warp(t){if(!SC.hits)return t;if(!WT){WT=[0];let q=0;for(let i=0;i<120*40;i++){const h=SC.hits.some(H=>q>H.t-.1&&q<H.t+.16),run=SC.run&&q>SC.run[0]&&q<SC.run[1];q+=(h?.3:run?SC.rate||1:1)/120;WT.push(q)}}return WT[Math.min(WT.length-1,Math.round(t*120))]}
+let WT=null;function warp(t){if(!SC.hits)return t;if(!WT){WT=[0];let q=0;for(let i=0;i<120*40;i++){const h=SC.hits.some(H=>q>H.t-.1&&q<H.t+(H.w||.16)),run=SC.run&&q>SC.run[0]&&q<SC.run[1];q+=(h?.3:run?SC.rate||1:1)/120;WT.push(q)}}return WT[Math.min(WT.length-1,Math.round(t*120))]}
 const inRun=t=>SC.run?cl((t-SC.run[0])/.35)*cl((SC.run[1]-t)/.2):0;
 function sprite(x,y,p,f,lean,jump,sil){const k=2,K=p.c,C={h:p.h||'#1d1512',s:p.s||'#e8b88f',r:K.r,d:K.d,k:'#161616'},fl=p.face<0,sh=j=>S2(lean*(13-j)/13);
  if(sil){SPR[f].forEach((r,j)=>[...r].forEach((v,i)=>v!='.'&&R(x-7+i*k+sh(j),y-25+j*k,k,k,sil)));return}
@@ -27,8 +27,8 @@ function draw(tt){const t=warp(tt);world(t);
  g.clearRect(0,0,w,h);const iv=inRun(t);if(iv>0&&!ov_(t)){for(let i=0;i<26;i++){const e=(i*37)%100/100,X0=(i%2?e*.24:1-e*.24)*w,len=S2(16+(i*53)%40),sp=(620+(i*71)%300),y=88+(((tt*sp+i*97)%(250+len))-len);g.globalAlpha=iv*(.3+.45*((i*29)%10)/10);R(S2(X0),S2(y),2,len,'#fff')}g.globalAlpha=1}
  hud(t);G.drawImage(l,0,0,1080,1920)}
 const ov_=t=>t>SC.TT;let CAM;
-function world(t){const TG=SC.TG,ov=t>SC.TT,Z=ov?2.15:5,b=ball(t);let bx=0,by=0,q=0;for(let d=-1;d<=1;d+=.1){const p=ball(cl(t+d,0,TG)),k=1.2-Math.abs(d);bx+=p.x*k;by+=p.y*k;q+=k}bx/=q;by/=q;
- const cx=ov?34:cl(by,20.5,47.5),cy=ov?48:Math.min(bx+(SC.look??3),82),ox=S2(w/2+cx*Z),oy=S2((ov?232:228)+cy*Z),X=y=>ox-S2(y*Z),Y=x=>oy-S2(x*Z);CAM={X,Y};
+function world(t){const TG=SC.TG,ov=t>SC.TT,Z=ov?2.15:SC.Z?SC.Z(t):5,b=ball(t);let bx=0,by=0,q=0;for(let d=-1;d<=1;d+=.1){const p=ball(cl(t+d,0,TG)),k=1.2-Math.abs(d);bx+=p.x*k;by+=p.y*k;q+=k}bx/=q;by/=q;
+ const cx=ov?34:cl(by,108/Z-1.1,69.1-108/Z),cy=ov?48:Math.min(bx+(SC.look??3),105.6-118/Z),ox=S2(w/2+cx*Z),oy=S2((ov?232:228)+cy*Z),X=y=>ox-S2(y*Z),Y=x=>oy-S2(x*Z);CAM={X,Y};
  R(0,0,w,h,'#1f5f2f');for(let i=-3;i<24;i++)R(0,Y((i+1)*5.25),w,Math.ceil(5.25*Z)+3,i%2?'#3a9a46':'#43a84f');
  const top=Y(112);if(top>0){R(0,0,w,top,'#2a2438');for(let y=top-4;y>-4;y-=5)for(let x=0;x<w;x+=5){const r=(x*73+Math.round(top-y)*151)%17,j=t>TG&&(Math.floor(t*7+r)%2)?-1:0;R(x+1,y+j,3,3,SC.crowd[r%5])}R(0,top,w,3,'#f2efe4')}
  const wL='#eaf6e6',B=(a,b,c,d)=>{ln(X(b),Y(a),X(b),Y(c),wL);ln(X(d),Y(a),X(d),Y(c),wL);ln(X(b),Y(a),X(d),Y(a),wL);ln(X(b),Y(c),X(d),Y(c),wL)};B(0,0,105,68);ln(X(0),Y(52.5),X(68),Y(52.5),wL);B(0,13.84,16.5,54.16);B(0,24.84,5.5,43.16);B(105,13.84,88.5,54.16);B(105,24.84,99.5,43.16);
@@ -38,10 +38,10 @@ function world(t){const TG=SC.TG,ov=t>SC.TT,Z=ov?2.15:5,b=ball(t);let bx=0,by=0,
   const col=s.k=='shot'?['#5a1010','#ff5a4a']:s.opp?['#2a5a35','#c9d3cd']:['#1d5a2b','#ffe36b'];
   if(s.k=='carry'){const p0=s.path?s.t0:0,L=[];const pos=k=>s.path?at(s.path,lerp(s.t0,s.t1,k)):[lerp(s.a[0],s.b[0],k),lerp(s.a[1],s.b[1],k)];const m=ov?.8:1.1,len=(s.path?SC.runLen:Math.hypot(s.b[0]-s.a[0],s.b[1]-s.a[1])),n=Math.max(1,Math.round(len/m));for(let j=0;j<=n*v;j++){const p=pos(j/n);if(!ov)R(X(p[1])-2,Y(p[0])-2,6,6,col[0]);R(X(p[1]),Y(p[0]),2,2,col[1]);if(!ov&&s.path)R(X(p[1])-1,Y(p[0])-1,4,4,col[1])}}
   else{const hh=ov?0:s.k=='shot'?0:s.hi||0,n=14,ex=k=>{const f=k*v;if(s.k=='shot'&&!ov){const z=(s.lift||0)*4*f*(1-f)+(s.gz||.5)*f;return[X(lerp(s.a[1],s.b[1],f)),Y(lerp(s.a[0],s.b[0],f))-z*6]}return[X(lerp(s.a[1],s.b[1],f)),Y(lerp(s.a[0],s.b[0],f))-hh*4*f*(1-f)*3]};for(const[c,z]of ov?[[col[1],2]]:[[col[0],8],[col[1],4]])for(let j=0;j<n;j++)ln(...ex(j/n),...ex((j+1)/n),c,z)}g.globalAlpha=1}
- const act=SC.act(t),ps=SC.players.map(p=>({p,q:at(p.kf,ov?(p.ovT??99):t),o:at(p.kf,t-.08)})).sort((a,b)=>b.q[0]-a.q[0]);const lab=[];
+ const act=SC.act(t),ps=SC.players.map(p=>({p,q:at(p.kf,ov?(p.ovT??99):t),o:at(p.kf,t-.08)})).sort((a,b)=>SC.front&&t>SC.front&&a.p.star!=b.p.star?(a.p.star?1:-1):b.q[0]-a.q[0]);const lab=[];
  for(const{p,q,o}of ps){let al=ov?1:cl((t-(p.in??-9))/.3)*cl(((p.out??99)-t)/.35);if(al<=0)continue;g.globalAlpha=al;const x=X(q[1]),y=Y(q[0]),mv=Math.hypot(q[0]-o[0],q[1]-o[1])>.12,on=p===act,K=p.c;
   if(ov){R(x-6,y-6,14,12,'#0b1a12');R(x-4,y-4,10,8,K.r);if(p.n)num(p.n,x+1.5,y-3,K.n||'#fff');g.globalAlpha=1;continue}
-  const k=2,f=mv?1+Math.floor(t*9+p.n)%2:0,jump=t>TG&&p.star?Math.round(Math.abs(Math.sin((t-TG)*7))*8):0;R(x-6,y-2,14,6,'rgba(10,40,15,.4)');
+  const k=2,f=mv?1+Math.floor(t*9+p.n)%2:0,jump=t>TG&&p.star?Math.round(Math.abs(Math.sin((t-TG)*7))*8):p.hop?Math.round(12*Math.max(0,1-((t-p.hop)/.32)**2)):0;R(x-6,y-2,14,6,'rgba(10,40,15,.4)');
   if(on)for(const[a,b,c,d]of[[-6,-4,14,2],[-6,6,14,2],[-10,-2,4,2],[8,-2,4,2],[-12,0,2,4],[12,0,2,4],[-10,4,4,2],[8,4,4,2]])R(x+a,y+b,c,d,p.opp?'#e4ebe6':'#ffe36b');
   let lean=0;for(const L of p.lean||[]){const d=(t-L[0])/L[1];if(d>0&&d<1)lean+=L[2]*Math.sin(d*Math.PI)}
   const iv=p.star?inRun(t):0;if(iv>0){for(const[d,al2]of[[.36,.14],[.27,.22],[.18,.32],[.09,.45]]){const e=at(p.kf,t-d);g.globalAlpha=al2*iv;sprite(X(e[1]),Y(e[0]),p,1+Math.floor((t-d)*13)%2,lean,0,SC.ghost||'#ffd9b0')}

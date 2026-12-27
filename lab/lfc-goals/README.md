@@ -3,3 +3,4 @@
 - 준비: `mkdir lib && cd lib && npm init -y && npm i galmuri@2.40.0`(글꼴)
 - 확인: `node render.js gakpo still 4,9,12` → `st_gakpo_*.jpg` / 영상 조각: `node render.js gakpo seg 0 604`
 - `goals.py`: ESPN 비공식 API 에서 시즌 골과 패스 순서를 모은다(약관 확인 전)
+- `ger.html`: 2005 결승 제라드 골(StatsBomb 공개 데이터 match 2302764, 슛 순간 선수 위치 포함 — 게시 때 출처·로고 표시 필요) · `node snd.js ger` 는 합성 소리 `ger.wav`
