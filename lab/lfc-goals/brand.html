@@ -1,0 +1,10 @@
+<meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script>
+
+
+const SC={players:[],segs:[],TG:9e9};const L={r:'#d22433',d:'#a3141f'};const A={n:8,c:L,h:'#5a3a22',s:'#e8b88f'};
+function fin(W,H,k,fn){const o=document.createElement('canvas');o.width=W;o.height=H;const q=o.getContext('2d');q.imageSmoothingEnabled=false;fn();q.drawImage(l,0,0,W/k,H/k,0,0,W,H);return o.toDataURL('image/png').slice(22)}
+function profile(){return fin(800,800,10,()=>{R(0,0,80,80,'#8f1420');for(let y=0;y<80;y+=8)for(let x=(y/8%2)*8;x<80;x+=16)R(x,y,8,8,'#87121d');R(0,60,80,20,'#3a9a46');R(0,60,80,2,'#eaf6e6');R(28,67,26,4,'rgba(0,0,0,.35)');g.save();g.translate(39,66);g.scale(2,2);sprite(0,0,{...A,n:12},0,0,0,null,{pose:'cel',hot:1});g.restore()})}
+// 배너 2560x1440, 가운데 1546x423 이 모든 기기에서 보이는 영역
+function banner(){l.width=512;l.height=288;g.imageSmoothingEnabled=false;return fin(2560,1440,5,()=>{for(let i=0;i<20;i++)R(i*28,0,28,288,i%2?'#3a9a46':'#43a84f');R(0,0,512,70,'#2a2438');for(let y=4;y<66;y+=5)for(let x=0;x<512;x+=5){const r=(x*73+y*151)%17;R(x+1,y,3,3,['#c8202f','#e8c49a','#d22433','#f2efe4','#8f1822'][r%5])}R(0,70,512,3,'#f2efe4');ln(0,250,512,250,'#eaf6e6');R(96,102,320,84,'#7d0f1a');R(96,102,320,2,'#ffe36b');R(96,184,320,2,'#ffe36b');txt('픽셀 콥',112,114,33,'#fff','left','#4a0810');txt('리버풀의 골을 픽셀로 다시 그립니다',112,156,11,'#ffe36b','left',null);txt('비공식 팬 채널',112,170,11,'#f6d9b0','left',null);
+ const P=[[330,'cel',8,'#5a3a22'],[358,'head',14,'#4a2a18'],[386,'cel',11,'#6b4526']];P.forEach(([x,p,n,h])=>{R(x-6,174,14,5,'rgba(0,0,0,.35)');sprite(x,176,{n,c:L,h},0,0,p=='head'?14:0,null,{pose:p,hot:p=='head'})});[[40,230],[70,150],[455,215],[480,140]].forEach(([x,y],i)=>sprite(x,y,{n:[6,16,5,10][i],c:L,h:['#d0692c','#a07a48','#7a4e2a','#1d1512'][i]},1+i%2,0,0))})}
+document.fonts.load('700 33px G','가').then(()=>window.READY=1);</script>
