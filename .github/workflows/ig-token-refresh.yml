@@ -1,0 +1,24 @@
+name: Instagram token refresh
+
+# 인스타 장기 토큰(60일)을 주 1회 늘려 IG_ACCESS_TOKEN 에 다시 저장한다(2026-12-27~, 사용자 요청).
+# 필요한 Secret: IG_ACCESS_TOKEN(Instagram API with Instagram Login 장기 토큰, IG 로 시작),
+#   Secret 쓰기 PAT — IG_SECRETS_PAT 가 있으면 그것, 없으면 KAKAO_SECRETS_PAT(같은 권한).
+# 실패하면 Kakao alert 가 알린다. 이미 만료된 토큰은 갱신되지 않으니 그때는 사람이 다시 발급한다.
+on:
+  schedule:
+    - cron: '17 1 * * 1'   # 매주 월 10:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh long-lived token and store it
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SECRETS_PAT: ${{ secrets.IG_SECRETS_PAT || secrets.KAKAO_SECRETS_PAT }}
+        run: python3 .github/scripts/ig_token_refresh.py
