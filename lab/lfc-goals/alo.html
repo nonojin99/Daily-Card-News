@@ -1,0 +1,19 @@
+<meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=lib05.js></script><script>
+
+
+const T0=1.7,q=s=>T0+s-24.943,FO=q(34.902),PK=FO+2.6,SV=PK+.6,R1=SV+.75,TS=R1+.12,TG=TS+.35,AS=m(114.9,36.5),svp=m(118.4,37.4),GL=NET(38);
+const s0=m(49.5,25.6),s1=m(52.7,29.2),c0=m(63.8,54.1),c1=m(77.7,51.9),b0=m(102.7,50.2),b1=m(104,50.2),g0=m(108.5,41.2);
+const two=(ko,a,ff,o={})=>pl(ko,[...a,[FO+1.14,...a.at(-1).slice(1)],[FO+1.16,...m(ff[0]-(o.bk??5),ff[1]+(o.by||0))],[PK,...m(ff[0]-(o.bk??5),ff[1]+(o.by||0))],[TS,...m(ff[0],ff[1])],[TG+1,...m(ff[0],ff[1])]],{...(RED.includes(ko)?{}:{opp:1,face:-1}),...o});
+const smi=pl('스미체르',[[0,...s0],[q(27.47),...s1],[FO,...m(85,30)]],{out:FO+1.1}),car=pl('캐러거',[[0,...m(56,56)],[q(29.48),...c0],[q(31.43),...c1],[FO,...m(86,52)]],{out:FO+1.1}),
+bar=two('바로시',[[0,...m(88,52)],[q(32.99),...b0],[q(33.04),...b1],[FO,...m(105,51)]],[103.4,38.6],{bk:3}),ger=pl('제라드',[[0,...m(78,38)],[q(31.4),...m(93,39)],[FO,...g0],[FO+1.1,...m(109.2,41)]],{out:FO+1.1,lean:[[FO,1.2,12]]}),
+alo=pl('알론소',[[0,...m(70,30)],[FO+1.15,...m(90,34)],[FO+1.16,...m(101.5,38.5)],[PK-.55,...m(101.5,38.5)],[PK,...m(107.4,39.6)],[SV,...m(109.5,38.6)],[R1,...m(114.4,36.3)],[TS,...m(114.6,36.4)],[TG,...m(115.4,37)],[TG+.5,...m(113,40)],[TG+2.6,...m(103,55)]],{star:1,in:FO+1.1});
+const did=pl('디다',[[0,...m(118,41)],[PK+.12,...m(118.9,40)],[SV,...m(118.8,38.3)],[R1,...m(118.8,38.6)],[TG,...m(119,39.2)]],{opp:1,face:-1,dive:[[PK+.2,R1-.1,'divL']]});
+const SC={...BASE,TG,TT:TG+2.6,EC:TG+5.1,end:['0:3에서','3:3까지 6분'],cel:1,look:6,front:PK,quiet:[PK,TG],hits:[{t:FO,w:.2},{t:SV,w:.2},{t:TS,w:.3}],wipe:[FO+.9],dim:t=>ss((t-PK+.4)/.4)*(1-ss((t-TG-.6)/.5)),
+Z:t=>5+4*ss((t-FO-1)/.3),zoom:t=>1+.2*ss((t-FO-1)/.3),fy:.6,fx:[{t:FO,x:g0[0],y:g0[1],s:'반칙!'},{t:SV,x:svp[0],y:svp[1],s:''},{t:TS,x:AS[0],y:AS[1],s:''}],
+players:[smi,car,bar,ger,alo,did,pl('가투소',[[0,...m(80,33)],[q(31.4),...m(94,35)],[FO,...m(107.6,39.6)],[FO+1.1,...m(108.4,39)]],{opp:1,face:-1,in:q(31),out:FO+1.1,lean:[[FO-.1,.8,12]]}),
+two('스탐',[[0,...m(104,46)],[FO,...m(107,47)]],[106,49.6],{in:FO+1.1}),two('가르시아',[[0,...m(95,30)]],[113.1,34.7],{in:FO+1.1,bk:10}),two('네스타',[[0,...m(104,36)]],[113.9,37.1],{in:FO+1.1,bk:11,by:5}),two('하만',[[0,...m(90,50)]],[95.5,47.4],{in:FO+1.1,bk:2}),two('말디니',[[0,...m(104,50)]],[111.8,44.9],{in:FO+1.1,bk:9}),two('피를로',[[0,...m(95,46)]],[101.7,46.1],{in:FO+1.1,bk:1}),two('카카',[[0,...m(90,54)]],[95.4,54.3],{in:FO+1.1,bk:1})],
+segs:[sg(T0,q(27.47),s0,s1,'carry'),sg(q(27.47),q(29.48),s1,c0,'pass',{hi:1.5}),sg(q(29.48),q(31.43),c0,c1,'carry'),sg(q(31.43),q(32.99),c1,b0,'pass',{hi:1.5}),sg(q(33.04),q(34.5),b1,m(107.7,41.9),'pass'),sg(q(34.5),FO,m(107.7,41.9),g0,'carry'),sg(FO+1.15,PK,SPOT,SPOT,'hold'),sg(PK,SV,SPOT,svp,'pass'),sg(SV,R1,svp,AS,'pass',{opp:1,nokick:1}),sg(TS,TG,AS,GL,'shot',{gz:2.2})],
+act:t=>t<q(29.48)?smi:t<q(32.99)?car:t<q(34.5)?bar:t<FO+1.1?ger:t<SV?alo:t<R1-.2?did:alo,
+head:t=>t<T0?{big:'2:3',small:'이제 한 골'}:t<FO?{big:'2:3',small:'이스탄불 60분'}:t<FO+1.1?{a:'페널티킥!',z:22}:t<SV?{big:'2:3',small:'키커 알론소'}:t<TS?{a:'막혔다!!',z:22}:t<TG?{a:'다시 알론소!',z:22}:t<TG+2.6?{big:'3:3',small:'동점!!',col:gold(t)}:{a:'6분의 기적',z:22,b:'54분 · 56분 · 60분'}};
+for(const p of SC.players)p.ovT=p.out?FO:TS;
+LOGO.src='sblogo.png';Promise.all([document.fonts.load('700 11px G','가'),LOGO.decode()]).then(()=>window.READY=1);</script>

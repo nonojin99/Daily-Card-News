@@ -1,0 +1,13 @@
+<meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=lib05.js></script><script>
+
+
+const T0=1.7,q=s=>T0+(s-61.329),C0=m(87.1,5.3),HD=q(62.838),S1=HD+.45,RB=S1+.75,V=RB+.15,S2_=V+.16,H0=m(111.4,39.5),sv1=m(117.7,38.6),V0=m(117.1,36.9),sv2=m(119.2,38);
+const f2=(ko,a,b,dx,dy)=>pl(ko,[[0,...m(a[0]+dx,a[1]+dy)],[HD,...m(...a)],[V,...m(...b)],[V+3,...m(...b)]],RED.includes(ko)?{face:-1}:{opp:1});
+const du=pl('두덱',[[0,...m(118.4,38)],[HD,...m(118,40)],[S1,...m(118.2,38.4)],[RB,...m(119.2,38.4)],[V,...m(119.2,38.1)],[V+3,...m(119,38.4)]],{star:1,face:-1,dive:[[HD+.12,RB-.15,'divL']],cel:V+.75}),sh=pl('셰브첸코',[[0,...m(104,42)],[HD,...H0],[RB,...m(116.6,36.8)],[V+3,...m(115.6,36.6)]],{opp:1,hop:HD}),se=pl('세르지뉴',[[0,...m(86,5.5)],[T0,...C0],[V,...m(89,8)]],{opp:1});
+const SC={...BASE,TG:9e9,TT:9e9,END:V+2.9,roar:S2_,look:6,front:HD-.3,quiet:[0,9e9],hits:[{t:HD,w:.12},{t:S1,w:.22},{t:V,w:.3}],dim:t=>ss((t-HD+.6)/.4),
+Z:t=>5+4*ss((t-HD+1.3)/1),zoom:t=>1+.2*ss((t-HD+1.3)/1),fy:.62,fx:[{t:S1,x:sv1[0],y:sv1[1],s:'막았다!'},{t:S2_,x:sv2[0],y:sv2[1],s:'또 막았다!'}],
+players:[du,sh,se,f2('히피아',[112.2,37.3],[112.7,33],-4,0),f2('캐러거',[109.6,33.9],[111.9,35.5],-3,-2),f2('트라오레',[110.4,40.9],[115.2,42.2],-4,2),f2('리세',[107.5,50],[112.5,49.5],-4,2),f2('하만',[96.6,31.8],[98,32],-3,0),f2('제라드',[96.2,14.5],[101,20],-1,-4),f2('토마손',[110.9,32.8],[116.5,34.2],-6,-2),f2('카카',[108,43.9],[114.8,45.8],-7,1)],
+segs:[sg(T0,HD,C0,H0,'pass',{hi:4,p1:38,opp:0}),sg(HD,S1,H0,sv1,'pass',{p0:38,p1:6,head:1}),sg(S1,RB,sv1,V0,'pass',{opp:1,nokick:1}),sg(V,S2_,V0,sv2,'pass',{p1:14}),sg(S2_,S2_+.9,sv2,[109,31],'pass',{opp:1,nokick:1,hi:3,p0:14,p1:60})],
+act:t=>t<T0+.4?se:t<HD+.1?sh:t<RB-.1?du:t<V+.05?sh:du,
+head:t=>t<T0?{big:'3:3',small:'연장 117분'}:t<S1?{big:'3:3',small:'셰브첸코의 헤더'}:t<V?{big:'3:3',small:'다시 셰브첸코!'}:{big:'두덱!!',col:gold(t)}};
+LOGO.src='sblogo.png';Promise.all([document.fonts.load('700 11px G','가'),LOGO.decode()]).then(()=>window.READY=1);</script>

@@ -4,3 +4,5 @@
 - 확인: `node render.js gakpo still 4,9,12` → `st_gakpo_*.jpg` / 영상 조각: `node render.js gakpo seg 0 604`
 - `goals.py`: ESPN 비공식 API 에서 시즌 골과 패스 순서를 모은다(약관 확인 전)
 - `ger.html`: 2005 결승 제라드 골(StatsBomb 공개 데이터 match 2302764, 슛 순간 선수 위치 포함 — 게시 때 출처·로고 표시 필요) · `node snd.js ger` 는 합성 소리 `ger.wav`
+- 이스탄불 결승: `ger`(1편) · `smi`(2편) · `alo`(3편) · `dud`+`pen`+`cup`(4편, 이어 붙임). 공통 선수·색은 `lib05.js`
+- 순서: `node dur.js smi`(마지막 숫자 = 프레임 수) → `node render.js smi seg 0 N` → `node snd.js smi` → ffmpeg 로 합침

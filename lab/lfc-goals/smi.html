@@ -1,0 +1,15 @@
+<meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=lib05.js></script><script>
+
+
+const T0=1.7,q=s=>T0+s-57.129,TS=q(62.892),TG=TS+1,SH=m(95.7,50.6),r0=m(97.6,.8),a0=m(92,10.4),h0=m(90.8,36.3),s0=m(91.6,50.2),GL=NET(37.3);
+const ff=(ko,x,y,dx,dy,o={})=>pl(ko,[[0,...m(x+dx,y+dy)],[TS-2.5,...m(x+dx*.7,y+dy*.7)],[TS,...m(x,y)],[TG+1,...m(x+(o.fx||0),y+(o.fy||0))]],{...(RED.includes(ko)?{}:{opp:1,face:-1}),...o});
+const smi=pl('스미체르',[[0,...m(88,55)],[q(60.8),...m(91,51)],[q(61.86),...s0],[TS,...SH],[TG,...m(98,51)],[TG+.5,...m(98,53)],[TG+2.6,...m(92,64)]],{star:1}),
+al=pl('알론소',[[0,...m(89,8)],[q(57.7),...m(90.1,8.9)],[q(58.93),...a0],[TS,...m(92,15)]]),ha=pl('하만',[[0,...m(90.5,34)],[q(59.95),...h0],[q(61),...h0],[TS,...m(91.8,32.8)]]),ri=pl('리세',[[0,...r0],[q(58),...r0],[TS,...m(103.7,11.3)]]);
+const SC={...BASE,TG,TT:TG+2.6,EC:TG+5.1,end:['기적까지','한 골 남았다'],cel:1,look:5,front:TS-.4,quiet:[TS-.9,TG],hits:[{t:TS,w:.3}],run:[TS-1,TS],dim:t=>ss((t-TS+.7)/.4)*(1-ss((t-TG-.6)/.5)),
+Z:t=>5+1.5*ss((t-TS+1.5)/1),zoom:t=>1+.2*ss((t-TS+1.2)/.8),fy:.6,fx:[{t:TS,x:SH[0],y:SH[1],s:''}],
+players:[smi,al,ha,ri,ff('가르시아',107.6,36.9,-3,-3),ff('바로시',105.8,45.1,-2,2),ff('제라드',101.7,65.5,-5,-2),ff('카카',92.7,30.3,2,-6),ff('셰브첸코',100.3,29.8,1,-3),ff('세도르프',97.9,48.2,3,-4),ff('피를로',98.8,41.4,2,-5),ff('가투소',104.5,23,-2,-5),ff('카푸',105.5,36.1,1,-5),ff('네스타',105.3,40.2,2,-3),ff('스탐',103.9,47.2,2,-3),ff('말디니',103.9,58.5,1,-3),pl('디다',[[0,...m(118.7,39)],[TS,...m(118.7,40.5)],[TS+.55,...m(118.7,40)],[TG,...m(118.8,38.2)]],{opp:1,face:-1,dive:[[TS+.6,TG+1.5,'divL']]})],
+segs:[sg(T0,q(57.7),r0,m(90.1,8.9),'pass'),sg(q(57.7),q(58.93),m(90.1,8.9),a0,'carry'),sg(q(58.93),q(59.95),a0,h0,'pass'),sg(q(59.95),q(60.846),h0,h0,'hold'),sg(q(60.846),q(61.86),h0,s0,'pass'),sg(q(61.86),TS,s0,SH,'carry'),sg(TS,TG,SH,GL,'shot',{gz:.4,lift:.25})],
+act:t=>t<q(57.7)?ri:t<q(59.95)?al:t<q(61.86)?ha:smi,
+head:t=>t<T0?{big:'1:3',small:'2분 뒤, 다시'}:t<TG?{big:'1:3',small:'이스탄불 56분'}:t<TG+2.6?{big:'2:3',small:'스미체르!',col:gold(t)}:{a:'24m 중거리슛',z:22,b:'교체로 들어온 스미체르'}};
+al.ovT=ha.ovT=ri.ovT=smi.ovT=TS;for(const p of SC.players)p.ovT=TS;
+LOGO.src='sblogo.png';Promise.all([document.fonts.load('700 11px G','가'),LOGO.decode()]).then(()=>window.READY=1);</script>

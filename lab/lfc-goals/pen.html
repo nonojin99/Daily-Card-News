@@ -1,0 +1,16 @@
+<meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=lib05.js></script><script>
+
+
+const K=[['세르지뉴',36.4,3.9,'miss','divR'],['하만',36.6,1.7,'goal','divR'],['피를로',37.7,.5,'save','divL'],['시세',42.3,.5,'goal','divL'],['토마손',37.9,.3,'goal','divR'],['리세',37,.1,'save','divL'],['카카',37.9,2,'goal','divR'],['스미체르',42.2,.8,'goal',null],['셰브첸코',39.6,1.1,'save','divL']];
+const T=K.map((k,i)=>i<7?1.7+1.75*i:i==7?14.3:18.2),F=.45,players=[],segs=[],cy=y=>(80-y)/80*68;
+K.forEach((k,i)=>{const t=T[i],mil=i%2==0,last=i==8,a=i?T[i-1]+.95:0,b=last?99:t+.95,saved=k[3]=='save',p=pl(k[0],[[0,...m(100.5,38)],[t-.6,...m(100.5,38)],[t,...m(107.3,39.6)],[t+.5,...m(108.6,39.6)]],{opp:mil?1:0,in:a,out:last?t+1.6:b});k.p=p;
+ const gy=saved?k[1]+.4:k[4]=='divL'?38:k[4]=='divR'?42:40.4;const kp=pl(mil?'두덱':'디다',[[0,...m(119,40)],[t-.8,...m(119,39.4)],[t-.4,...m(119,40.6)],[t+.1,...m(118.8,40)],[t+F,...m(118.8,gy)],...(last?[[t+1.1,...m(118.6,gy)],[t+1.6,...m(116,38.5)],[t+3.4,...m(107,38)],[99,...m(107,38)]]:[[t+3,...m(118.8,gy)]])],{face:-1,opp:mil?0:1,in:a,out:last?99:b,dive:k[4]?[[t+.12,t+(last?1.15:1.4),k[4]]]:[],...(last?{star:1,cel:t+1.2}:{})});k.k=kp;players.push(p,kp);
+ segs.push(sg(i?T[i-1]+1.05:0,t,SPOT,SPOT,'hold'));const e=k[3]=='miss'?[107.4,cy(k[1])]:saved?m(118.3,k[1]):NET(k[1]);segs.push(sg(t,t+F,SPOT,e,'pass',{p1:k[3]=='miss'?58:k[2]*9,...(mil?{}:{})}));if(saved)segs.push(sg(t+F,t+F+.55,e,m(112,k[1]<39?31:47),'pass',{opp:1,nokick:1,p0:k[2]*9,hi:1}))});
+const TL=T[8],dk=players.at(-1);RED.filter(n=>n!='두덱').forEach((n,i)=>{const ax=(i%6-2.5)*4.6,ay=i<6?0:1;players.push(pl(n,[[0,...m(70,40+ax*1.6)],[TL+1.3,...m(84-i%3*2,40+ax*1.8)],[TL+3.2,...m(103.5-ay*3.4-Math.abs(ax)*.18,38+ax*.62)],[99,...m(103.5-ay*3.4-Math.abs(ax)*.18,38+ax*.62)]],{in:TL+1.2,cel:TL+2.7}))});
+const RS=t=>K.map((k,i)=>t>T[i]+F+.05?k[3]=='goal':null),sc=(t,o)=>RS(t).filter((r,i)=>r&&i%2==o).length,cur=t=>{let i=0;while(i<8&&t>T[i]+1)i++;return i};
+const SC={...BASE,side:0,TG:9e9,TT:9e9,END:TL+5,roar:TL+F,minor:K.map((k,i)=>[T[i]+F,(i%2==1)==(k[3]=='goal')]).slice(0,8),fix:t=>[lerp(98,95,ss((t-TL-1.3)/1)),34.2],Z:t=>9-2*ss((t-TL-1.3)/1),zoom:t=>1.2-.2*ss((t-TL-1.3)/1),fy:.62,quiet:[0,9e9],hits:[{t:TL,w:.12},{t:TL+F,w:.35}],
+fx:[...K.slice(0,8).map((k,i)=>({t:T[i]+F,x:k[3]=='miss'?103:101.5,y:cy(40),s:k[3]=='goal'?'골!':k[3]=='miss'?'넘어갔다!':'막았다!'})),{t:TL+F,x:101,y:cy(40),s:'막았다!!'}],players,segs,
+act:t=>{const i=cur(t);return t>T[i]+.2&&(K[i][3]=='save'||i==8)?K[i].k:K[i].p},
+strip:t=>{const r=RS(t),D=(x,n,o)=>{txt(n,x,90,11,'#f6d9b0','left',null);for(let j=0;j<5;j++){const i=j*2+o,v=r[i];R(x+38+j*12,92,8,8,v==null?'#33463c':v?'#ffe36b':'#7a2b33');if(v===false){ln(x+38+j*12,92,x+44+j*12,98,'#ff8a80');ln(x+44+j*12,92,x+38+j*12,98,'#ff8a80')}}};D(8,'리버풀',1);D(116,'밀란',0)},
+head:t=>{const i=cur(t),k=K[i];if(t>TL+F+.1)return{a:'이겼다!!!',z:22,b:'승부차기 3:2'};if(t<T[0]-.75)return{a:'승부차기',z:22};return{big:sc(t,1)+':'+sc(t,0),small:i==8?'막으면 우승':(i%2?'리버풀 ':'밀란 ')+k[0]}}};
+LOGO.src='sblogo.png';Promise.all([document.fonts.load('700 11px G','가'),LOGO.decode()]).then(()=>window.READY=1);</script>

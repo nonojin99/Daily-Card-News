@@ -1,0 +1,18 @@
+<meta charset=utf-8><style>@font-face{font-family:G;font-weight:700;src:url(lib/node_modules/galmuri/dist/Galmuri11-Bold.woff2)}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=lib05.js></script><script>
+
+
+const SC={...BASE,title:'리버풀 우승  2005.5.25',end:['이스탄불의 기적','2005. 5. 25'],players:[pl('제라드',[[0,0,0]],{star:1})],segs:[],TG:9e9},LF=2,EC=8,DURX=EC+2.8;
+const TR=["..gg....gg..",".g.wwwwww.g.","g..wwwwwg..g","g..wwwwgg..g","g..wwwwgg..g",".g.wwwwgg.g.","..gwwwwggg..","....wwgg....","....wwgg....",".....wg.....",".....wg.....","....wwgg....","...wwwggg..."];
+function cup(x,y,k){const C={w:'#f4f7f8',g:'#aab6bd'};const o=new Set();TR.forEach((r,j)=>[...r].forEach((v,i)=>{if(v!='.')for(const[a,b]of[[1,0],[-1,0],[0,1],[0,-1]])o.add((i+a)+','+(j+b))}));for(const z of o){const[i,j]=z.split(',');R(x-6*k+i*k,y-13*k+j*k,k,k,'#0b1a12')}TR.forEach((r,j)=>[...r].forEach((v,i)=>v!='.'&&R(x-6*k+i*k,y-13*k+j*k,k,k,C[v])))}
+draw=function(t){if(t>EC)return endcard(t-EC);g.clearRect(0,0,w,h);R(0,0,w,h,'#151a33');const up=ss((t-LF)/.35),ho=t>LF;
+ for(let y=92;y<250;y+=6)for(let x=0;x<w;x+=6){const r=(x*73+y*151)%19,j=ho&&Math.floor(t*6+r)%3==0?-1:0;R(x+1,y+j,4,4,['#8f1822','#5a1a2a','#b3202e','#3a2440','#c9a27c'][r%5]);if((r+Math.floor(t*9))%19==0)R(x+1,y+j,4,4,'#fff')}
+ if(ho)for(let i=0;i<5;i++){const T=(t-LF+i*.37)%1.85,X0=[34,180,108,60,152][i],Y0=[128,120,112,150,146][i],c=['#ffe36b','#ff5a4a','#fff','#ffe36b','#ff8a80'][i];if(T<.9)for(let a=0;a<14;a++){const an=a/14*6.283,rr=6+T*42;g.globalAlpha=1-T/.9;R(S2(X0+Math.cos(an)*rr),S2(Y0+Math.sin(an)*rr+T*T*14),4,4,c)}g.globalAlpha=1}
+ R(0,284,w,100,'#2f8a3c');for(let i=0;i<9;i++)R(i*24,284,12,100,'#348f41');R(16,262,184,30,'#0b1a12');R(18,264,180,26,'#7d0f1a');R(18,264,180,4,'#ffe36b');txt('이스탄불 2005',w/2,276,11,'#ffe36b','center',null);
+ const N=['트라오레','시세','캐러거','히피아','하만','리세','스미체르','알론소','바로시','가르시아','두덱'];const put=(n,x,y,i)=>{const j=ho&&Math.floor(t*4+i*.6)%2;sprite(x,y,pl(n,[[0,0,0]],{face:-1}),0,0,j?6:0,null,{pose:ho&&j?'cel':null})};
+ [0,1,2,3,4].forEach(i=>put(N[i],32+i*38,238,i));[5,6,7].forEach((q,i)=>put(N[q],38+i*25-(i==2?4:0),260,q));[8,9,10].forEach((q,i)=>put(N[q],182-i*25+(i==2?4:0),260,q));
+ const jp=ho?Math.abs(Math.sin((t-LF)*5))*6:0;g.save();g.translate(w/2,254-S2(jp));g.scale(2,2);g.fillStyle='rgba(0,0,0,.3)';sprite(0,0,pl('제라드',[[0,0,0]],{face:-1}),0,0,0,null,{pose:up>.3?'cel':null,hot:1});g.restore();
+ cup(w/2+1,lerp(254,208,up)-S2(jp),up>.3?4:3);if(ho&&t<LF+.25){g.globalAlpha=1-(t-LF)*4;R(0,88,w,h,'#fff');g.globalAlpha=1}
+ if(ho)for(let i=0;i<110;i++){const v=38+(i*37)%46,y=88+((t-LF)*v+i*53)%300,x=(i*71+Math.sin(t*2+i)*8+216)%216;if((t-LF)*v+((i*53)%300)<300&&i%3&&t<LF+1.2&&y>140)continue;R(S2(x),S2(y),(i+Math.floor(t*6))%2?4:2,(i+Math.floor(t*6))%2?2:4,['#d22433','#ffe36b','#fff','#ff5a4a'][i%4])}
+ R(0,0,w,86,SC.hud);R(0,86,w,2,'#ffe36b');txt(SC.title,12,24,11,'#f6d9b0','left',null);if(!ho){txt('0:3에서 시작해',12,41,22,'#fff','left',SC.hudD);txt('주장 제라드',12,68,11,'#ffe36b','left',null)}else{txt('유럽 챔피언!',12,41,22,gold(t),'left',SC.hudD);txt('21년 만의 다섯 번째 우승',12,68,11,'#ffe36b','left',null)}
+ G.drawImage(l,0,0,1080,1920)};
+LOGO.src='sblogo.png';Promise.all([document.fonts.load('700 11px G','가'),LOGO.decode()]).then(()=>window.READY=1);</script>
