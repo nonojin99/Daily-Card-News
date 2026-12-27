@@ -1,0 +1,5 @@
+# 리버풀 골 픽셀 영상 — 시제품 (결정 전, 게시에 쓰이지 않음)
+- `engine.js` 공통 그리기 · `gakpo.html`(기록된 상대만 등장) · `son.html`(경기 글을 보고 배치한 예시)
+- 준비: `mkdir lib && cd lib && npm init -y && npm i galmuri@2.40.0`(글꼴)
+- 확인: `node render.js gakpo still 4,9,12` → `st_gakpo_*.jpg` / 영상 조각: `node render.js gakpo seg 0 604`
+- `goals.py`: ESPN 비공식 API 에서 시즌 골과 패스 순서를 모은다(약관 확인 전)
