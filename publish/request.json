@@ -1,14 +1,13 @@
 {
  "requests": [
   {
-   "kind": "reel",
-   "media": "reels/2026-12/2026-12-27_science.mp4",
-   "caption": "captions/2026-12-27_science_reel.txt",
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-28_ai-brief",
+   "caption": "captions/2026-12-28_ai.txt",
    "dry_run": "false",
    "is_ai": "true",
-   "ab": "short",
    "review": "required"
   }
  ],
- "note": "12/27 일 우주·과학 짧은판 릴스 재게시 — AI 개념도 넣어 다시 만든 판(8.6초). check_reel FAIL 0 · reel-reviewer PASS, 승인 _short.review.json(by agent). 사용자 요청('현재버전 릴스 검수해서 등록'). 캡션 AI 개념도 표기로 고침. 21:07 시간대는 미승인으로 건너뛰어 여기서 올림. 우주·과학 캐러셀은 12:04Z 게시 완료라 지움."
+ "note": "12/28 월 AI 캐러셀(카드 4장+표지+출처, 2·3번 AI 개념도). 실물 검수 2회: 1회차 FAIL(맥락 읽기 카드 세레브라스 → 브리프에서 삭제, 카드 4 AI 그림 → 단계 그림) · 2회차 JPG 6장 PASS·캡션 FAIL 1(카드에 없는 사실) → 캡션을 카드 글자에 맞춤. 승인 review.json(by agent). 12/27 과학 릴스 항목은 지난 날짜라 지움. AI 짧은판 릴스는 publish/evening/2026-12-28_ai.json(21:07)."
 }
