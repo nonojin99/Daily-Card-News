@@ -7,3 +7,4 @@
 - 이스탄불 결승: `ger`(1편) · `smi`(2편) · `alo`(3편) · `dud`+`pen`+`cup`(4편, 이어 붙임). 공통 선수·색은 `lib05.js`
 - 순서: `node dur.js smi`(마지막 숫자 = 프레임 수) → `node render.js smi seg 0 N` → `node snd.js smi` → ffmpeg 로 합침
 - `an.js`: 소리의 높은 대역 비율 확인(함성이 지직거리는지) · 편성표 `series.md` · 주간 루틴 초안 `routine.md`
+- `auto.js` + `mu.html`: 기록(이벤트 줄)을 넣으면 장면이 나오는 자동 제작 도구, 한 경기 골 전부 이어 붙이기(맨유전 4-0)

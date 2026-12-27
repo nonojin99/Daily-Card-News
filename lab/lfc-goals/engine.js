@@ -39,8 +39,8 @@ function draw(tt){const t=warp(tt);if(SC.EC&&t>SC.EC)return endcard(t-SC.EC);wor
 let WIPE=0;const LOGO=new Image();function endcard(u){g.clearRect(0,0,w,h);R(0,0,w,h,'#7d0f1a');for(let y=0;y<h;y+=8)for(let x=(y/8%2)*8;x<w;x+=16)R(x,y,8,8,'#76101a');
  txt(SC.end[0],w/2,72,22,'#fff','center',SC.hudD);txt(SC.end[1],w/2,102,22,'#ffe36b','center',SC.hudD);
  const hero=SC.players.find(p=>p.star),j=Math.floor(u*4)%2;R(w/2-8,208,18,6,'rgba(0,0,0,.3)');g.save();g.translate(w/2,208);g.scale(2,2);sprite(0,0,hero,0,0,j?3:0,null,{pose:'cel',hot:1});g.restore();
- txt('데이터 제공',w/2,236,11,'#f6d9b0','center',null);txt('비공식 리버풀 팬 채널',w/2,290,11,'#f6d9b0','center',null);G.drawImage(l,0,0,1080,1920);
- G.fillStyle='#fff';G.fillRect(190,1260,700,150);if(LOGO.width)G.drawImage(LOGO,240,1335-600*LOGO.height/LOGO.width/2,600,600*LOGO.height/LOGO.width)}
+ txt(SC.logo===0?'데이터 출처':'데이터 제공',w/2,236,11,'#f6d9b0','center',null);txt('비공식 리버풀 팬 채널',w/2,290,11,'#f6d9b0','center',null);G.drawImage(l,0,0,1080,1920);
+ if(SC.logo===0){g.clearRect(0,0,w,h);txt(SC.src||'ESPN',w/2,254,22,'#fff','center',SC.hudD);G.drawImage(l,0,0,1080,1920);return}G.fillStyle='#fff';G.fillRect(190,1260,700,150);if(LOGO.width)G.drawImage(LOGO,240,1335-600*LOGO.height/LOGO.width/2,600,600*LOGO.height/LOGO.width)}
 const ov_=t=>t>SC.TT;let CAM;
 function world(t){const TG=SC.TG,ov=t>SC.TT,Z=ov?(SC.shorts?1.9:2.15):SC.Z?SC.Z(t):5,b=ball(t);let bx=0,by=0,q=0;for(let d=-1;d<=1;d+=.1){const p=ball(cl(t+d,0,TG)),k=1.2-Math.abs(d);bx+=p.x*k;by+=p.y*k;q+=k}bx/=q;by/=q;{const F=SC.fix&&SC.fix(t);if(F){bx=F[0];by=F[1]}const k=celK(t);if(k){const e=at(SC.act(t).kf,t);bx=lerp(bx,e[0],k);by=lerp(by,e[1],k)}}
  const cx=ov?34:cl(by,108/Z-1.1,69.1-108/Z),cy=ov?48:Math.min(bx+(SC.look??3),105.6-118/Z),ox=S2(w/2+cx*Z),oy=S2((ov?(SC.shorts?228:232):228)+cy*Z),X=y=>ox-S2(y*Z),Y=x=>oy-S2(x*Z);CAM={X,Y};
