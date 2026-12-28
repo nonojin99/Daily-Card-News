@@ -1,24 +1,561 @@
 {
- "collected_kst": "2026-12-27 16:29",
+ "collected_kst": "2026-12-28 17:28",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2026-12-27T07:29:43.801643Z",
-   "media": [],
-   "errors": [
+   "checked_at": "2026-12-28T08:28:17.328723Z",
+   "media": [
     {
-     "step": "me",
-     "http": 400,
-     "code": 190,
-     "subcode": null,
-     "message": "Invalid OAuth access token - Cannot parse access token"
+     "id": "18423670816080133",
+     "type": "FEED",
+     "timestamp": "2026-12-27T21:12:28+0000",
+     "permalink": "https://www.instagram.com/p/Dhd3Vrnj8SW/",
+     "first_line": "[AI·테크] AI 비서 앱 주간 이용자 1위 '피클' 268만 명 · 새 클로드 오퍼스 5.6, 사전학습·암호학 질문엔 옛 모델이 답한다 · ",
+     "metrics": {
+      "views": 4,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18004373388066351",
+     "type": "REELS",
+     "timestamp": "2026-12-27T12:13:35+0000",
+     "permalink": "https://www.instagram.com/reel/Dhc5p8nTd7H/",
+     "first_line": "[우주·과학] 약 1,500광년 밖 오리온의 아기 행성 STORM 58 — 웹 망원경이 찾은 태양계 밖 위성 후보 셋, 나이 약 100만 년",
+     "tag": "우주·과학",
+     "variant": "short",
+     "opening": "motion",
+     "metrics": {
+      "views": 131,
+      "reach": 113,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3042,
+      "ig_reels_video_view_total_time": 343807,
+      "reels_skip_rate": 72.6
+     }
+    },
+    {
+     "id": "18123834590465900",
+     "type": "FEED",
+     "timestamp": "2026-12-27T12:04:26+0000",
+     "permalink": "https://www.instagram.com/p/Dhc4n3NlYJO/",
+     "first_line": "[우주·과학] 행성은 6,000개 넘게 찾았는데 위성은 확정 0개 — 웹 망원경이 약 1,500광년 밖 오리온 성운의 아기 행성 STORM 58",
+     "metrics": {
+      "views": 5,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18118715777582278",
+     "type": "FEED",
+     "timestamp": "2026-12-27T08:37:20+0000",
+     "permalink": "https://www.instagram.com/p/Dhcg7FanMsi/",
+     "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 넷플릭스 비영어 쇼 2위·300만 · 기프트 6회 전국 7.4% · 해리 포터 드라마 12/25 쿠팡플",
+     "metrics": {
+      "views": 8,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18363104143219085",
+     "type": "FEED",
+     "timestamp": "2026-12-27T08:36:32+0000",
+     "permalink": "https://www.instagram.com/p/Dhcg1KYnO5A/",
+     "first_line": "[문화] 〈둠스데이〉 22일 누적 311만 명 · '마리 앙투아네트 스타일' 190여 건 · 〈호두까기인형〉 12/27까지 — 12월 23일 문",
+     "metrics": {
+      "views": 6,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18120943973018487",
+     "type": "FEED",
+     "timestamp": "2026-12-27T08:35:34+0000",
+     "permalink": "https://www.instagram.com/p/DhcguCuHLw0/",
+     "first_line": "[🩺 헬스] 비대면진료 24일 정식 시행·초진 7일 처방 · 독감 외래 48.6명 · 메르스 접촉자 367명",
+     "metrics": {
+      "views": 5,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17958019134343384",
+     "type": "FEED",
+     "timestamp": "2026-12-27T08:34:49+0000",
+     "permalink": "https://www.instagram.com/p/DhcgoqwHEsk/",
+     "first_line": "[💰 머니] 4대 은행 새 주담대 47.8%가 5년 고정형 · 저축은행 6개월 예금 3.21% > 3년 3.13% · 1월 국민연금 10%",
+     "metrics": {
+      "views": 10,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18001196843868136",
+     "type": "REELS",
+     "timestamp": "2026-12-27T08:33:59+0000",
+     "permalink": "https://www.instagram.com/reel/Dhcggl5iMTz/",
+     "first_line": "[우주·과학] 우주 나이 4억 4,000만 년 은하 '헤베' — 웹 망원경이 찾은, 거의 수소와 헬륨만으로 빛나는 첫 세대 별의 흔적",
+     "tag": "우주·과학",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 41,
+      "reach": 38,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2114,
+      "ig_reels_video_view_total_time": 82465,
+      "reels_skip_rate": 89.5
+     }
+    },
+    {
+     "id": "18142226809728858",
+     "type": "FEED",
+     "timestamp": "2026-12-19T21:03:56+0000",
+     "permalink": "https://www.instagram.com/p/DhJQAEJiZX_/",
+     "first_line": "[우주·과학] 우주 나이 4억 4,000만 년 무렵의 작은 은하 '헤베' — 웹 망원경이 찾은 우주 첫 세대 별의 흔적, 가스 금속은 태양의 0",
+     "metrics": {
+      "views": 24,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18119521823132761",
+     "type": "FEED",
+     "timestamp": "2026-12-17T21:04:29+0000",
+     "permalink": "https://www.instagram.com/p/DhEGePlo_kk/",
+     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/19~20)에 쓸 카드만 모았어요 · 한강 겨울 축제 19~27일 ·",
+     "metrics": {
+      "views": 20,
+      "reach": 7,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "17977503270192509",
+     "type": "FEED",
+     "timestamp": "2026-12-17T00:56:36+0000",
+     "permalink": "https://www.instagram.com/p/DhB8Pv6m3W9/",
+     "first_line": "[🍜 푸드] 머랭롤 팝업 첫날 300개 2시간여 만에 매진 · CU 머랭롤 4,900원 · 칸쵸 초코호빵 주문 3,000상자",
+     "metrics": {
+      "views": 24,
+      "reach": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18148733134610434",
+     "type": "FEED",
+     "timestamp": "2026-12-17T00:55:15+0000",
+     "permalink": "https://www.instagram.com/p/DhB8F4lGw1O/",
+     "first_line": "[주말 액티비티] 한강 단청 돔 쉼터 무료 · 성남 스케이트장 회당 1,000원 · 하이원 20일 선착순 230명 — 12월 17일 액티비티 브",
+     "metrics": {
+      "views": 18,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17930633145201020",
+     "type": "REELS",
+     "timestamp": "2026-12-16T12:11:02+0000",
+     "permalink": "https://www.instagram.com/reel/DhAkmZhgv19/",
+     "first_line": "[📺 OTT·게임] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 7.0% · 패스 오브 엑자일 2 무료 전환 📺",
+     "tag": "📺 OTT·게임",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 16,
+      "reach": 11,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2408,
+      "ig_reels_video_view_total_time": 26496,
+      "reels_skip_rate": 90.9
+     }
+    },
+    {
+     "id": "18117722714271224",
+     "type": "FEED",
+     "timestamp": "2026-12-16T01:46:03+0000",
+     "permalink": "https://www.instagram.com/p/Dg_dG7OG0K4/",
+     "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 사흘 만에 비영어 쇼 6위 · 기프트 4회 전국 7.0% · 패스 오브 엑자일 2 스팀 동접 68만",
+     "metrics": {
+      "views": 17,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17907235707373467",
+     "type": "FEED",
+     "timestamp": "2026-12-15T21:02:57+0000",
+     "permalink": "https://www.instagram.com/p/Dg-8tlCiezg/",
+     "first_line": "[문화] 〈둠스데이〉 예매율 75.4% · 〈파리의 이방인〉 덕수궁 작가 83명 · 송은미술대상 702명 지원 — 12월 16일 문화 브리프 6",
+     "metrics": {
+      "views": 22,
+      "reach": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18596110816069486",
+     "type": "REELS",
+     "timestamp": "2026-12-15T12:54:47+0000",
+     "permalink": "https://www.instagram.com/reel/Dg-E1CrzF2-/",
+     "first_line": "[💰 머니] 석유 상한 60원↓인데 주유소 휘발유는 8.02원↓ · 우리은행 5년 고정 5.24% · 6개월 무이자는 농협뿐 💰",
+     "tag": "💰 머니",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 34,
+      "reach": 30,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1668,
+      "ig_reels_video_view_total_time": 50068,
+      "reels_skip_rate": 86.7
+     }
+    },
+    {
+     "id": "17986380623944260",
+     "type": "REELS",
+     "timestamp": "2026-12-15T12:53:55+0000",
+     "permalink": "https://www.instagram.com/reel/Dg-EtmTOfIs/",
+     "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 혈액 대장암 검사 초기 연구 🩺",
+     "tag": "🩺 헬스",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 22,
+      "reach": 19,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2491,
+      "ig_reels_video_view_total_time": 47332,
+      "reels_skip_rate": 94.7
+     }
+    },
+    {
+     "id": "18204674722387315",
+     "type": "REELS",
+     "timestamp": "2026-12-15T10:00:36+0000",
+     "permalink": "https://www.instagram.com/reel/Dg9w4OZu-aT/",
+     "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
+     "tag": "AI·테크",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 121,
+      "reach": 114,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2162,
+      "ig_reels_video_view_total_time": 246566,
+      "reels_skip_rate": 82.5
+     }
+    },
+    {
+     "id": "17984333325154469",
+     "type": "FEED",
+     "timestamp": "2026-12-15T00:58:11+0000",
+     "permalink": "https://www.instagram.com/p/Dg8y1xMFJ9e/",
+     "first_line": "[🩺 헬스] 독감 표본 입원 1,738명·2020년 1월 이후 최다 · 뇌졸중 30일 치명률 7.4→7.8% · 니파 입국 신고",
+     "metrics": {
+      "views": 9,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18096975725230019",
+     "type": "FEED",
+     "timestamp": "2026-12-15T00:57:33+0000",
+     "permalink": "https://www.instagram.com/p/Dg8yw9PlJkB/",
+     "first_line": "[💰 머니] 석유 상한 60원↓·주유소 휘발유 8.02원↓ · 우리은행 5년 고정 5.24% · 고향사랑기부 12/31 마감",
+     "metrics": {
+      "views": 9,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18040049351665273",
+     "type": "FEED",
+     "timestamp": "2026-12-14T02:59:03+0000",
+     "permalink": "https://www.instagram.com/p/Dg6b5GAFGHa/",
+     "first_line": "[AI·테크] GPT-6.3 아스트라 지속 모드 수학 연구 문제 78.5%(자체 테스트) · 해킹 AI 앞에 게임 깔자 걸린 시간 2.7배 · ",
+     "metrics": {
+      "views": 10,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17956100592341690",
+     "type": "REELS",
+     "timestamp": "2026-12-08T23:31:00+0000",
+     "permalink": "https://www.instagram.com/reel/DgtMD4bTcda/",
+     "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·엔 817.66원 · 노도강 월세 18.3% 💰",
+     "tag": "💰 머니",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 26,
+      "reach": 26,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1553,
+      "ig_reels_video_view_total_time": 40389,
+      "reels_skip_rate": 96
+     }
+    },
+    {
+     "id": "17903089113396081",
+     "type": "REELS",
+     "timestamp": "2026-12-08T23:30:18+0000",
+     "permalink": "https://www.instagram.com/reel/DgtL_-5As4L/",
+     "first_line": "[🩺 헬스] 독감 외래 1,000명당 48.2명 · 비대면진료 12월 24일 시행 · 재택 재활 회당 1만 500원 🩺",
+     "tag": "🩺 헬스",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 27,
+      "reach": 25,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1052,
+      "ig_reels_video_view_total_time": 26308,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "18001414524022538",
+     "type": "REELS",
+     "timestamp": "2026-12-08T01:54:54+0000",
+     "permalink": "https://www.instagram.com/reel/Dgq3um8zGiq/",
+     "first_line": "[AI·테크] AI 기업이 찾은 암호 약점, 양자내성암호 전환 목표 2027~2031년 · TSMC 애리조나 1,000억 달러 추가 · 아마존 ",
+     "tag": "AI·테크",
+     "variant": "short",
+     "opening": "static",
+     "metrics": {
+      "views": 14,
+      "reach": 11,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1213,
+      "ig_reels_video_view_total_time": 13345,
+      "reels_skip_rate": 90.9
+     }
+    },
+    {
+     "id": "17906535048377193",
+     "type": "FEED",
+     "timestamp": "2026-12-07T23:35:49+0000",
+     "permalink": "https://www.instagram.com/p/Dgqn2PcGvB1/",
+     "first_line": "[🩺 헬스] 독감 외래 1,000명당 48.2명·입원 1,356명 · 비대면진료 12월 24일 시행 · 재택 재활 회당 1만 500원",
+     "metrics": {
+      "views": 15,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139890373718695",
+     "type": "FEED",
+     "timestamp": "2026-12-07T23:35:04+0000",
+     "permalink": "https://www.instagram.com/p/DgqnwyCGr_w/",
+     "first_line": "[💰 머니] 연말정산 카드 3만 9,600원 vs 연금저축 13만 2,000원 · 원·달러 1,314.4원 · 노도강 월세 144만 6,000원",
+     "metrics": {
+      "views": 18,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18106116569637319",
+     "type": "FEED",
+     "timestamp": "2026-12-06T20:58:16+0000",
+     "permalink": "https://www.instagram.com/p/DgnxBc8G6xr/",
+     "first_line": "[AI·테크] 오픈AI·앤트로픽이 찾은 암호 약점, 클라우드플레어 양자내성암호 전환 2027년으로 · TSMC 애리조나 1,000억 달러 추가 ",
+     "metrics": {
+      "views": 20,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18114823502625556",
+     "type": "REELS",
+     "timestamp": "2026-12-06T20:24:45+0000",
+     "permalink": "https://www.instagram.com/reel/DgntJvYh5Vd/",
+     "first_line": "[우주·과학] 빛을 내지 않는 블랙홀을 별의 흔들림으로 찾았다 — 가이아 4차 데이터의 '잠자는 블랙홀' 26개",
+     "tag": "우주·과학",
+     "variant": "short",
+     "opening": "motion",
+     "metrics": {
+      "views": 134,
+      "reach": 116,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3699,
+      "ig_reels_video_view_total_time": 432861,
+      "reels_skip_rate": 54.7
+     }
+    },
+    {
+     "id": "18200756236459984",
+     "type": "FEED",
+     "timestamp": "2026-12-05T21:03:11+0000",
+     "permalink": "https://www.instagram.com/p/DglMzqzIBpQ/",
+     "first_line": "[우주·과학] 별 20억 개 지도 속에서 — 가이아 4차 데이터가 찾은 '잠자는 블랙홀' 26개, 가장 가까운 건 650광년 🔭",
+     "metrics": {
+      "views": 14,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18143317360722971",
+     "type": "FEED",
+     "timestamp": "2026-12-03T21:45:01+0000",
+     "permalink": "https://www.instagram.com/p/DggH_IaCZNc/",
+     "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(12/5~6)에 쓸 카드만 모았어요 · 대구크리스마스페어 6일까지 · 토 ",
+     "metrics": {
+      "views": 20,
+      "reach": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0
+     }
     }
-   ]
+   ],
+   "errors": [],
+   "username": "hannun.brief",
+   "account_type": "MEDIA_CREATOR",
+   "followers": 8,
+   "posts": 162
   },
   {
    "account": "sports",
-   "checked_at": "2026-12-27T07:29:43.970542Z",
+   "checked_at": "2026-12-28T08:28:34.357101Z",
    "media": [],
    "errors": [
     {
@@ -26,7 +563,7 @@
      "http": 400,
      "code": 190,
      "subcode": 0,
-     "message": "Error validating access token: Session has expired on Saturday, 19-Dec-26 23:13:11 PST. The current time is Saturday, 26-Dec-26 23:29:44 PST."
+     "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
    ]
   }
