@@ -4190,5 +4190,130 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18004373388066351": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-27T12:13:35+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 28.1,
+  "first_line": "[우주·과학] 약 1,500광년 밖 오리온의 아기 행성 STORM 58 — 웹 망원경이 찾은 태양계 밖 위성 후보 셋, 나이 약 100만 년",
+  "metrics": {
+   "views": 131,
+   "reach": 113,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3042,
+   "ig_reels_video_view_total_time": 343807,
+   "reels_skip_rate": 72.6
+  }
+ },
+ "main:18123834590465900": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-27T12:04:26+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 28.3,
+  "first_line": "[우주·과학] 행성은 6,000개 넘게 찾았는데 위성은 확정 0개 — 웹 망원경이 약 1,500광년 밖 오리온 성운의 아기 행성 STORM 58",
+  "metrics": {
+   "views": 7,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18118715777582278": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-27T08:37:20+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 31.7,
+  "first_line": "[📺 OTT·게임·웹툰] 천천히 강렬하게 넷플릭스 비영어 쇼 2위·300만 · 기프트 6회 전국 7.4% · 해리 포터 드라마 12/25 쿠팡플",
+  "metrics": {
+   "views": 8,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18363104143219085": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-27T08:36:32+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 31.7,
+  "first_line": "[문화] 〈둠스데이〉 22일 누적 311만 명 · '마리 앙투아네트 스타일' 190여 건 · 〈호두까기인형〉 12/27까지 — 12월 23일 문",
+  "metrics": {
+   "views": 6,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18120943973018487": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-27T08:35:34+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 31.7,
+  "first_line": "[🩺 헬스] 비대면진료 24일 정식 시행·초진 7일 처방 · 독감 외래 48.6명 · 메르스 접촉자 367명",
+  "metrics": {
+   "views": 11,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:17958019134343384": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-27T08:34:49+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 31.8,
+  "first_line": "[💰 머니] 4대 은행 새 주담대 47.8%가 5년 고정형 · 저축은행 6개월 예금 3.21% > 3년 3.13% · 1월 국민연금 10%",
+  "metrics": {
+   "views": 13,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ },
+ "main:18001196843868136": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-27T08:33:59+0000",
+  "snapshot_utc": "2026-12-28T16:20:27Z",
+  "age_h": 31.8,
+  "first_line": "[우주·과학] 우주 나이 4억 4,000만 년 은하 '헤베' — 웹 망원경이 찾은, 거의 수소와 헬륨만으로 빛나는 첫 세대 별의 흔적",
+  "metrics": {
+   "views": 45,
+   "reach": 40,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2398,
+   "ig_reels_video_view_total_time": 98354,
+   "reels_skip_rate": 87.5
+  }
  }
 }
