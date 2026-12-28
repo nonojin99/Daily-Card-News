@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="데일리 브리프 — 2026.12.29">
+<meta property="og:description" content="미국, 쿠바 아바나항 공습 · 쿠바 단교 선언 · 코스피 2.05% 급락 · 트럼프 대중 칩 법안 '서명 안 하지만 막지 않겠다' · 헌재 대법원장 탄핵심판 9인 체제로 · 카카오클라우드 관리자 계정 탈취 · 검찰총장 후보 4명">
+<meta property="og:type" content="article">
+<title>Daily Brief — 2026.12.29</title>
+
+  :root{
+    --ink:#1a1a18; --muted:#6b6b66; --faint:#9a9a94;
+    --line:#e6e4dd; --bg:#faf9f6; --card:#ffffff;
+    --accent:#3d5a4c; --accent-soft:#eef2ee;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;line-height:1.6;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 0 96px}
+  header{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-family:'Noto Serif KR','Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.02em}
+  .masthead-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;flex-wrap:wrap;gap:8px}
+  .date{font-family:'Noto Serif KR','Newsreader',serif;font-size:19px;color:var(--muted)}
+  .count{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .lede{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:17px;line-height:1.5;color:var(--muted);margin-top:22px;font-style:italic}
+  .section-rule{display:flex;align-items:center;gap:14px;margin:52px 0 22px}
+  .section-rule .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;white-space:nowrap}
+  .section-rule .bar{flex:1;height:1px;background:var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-bottom:16px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+  .card:hover{border-color:#cfcdc4;transform:translateY(-1px)}
+  .hanja{position:absolute;top:-14px;right:2px;font-family:'Noto Serif KR',serif;font-size:100px;font-weight:900;color:var(--accent);opacity:.055;line-height:1;pointer-events:none;user-select:none}
+  .card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .topic{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:20px}
+  .card h2{font-family:'Noto Serif KR','Newsreader',serif;font-weight:600;font-size:23px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+  .summary{font-size:15.5px;color:#33332f;margin-bottom:16px}
+  .summary p + p{margin-top:11px}
+  .spec{list-style:none;margin:6px 0 14px;padding:0;border-top:1px solid var(--line)}
+  .spec li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .spec .k{flex:0 0 118px;font-weight:600;color:var(--accent)}
+  .timeline{list-style:none;margin:4px 0 16px;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#33332f}
+  .timeline .when{flex:0 0 100px;font-weight:600;color:var(--accent)}
+  .insight{border-left:2.5px solid var(--accent);padding:11px 0 11px 16px;margin-bottom:14px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0}
+  .insight .tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
+  .insight p{font-size:14px;color:#2c2c28;line-height:1.5}
+  .source{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+  .source:hover{color:var(--accent);border-color:var(--accent)}
+  .source::after{content:"↗";font-size:11px}
+  .ref-note{display:inline-block;font-size:11px;color:var(--faint);margin-left:10px;font-style:italic}
+  .correction{background:#fbf3e2;border:1px solid #e8d9b5;border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:13.5px;color:#7a5a1a;line-height:1.6}
+  .correction strong{color:#6a4d12}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--faint);line-height:1.7}
+  footer .pipe{color:var(--accent);font-weight:600}
+  @media (max-width:520px){.wrap{padding:44px 0 72px}.card{padding:22px 20px}.spec .k{flex:0 0 96px}.timeline .when{flex:0 0 86px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ── 시각화 (2026-10-01 도입) ──────────────────────────────────────────
+     [계열색] 브리프 액센트와 분리한다. 액센트 #3d5a4c 는 채도 0.042 라
+     데이터 색으로 쓰면 회색으로 읽혀 계열 구분이 안 된다(팔레트 검증 FAIL).
+     아래 2색은 흰 카드면 기준 전 항목 PASS — 명도대역 · 채도하한 ·
+     색각분리 protan ΔE 18.9 / tritan 26.2 · 정상시야 ΔE 25.3 · 대비 3:1↑.
+     [상태색] 스테퍼는 계열색을 쓰지 않는다. 계열색을 상태 표시에 재사용하면
+     "주황 = 전년동월비"와 "주황 = 현재 단계"가 한 브리프 안에서 충돌한다.
+     상태는 액센트 + 회색(강조/비강조)으로만 표현한다. */
+  .chart{--s1:#2f6d9e;--s2:#c06a24;--cv-hair:#e6e4dd;--cv-rule:#b9b7ad;--cv-off:#cfcdc4;
+         margin:2px 0 18px}
+  .chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+        font-weight:600;color:var(--faint);margin-bottom:9px}
+  .cv{width:100%;height:auto;display:block;overflow:visible}
+  .cv-bar{fill:var(--s1)}
+  .cv-bar.cv-s1,.cv-dot.cv-s1{fill:var(--s1)}
+  .cv-bar.cv-s2,.cv-dot.cv-s2{fill:var(--s2)}
+  .cv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .cv-line.cv-s1{stroke:var(--s1)} .cv-line.cv-s2{stroke:var(--s2)}
+  .cv-dot{stroke:var(--card);stroke-width:2}          /* 면색 링 — 겹칠 때 분리 */
+  .cv-grid,.cv-axis{stroke:var(--cv-hair);stroke-width:1}
+  .cv-zero,.cv-base{stroke:var(--cv-rule);stroke-width:1}
+  .cv-t,.cv-ax{font-family:'Inter',sans-serif;font-size:11px;fill:var(--faint)}
+  .cv-ax{font-variant-numeric:tabular-nums}
+  .cv-cat{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;fill:var(--muted)}
+  .cv-val{font-family:'Inter',sans-serif;font-size:12.5px;font-weight:600;fill:#33332f;
+        font-variant-numeric:tabular-nums}            /* 값은 텍스트 토큰 — 계열색 금지 */
+  .cv-mid{text-anchor:middle}
+  .cv-legend{display:flex;gap:16px;margin-bottom:10px;flex-wrap:wrap}
+  .cv-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .cv-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .cv-legend .k1 i{background:var(--s1)} .cv-legend .k2 i{background:var(--s2)}
+  .cv-note{font-size:11.5px;color:var(--faint);margin-top:9px;font-style:italic;line-height:1.55}
+  /* 스테퍼 — 상태는 액센트/회색만 */
+  .cv-stepdot{stroke:var(--card);stroke-width:2}
+  .cv-st-done,.cv-st-now{fill:var(--accent)}
+  .cv-st-next{fill:var(--cv-off)}
+  .cv-step-done{stroke:var(--accent);stroke-width:2}
+  .cv-steplab-ring{fill:none;stroke:var(--accent);stroke-width:1;opacity:.32}
+  .cv-st-done-t,.cv-st-now-t{fill:#33332f} .cv-st-next-t{fill:var(--faint)}
+  /* SVG 텍스트는 viewBox 와 함께 축소된다. 좁은 화면에서는 user unit 을 키워
+     화면상 크기를 유지한다(390px 뷰포트에서 축척 약 0.48). */
+  @media (max-width:560px){
+    .cv-t,.cv-ax{font-size:20px} .cv-cat{font-size:21px} .cv-val{font-size:22px}
+  }
+  /* ── 오디오 (2026-10-11 도입) — 낭독 원고는 <details>, 재생기는 Actions 가 삽입. JS 없음 ── */
+  .audio-player{display:flex;flex-direction:column;gap:8px;margin:14px 0 14px}
+  .audio-player .label{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--accent)}
+  .audio-player audio{width:100%;height:40px}
+  .audio-script{margin:0 0 6px;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:var(--card)}
+  .audio-script summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .audio-script p{font-size:14px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+  /* ── 서울 날씨 한 줄 (2026-10-11 도입) ── */
+  .weather{margin:14px 0 0;padding:9px 14px;border-radius:10px;background:var(--accent-soft);font-size:14px;color:var(--ink);line-height:1.6}
+  .weather .wx-note{display:inline-block;margin-left:6px;font-size:11.5px;color:var(--faint)}
+  .weather .wx-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>
+<body><div class="wrap">
+  <header>
+    <div class="kicker">Daily Brief · 데일리 브리프</div>
+    <h1>미국, 쿠바 아바나항 공습 — 쿠바는 단교 선언, 코스피는 美 반도체 규제 우려에 2% 급락</h1>
+    <div class="masthead-meta">
+      <span class="date">2026년 12월 29일 화요일</span>
+      <span class="count">6 Picks · 분야별</span>
+    </div>
+    <p class="weather">☀ 서울 · 최저 -6° 최고 2° · 비·눈 소식 없음 <span class="wx-note">⚠ 변동 가능 · <a href="https://www.ajunews.com/view/20261228181652007">아주경제 12/28 18:19</a> · <a href="https://edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01672806645683440">이데일리 12/29 05:00</a></span></p>
+    <p class="lede">미군이 쿠바 아바나항의 군사시설과 해군 조선소를 공습했고, 쿠바는 미국과의 외교관계 단절을 선언했습니다. 우리 정부는 쿠바 전역 여행경보를 출국권고로 올렸습니다. 코스피는 미국의 대중 반도체 규제 우려 속에 2.05% 내렸고, 트럼프 대통령은 그 수출통제법에 서명하지 않되 막지도 않겠다고 했습니다. 헌재는 대법원장 탄핵심판을 재판관 회피 없이 진행하기로 했고, 카카오클라우드에서는 관리자 계정이 탈취됐습니다. 검찰총장 후보는 4명으로 좁혀졌습니다.</p>
+  </header>
+  <details class="audio-script">
+    <summary>🎧 낭독 원고 보기</summary>
+    <p>12월 29일 화요일, 데일리 브리프입니다. 오늘은 여섯 가지 소식을 전해 드립니다.</p>
+    <p>미국이 쿠바를 직접 공습했습니다. 미군 F-35 전투기가 현지시간 28일 새벽 아바나항의 군사시설과 해군 조선소를 공격했고, 트럼프 대통령은 폭탄 32발을 썼다고 밝혔습니다. 쿠바 대통령은 부상자가 1명이라고 발표했습니다. 쿠바 외무장관은 같은 날 미국과의 외교관계 단절을 선언했습니다. 외교부는 어젯밤 8시부터 쿠바 전역의 여행경보를 출국권고로 올렸고, 교민 20여 명의 피해는 현재까지 없다고 밝혔습니다. 미 당국자들은 작전이 제한적이었고 추가 공습 계획은 없다고 밝혔습니다.</p>
+    <p>코스피가 어제 2.05% 내린 5,139.09에 마감했습니다. 미국의 대중 반도체 규제 우려 속에 SK하이닉스가 3.74%, 삼성전자가 2.72% 내렸고, 현대차는 4.75% 떨어졌습니다. 개인이 2조 원대를 순매도했고, 외국인과 기관은 순매수했습니다. 코스닥은 0.06% 올라 강보합이었습니다.</p>
+    <p>트럼프 대통령이 대중 반도체 수출통제법에 서명하지 않겠다고 밝혔습니다. 지난주 서명하겠다던 입장을 뒤집고, 잘못된 법안이며 중국과의 관계에 큰 피해를 준다고 썼습니다. 다만 거부권은 쓰지 않고 법안이 진행되도록 두겠다고 해, 1월 1일 자정이 지나면 서명 없이 법률로 확정될 예정입니다. 대만을 중국으로 부른 듯한 표현에는 대만 외교부가 반박했습니다.</p>
+    <p>헌법재판소가 조희대 대법원장 탄핵심판을 재판관 회피 없이 지금의 9인 체제로 진행하기로 했습니다. 대법원장 측은 김상환 소장과 오영준 재판관의 회피를 요구했지만 받아들여지지 않았습니다. 오늘 오후 첫 변론준비기일이 열립니다. 대학가에서는 탄핵소추를 규탄하는 학생총회가 이어져, 뉴스1 집계로 41개 대학이 규탄안을 가결했습니다.</p>
+    <p>카카오클라우드에서 관리자 계정이 탈취된 정황이 드러났습니다. 지난 24일 밤 외부 접근으로 아이디와 비밀번호, 인증 키가 새 나갔고, 일방향 암호화한 비밀번호 일부가 풀린 정황도 있어 해당 비밀번호를 모두 초기화했습니다. 이달 네이버클라우드, 지난달 NHN클라우드에 이어 국내 클라우드 침해가 잇따르고 있습니다. 교보증권에서도 고객과 임직원 정보가 유출됐습니다.</p>
+    <p>이재명 정부 첫 검찰총장 후보가 4명으로 좁혀졌습니다. 이정현 직무대행과 박철우 서울중앙지방공소청장, 여운국 전 공수처 차장, 판사 출신 성창익 변호사입니다. 법무부 장관이 한 명을 제청하면 국회 인사청문을 거치게 되고, 임명되면 1년 5개월 넘게 이어진 총장 공백이 끝납니다.</p>
+    <p>끝으로 오늘 서울 날씨입니다. 아침 최저 영하 6도, 낮 최고 영상 2도로 맑고 춥겠습니다. 비나 눈 소식은 없지만, 눈이 쌓인 곳은 빙판길에 주의하세요.</p>
+    <p>이상으로 오늘의 데일리 브리프를 마칩니다. 자세한 내용과 출처는 카드에서 확인하세요.</p>
+  </details>
+
+  <div class="section-rule"><span class="label">World — 미국·쿠바</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">爆</span>
+    <div class="card-top"><span class="topic">아바나항 · 외교부</span></div>
+    <h2>미국, 쿠바 아바나항 군사시설·조선소 공습 — 쿠바는 미국과 단교 선언, 정부는 쿠바 전역 '출국권고'</h2>
+    <div class="summary">
+      <p>미군 F-35가 미 동부시간 28일 오전 2시 아바나항의 군사시설과 해군 조선소를 공격했다. 미 남부사령부가 작전을 주도했고, 미 당국자들은 수중·공중 드론을 보관하던 창고 4곳도 타격했다고 전했다(CBS). 트럼프 대통령은 폭스뉴스 인터뷰에서 폭탄 <strong>32발</strong>을 썼다고 밝혔고(CBS·경향신문), 디아스카넬 쿠바 대통령은 부상자 1명을 발표했다(CBS·알자지라).</p>
+      <p>브루노 로드리게스 쿠바 외무장관은 같은 날 기자회견에서 미국 정부와의 외교관계 단절을 선언했다(알자지라). 미 당국자들은 작전이 제한적이며 추가 공습 계획은 없다고 밝혔다(CBS). 외교부는 28일 오후 8시부터 쿠바 전역 여행경보를 특별여행주의보(2.5단계)에서 출국권고(3단계)로 올렸고, 체류 교민은 20여 명이며 현재까지 파악된 피해는 없다고 밝혔다(경향신문).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">공습</span><span>미 동부 28일 02시 · F-35 · 아바나항 군사시설·해군 조선소 · 드론 창고 4곳(미 당국자)</span></li>
+      <li><span class="k">규모·피해</span><span>폭탄 32발(트럼프) · 부상 1명(쿠바 대통령) · 사망 보도 없음</span></li>
+      <li><span class="k">쿠바 대응</span><span>로드리게스 외무장관, 미국과 외교관계 단절 선언</span></li>
+      <li><span class="k">한국</span><span>28일 20시 쿠바 전역 2.5단계 → 3단계(출국권고) · 교민 20여 명, 현재까지 피해 없음</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Context · 맥락 읽기</span>
+      <p>공습 당사국이 바로 외교 단절까지 선언하면서 대화 창구가 공식적으로 닫혔다. 미 당국자들은 추가 공습 계획이 없다고 했지만 상황이 급변하고 있는 만큼, 쿠바 체류 중이거나 여행을 계획한 사람은 외교부 안내를 기준으로 움직이는 게 안전하다. 피해 집계는 아직 쿠바 정부 발표(부상 1명)뿐이다.</p>
+    </div>
+    <a class="source" href="https://www.cbsnews.com/news/cuba-us-military-strikes/">CBS — 공습 경과</a>  <a class="source" href="https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks">알자지라 — 단교 선언·트럼프 경고</a>  <a class="source" href="https://www.khan.co.kr/article/202612282131035/">경향신문 — 폭탄 32발</a>  <a class="source" href="https://www.khan.co.kr/article/202612282027001">경향신문 — 여행경보 상향</a>
+    <span class="ref-note">CBS(12/28 02:17 EST 첫 게시)·알자지라(12/28)·경향신문(12/28 20:27·21:31) · 폭탄 32발은 트럼프 발언(CBS·경향 일치) · 부상 1명은 쿠바 발표 · 추가 공습 계획 없음은 미 당국자 발언(CBS) · 여행경보는 경향 단일 · 전쟁 사건이라 AI 그림 없음 (확인 2026-12-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">미국, 쿠바 아바나항 공습<br>쿠바는 단교 선언</p>
+      <p class="cn-s">미군 F-35가 아바나항 군사시설과 조선소를 공습했고, 트럼프는 폭탄 32발을 썼다고 했어요. 정부는 쿠바 전역 여행경보를 출국권고로 올렸어요.</p>
+      <p class="cn-steps" data-now="3">28일 미군 공습|28일 쿠바 단교|28일 출국권고</p>
+      <p class="cn-note">부상 1명(쿠바 발표) / 교민 20여 명, 현재까지 피해 없음</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Market — 증시</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">落</span>
+    <div class="card-top"><span class="topic">유가증권시장 · 개인 매도</span></div>
+    <h2>코스피 2.05% 급락해 5,139.09 — 美 대중 반도체 규제 우려에 SK하이닉스·삼성전자 약세, 개인 2조 원대 순매도</h2>
+    <div class="summary">
+      <p>28일 코스피는 전 거래일보다 107.34포인트(<strong>2.05%</strong>) 내린 5,139.09에 거래를 마쳤다(뉴스핌·아주경제). 뉴스1은 미국의 대중 반도체 규제 우려와 미중 갈등 고조 우려를 하락 배경으로 들었다. 시가총액 상위주 가운데 현대차가 4.75%, SK하이닉스가 3.74%, SK스퀘어가 3.36%, 삼성전자가 2.72% 내렸다(뉴스핌). 코스닥은 0.06% 오른 737.70으로 강보합이었다(뉴스핌·아주경제).</p>
+      <p>수급은 개인이 팔고 외국인·기관이 샀다. 개인 순매도는 장 마감 직후 기사(뉴스핌·아주경제) 2조 2,036억 원, 뉴스1 2조 1,699억 원으로 집계 시점에 따라 달랐다. 뉴스1은 배당을 받을 수 있는 마지막 거래일에 개인이 삼성전자를 7,060억 원어치 순매도했다고 전했다.</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">코스피</span><span>5,139.09 · −107.34p(−2.05%)</span></li>
+      <li><span class="k">코스닥</span><span>737.70 · +0.06%</span></li>
+      <li><span class="k">종목 하락률</span><span>현대차 4.75% · SK하이닉스 3.74% · SK스퀘어 3.36% · 삼성전자 2.72%</span></li>
+      <li><span class="k">수급</span><span>개인 2조 원대 순매도(매체별 2조 1,699억~2조 2,036억) · 외국인·기관 순매수</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Marketing View · 마케터의 시선</span>
+      <p>지수를 끌어내린 건 반도체 대형주였지만 코스닥은 오히려 강보합이었다. 개인의 대량 매도가 배당 마지막 날과 겹쳤다는 점도 눈여겨볼 대목이다. 연말 소비·투자 심리를 다루는 콘텐츠라면 '증시 급락'보다 '반도체 대형주 쏠림의 반작용'으로 짚는 편이 정확하다.</p>
+    </div>
+    <a class="source" href="https://www.newspim.com/news/view/20261228000911">뉴스핌 — 종가·수급·종목</a>  <a class="source" href="https://www.ajunews.com/view/20261228155229420">아주경제 — 종가 교차 확인</a>  <a class="source" href="https://www.news1.kr/finance/market-exr/6400522">뉴스1 — 하락 배경</a>  <a class="source" href="https://www.news1.kr/finance/market-exr/6400554">뉴스1 — 개인 삼성전자 매도</a>
+    <span class="ref-note">뉴스핌(12/28 15:59)·아주경제(12/28 15:56)·뉴스1(12/28 16:14·17:32) · 종가·지수 등락률은 뉴스핌·아주경제 일치(뉴스1은 2.05%만) · 삼성·하이닉스 하락률은 뉴스핌·뉴스1(반올림) 일치 · 현대차·SK스퀘어는 뉴스핌 단일 · 개인 순매도는 집계 시점별로 달라 '2조 원대' · 환율은 상승 폭이 매체별로 달라 뺌 (확인 2026-12-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">반도체 규제 우려에<br>코스피 하루 2% 뚝</p>
+      <p class="cn-s">어제 코스피가 5,139.09로 마감했어요. SK하이닉스·삼성전자가 함께 내렸고, 개인이 2조 원대를 팔았어요. 코스닥은 0.06% 올라 강보합이었어요.</p>
+      <p class="cn-bars" data-unit="%" data-hl="2">현대차:4.75|SK하이닉스:3.74|SK스퀘어:3.36|삼성전자:2.72</p>
+            <p class="cn-note">28일 종목별 하락률(%) / 외국인·기관은 순매수</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Trade — 반도체 규제</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">芯</span>
+    <div class="card-top"><span class="topic">수출통제현대화법 · 대만 외교부</span></div>
+    <h2>트럼프, 대중 반도체 수출통제법 "서명 안 하지만 막지도 않겠다" — 거부권 안 쓰면 1월 1일 자정 넘어 법률로</h2>
+    <div class="summary">
+      <p>트럼프 대통령은 27일 트루스소셜에 수출통제현대화법을 "잘못된 법안(misguided Legislation)"이라 부르며 "중국과의 관계에 심각한 피해를 준다"고 쓰고, 서명하지 않되 법안이 진행되도록 두겠다고 밝혔다(CBS). 지난주 서명하겠다던 입장을 뒤집은 것이다(한국경제). 이 법은 상원 만장일치에 이어 하원도 통과했고, 양원 모두 거부권을 무력화할 수 있는 다수였다(CBS).</p>
+      <p>한국경제는 1월 1일 밤 12시까지 거부권을 행사하지 않으면 서명 없이 법률로 확정된다고 전했다. 트럼프 대통령은 중국이 농축산물 구매를 늘리려던 계획이 "이제 모두 끝났다(DEAD)"고도 했다(CBS·한국경제). 그가 "거의 모든 칩은 중국(대만!)에서 만들어진다"고 쓰자, 대만 외교부는 "대만산은 대만산"이라며 잘못된 발언이라고 반박했다(알자지라).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">입장</span><span>서명 안 함 · 거부권도 안 씀 → 법안 진행 허용(27일 트루스소셜)</span></li>
+      <li><span class="k">의회</span><span>상원 만장일치 · 하원 통과 · 양원 모두 거부권 무력화 가능 다수</span></li>
+      <li><span class="k">확정 기한</span><span>1월 1일 밤 12시까지 거부권 없으면 서명 없이 법률(예정)</span></li>
+      <li><span class="k">대만 반박</span><span>"made in Taiwan means made in Taiwan"(대만 외교부)</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Marketing View · 마케터의 시선</span>
+      <p>대통령이 반대 의사를 밝혔는데도 법은 그대로 확정되는 드문 구도다. 의회 표결이 거부권을 넘을 만큼 압도적이었기 때문이다. 반도체 공급망에 걸친 기업이라면 '대통령이 반대했으니 완화될 것'이라는 기대보다, 확정 이후 시행 세부안을 기준으로 계획을 짜는 게 맞다.</p>
+    </div>
+    <a class="source" href="https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/">CBS — 트럼프 글·의회 표결</a>  <a class="source" href="https://www.hankyung.com/article/2026122865561">한국경제 — 확정 기한·입장 번복</a>  <a class="source" href="https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china">알자지라 — 대만 반박</a>
+    <span class="ref-note">CBS(12/27 17:43 EST)·한국경제(12/28 17:35, 수정 12/29 00:55)·알자지라(12/28) · 첫 보도는 28일 아침으로 창구 직전이지만 25일 '서명 예고'를 뒤집는 새 전개라 넣음 · 대만 외교부 성명은 알자지라 단일 · 법률 확정은 '예정' (확인 2026-12-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">트럼프는 반대해도<br>칩 규제법은 간다</p>
+      <p class="cn-s">서명하겠다던 트럼프가 서명은 안 하되 거부권도 쓰지 않겠다고 했어요. 의회가 압도적으로 통과시킨 법이라 서명 없이 법률이 될 예정이에요.</p>
+      <p class="cn-steps" data-now="2">의회 통과|서명 안 함|1월 1일 기한</p>
+      <p class="cn-note">거부권을 안 쓰면 서명 없이 법률로 확정(예정)</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Law — 헌재·대학가</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">憲</span>
+    <div class="card-top"><span class="topic">헌법재판소 · 대학 학생총회</span></div>
+    <h2>헌재, 대법원장 탄핵심판 '재판관 회피 없이 9인 체제'로 — 오늘 첫 변론준비기일, 대학가 규탄안은 41곳 가결</h2>
+    <div class="summary">
+      <p>헌법재판소는 28일 오후 재판관들이 2시간 10분 동안 논의한 끝에 "특정 재판관 회피 없이 현 재판부 구성대로" 조희대 대법원장 탄핵심판을 진행하기로 했다(경향신문). 뉴스1도 같은 결정을 전했다. 대법원장 측은 김상환 소장(과거 법원행정처장 경력)과 오영준 재판관(배우자가 증인으로 신청됨)의 회피를 요구했다. 헌재는 조기 각하 요청은 따로 판단하지 않았다(경향신문). 29일 오후 3시 첫 변론준비기일은 수명재판관 정형식·정계선이 맡고(파이낸셜뉴스), 방청 신청 경쟁률은 19.6 대 1이었다(뉴스1).</p>
+      <p>대학가에서는 탄핵소추를 규탄하는 학생총회가 이어졌다. 뉴스1 집계로 28일 자정까지 <strong>41개 대학</strong>이 규탄안을 가결했고, 28일 하루에만 16곳이 늘었으며 29일에도 27곳이 총회를 소집했다. 전북대는 1,526명 중 1,455명(95.3%)이 찬성했고, 15년 만에 비상학생총회를 연 카이스트는 94.2%가 찬성했다(경향신문).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">헌재 결정</span><span>28일 · 회피 없이 현 재판부(9인) 구성대로 · 조기 각하 요청은 판단 안 함</span></li>
+      <li><span class="k">준비기일</span><span>29일 오후 3시 · 수명재판관 정형식·정계선 · 방청 경쟁률 19.6:1</span></li>
+      <li><span class="k">학생총회</span><span>41개 대학 가결(28일 자정까지, 뉴스1) · 29일 27곳 소집</span></li>
+      <li><span class="k">찬성률</span><span>전북대 95.3%(1,455/1,526) · 카이스트 94.2%</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Context · 맥락 읽기</span>
+      <p>회피 요구가 받아들여지지 않으면서 심판은 9인 전원으로 진행된다. 다만 헌재가 각하 가능성까지 닫은 것은 아니다. 오늘 준비기일은 쟁점과 증인을 정리하는 절차로, 국회 측이 신청한 증인 32명을 얼마나 채택할지가 첫 관심사다.</p>
+    </div>
+    <a class="source" href="https://www.khan.co.kr/article/202612281822001">경향신문 — 9인 체제 결정</a>  <a class="source" href="https://www.news1.kr/society/court-prosecution/6400824">뉴스1 — 결정·방청 경쟁률</a>  <a class="source" href="https://www.fnnews.com/news/202612271843116619">파이낸셜뉴스 — 준비기일 시각·증인</a>  <a class="source" href="https://www.news1.kr/society/incident-accident/6400939">뉴스1 — 41개 대학 집계</a>  <a class="source" href="https://www.khan.co.kr/article/202612282148001">경향신문 — 전북대</a>  <a class="source" href="https://www.khan.co.kr/article/202612282105001">경향신문 — 카이스트</a>
+    <span class="ref-note">경향신문(12/28 18:22·21:05·21:48)·뉴스1(12/28 19:20, 12/29 00:44)·파이낸셜뉴스(12/27 18:43) · 9인 체제 결정은 두 매체 일치 · 41개 대학은 뉴스1 단일 집계 · 전북대·카이스트 찬성률은 경향 단일 · 준비기일 결과는 아직 없음 (확인 2026-12-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">대법원장 탄핵심판,<br>재판관 9명 그대로</p>
+      <p class="cn-s">헌재가 대법원장 측의 재판관 회피 요구를 받아들이지 않았어요. 오늘 첫 준비기일이 열리고, 규탄안을 가결한 대학은 하루 새 16곳 늘었어요.</p>
+      <p class="cn-vs" data-unit="%">전북대|카이스트 / 찬성률:95.3:94.2</p>
+      <p class="cn-note">28일 자정까지 41개 대학 가결 / 29일 27곳 총회 소집</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">IT — 클라우드 해킹</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">雲</span>
+    <div class="card-top"><span class="topic">카카오클라우드 · 교보증권</span></div>
+    <h2>카카오클라우드 관리자 계정 탈취, 비밀번호 일부 해독 정황 — 네이버·NHN 이어 클라우드 침해 잇따라, 교보증권도 유출</h2>
+    <div class="summary">
+      <p>카카오클라우드는 지난 24일 오후 8시 16분께 외부에서 비정상적으로 접근해 관리자 계정을 탈취한 정황을 포착했다. 이메일 주소(ID)·사용자명·비밀번호와 액세스키·시크릿키 같은 인증정보가 유출된 정황이 있고, 일방향 암호화로 저장한 비밀번호 일부가 해독된 정황도 있어 해당 비밀번호를 모두 초기화했다(지디넷코리아·뉴스1). 한국인터넷진흥원에 신고했고, 정확한 원인과 피해 범위는 조사 중이다(지디넷코리아).</p>
+      <p>앞서 네이버클라우드에서는 22일 공공기관용 관리형 쿠버네티스(NKS)에 비정상 접근이 있었고, NHN클라우드는 지난달 침해사고를 겪었다(지디넷코리아). 두 달 사이 국내 클라우드 3곳에서 침해가 드러난 셈이다. 교보증권에서는 25일 로그인 없이 쓰는 홈페이지 조회 서비스에 반복 접근이 있었고, 고객 857명과 임직원 135명 등 <strong>992명</strong>의 이름·전화번호·주소 등이 유출됐다(뉴스1·MTN).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">카카오클라우드</span><span>24일 20:16께 관리자 계정 탈취 정황 · ID·비밀번호·액세스키 유출 정황 · 비밀번호 일부 해독 → 전부 초기화</span></li>
+      <li><span class="k">앞선 사고</span><span>네이버클라우드 22일 NKS 비정상 접근 · NHN클라우드 지난달 침해</span></li>
+      <li><span class="k">교보증권</span><span>25일 비로그인 조회 서비스 반복 접근 · 고객 857명 + 임직원 135명</span></li>
+      <li><span class="k">조치</span><span>카카오: KISA 신고·인증정보 폐기·교체 권고 · 교보: 신고·개별 통지</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Marketing View · 마케터의 시선</span>
+      <p>클라우드 사고는 한 회사의 유출로 끝나지 않는다. 그 위에 서비스를 올린 고객사의 인증 키까지 함께 흔들리기 때문이다. 카카오클라우드를 쓰는 팀이라면 공지를 기다리기보다 액세스키·시크릿키를 먼저 새로 발급하는 게 우선이다.</p>
+    </div>
+    <a class="source" href="https://zdnet.co.kr/view/?no=20261228181612">지디넷코리아 — 카카오클라우드·앞선 사고</a>  <a class="source" href="https://www.news1.kr/it-science/security-hacking/6400814">뉴스1 — 카카오클라우드 교차 확인</a>  <a class="source" href="https://www.news1.kr/finance/general-stock/6400770">뉴스1 — 교보증권</a>  <a class="source" href="https://news.mtn.co.kr/article/2026122815571499713">MTN — 교보증권 경위</a>
+    <span class="ref-note">지디넷코리아(12/28 18:18, 수정 21:41)·뉴스1(12/28 18:43·18:59)·MTN(12/28 17:36) · 카카오 유출 항목·초기화는 두 매체 일치 · 접근 시각·네이버·NHN 사례는 지디넷 단일 · 교보증권 992명은 두 매체 일치 (확인 2026-12-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">카카오클라우드까지,<br>관리자 계정 뚫렸다</p>
+      <p class="cn-s">24일 밤 외부 접근으로 관리자 계정이 탈취된 정황이 나왔어요. 비밀번호 일부가 풀린 정황이 있어 모두 초기화했고, 피해 범위는 조사 중이에요.</p>
+      <p class="cn-num">3곳|이달·지난달 침해가 드러난 국내 클라우드</p>
+      <p class="cn-note">네이버(22일)·NHN(지난달)·카카오(24일) / 교보증권도 고객·임직원 정보 유출</p>
+    </div>
+  </article>
+
+  <div class="section-rule"><span class="label">Law — 검찰총장</span><span class="bar"></span></div>
+  <article class="card">
+    <span class="hanja" aria-hidden="true">檢</span>
+    <div class="card-top"><span class="topic">검찰총장후보추천위원회 · 과천</span></div>
+    <h2>이재명 정부 첫 검찰총장 후보 4명 압축 — 판사 출신 2명 포함, 임명되면 1년 5개월 공백 끝나</h2>
+    <div class="summary">
+      <p>검찰총장후보추천위원회는 28일 오후 3시 과천에서 회의를 열고 이정현 총장 직무대행(공소청 차장), 박철우 서울중앙지방공소청장, 여운국 전 공수처 차장, 성창익 변호사(전 판사) 등 4명을 추천했다(경향신문). 이정현·박철우는 검사 출신, 여운국·성창익은 판사 출신이다(뉴스1).</p>
+      <p>이용철 법무부 장관이 이 가운데 1명을 제청하면 대통령이 결격 여부를 확인하고 국회에 인사청문을 요청한다. 새 총장이 임명되면 지난해 7월 심우정 전 총장 퇴임 뒤 <strong>1년 5개월</strong> 넘게 이어진 총장 공백이 해소된다. 천거를 두 차례 받은 것은 추천위 제도 도입 이후 처음이다(경향신문).</p>
+    </div>
+    <ul class="spec">
+      <li><span class="k">후보</span><span>이정현 · 박철우(검사 출신) · 여운국 · 성창익(판사 출신)</span></li>
+      <li><span class="k">절차</span><span>장관 1명 제청 → 대통령 결격 확인 → 국회 인사청문</span></li>
+      <li><span class="k">천거 접수</span><span>1차 10월 14~21일 · 2차 11월 30일~12월 9일</span></li>
+      <li><span class="k">공백</span><span>지난해 7월 심우정 전 총장 퇴임 뒤 1년 5개월여</span></li>
+    </ul>
+    <div class="insight">
+      <span class="tag">Context · 맥락 읽기</span>
+      <p>후보 절반이 검사가 아닌 판사 출신이라는 점이 이번 추천의 특징이다. 아직 장관 제청 전 단계여서 누가 지명될지는 정해지지 않았다. 제청 뒤에도 국회 인사청문을 거쳐야 임명된다.</p>
+    </div>
+    <a class="source" href="https://www.khan.co.kr/article/202612281740011">경향신문 — 후보 4명·절차·공백</a>  <a class="source" href="https://www.news1.kr/society/court-prosecution/6400791">뉴스1 — 후보 출신 교차 확인</a>
+    <span class="ref-note">경향신문(12/28 17:40)·뉴스1(12/28 18:47) · 후보 4명은 두 매체 일치 · 절차·공백 기간·추천 일정은 경향 단일 · 제청은 아직 안 됨 (확인 2026-12-29)</span>
+    <div class="cn" hidden>
+      <p class="cn-t">검찰총장 후보 4명,<br>절반이 판사 출신</p>
+      <p class="cn-s">추천위가 검사 출신 2명과 판사 출신 2명을 추천했어요. 법무부 장관이 1명을 제청하면 대통령이 결격 여부를 확인하고 국회 인사청문을 거쳐요.</p>
+      <p class="cn-steps" data-now="1">4명 추천|장관 제청|결격 확인|인사청문</p>
+      <p class="cn-note">지난해 7월 심우정 전 총장 퇴임 뒤 공백 / 천거를 두 차례 받은 건 처음</p>
+    </div>
+  </article>
+  <footer>
+    <span class="pipe">파이프라인</span> · 리서치 → 편집 → 디테일 포인트 → 디자인 렌더링 → 검토<br>
+    큐레이션: 29일 아침 기준 미국의 쿠바 아바나항 공습과 쿠바의 단교 선언(정부 여행경보 상향 포함), 코스피 2.05% 급락, 트럼프 대통령의 대중 반도체 수출통제법 '서명 없이 허용'(어제까지 추적하던 서명 여부의 새 전개), 헌재의 대법원장 탄핵심판 9인 체제 결정과 대학가 규탄 총회 확산, 카카오클라우드·교보증권 해킹, 검찰총장 후보 4명 압축을 골랐습니다. 미국의 이란 직접 대화 서한(CBS 단일), 핀란드 영공 러시아 미사일(알자지라 단일), 뉴욕증시 28일 종가(국내 마감 기사 확인 전), AI 부정행위 기술사 시험 입건(화제성 대비 우선순위), 29일 본회의 일몰법(결과 전), 수도권 눈 출근길 피해 집계(집계 기사 없음)는 뺐습니다.<br>
+    ☀ 날씨: 서울 최저 -6°는 아주경제·이데일리·뉴스1 일치, 최고 2°는 아주경제·이데일리 일치, 서울 강수 예보 없음(아주경제: 새벽까지 충남서부·전북서부만).<br>
+    📊 도표: 1번 공습→단교→여행경보 단계, 2번 종목별 하락률 막대(%), 3번 법안 경과 단계, 4번 대학별 찬성률 맞대결(%), 5번 클라우드 침해 큰 숫자, 6번 임명 절차 단계입니다. 본문 인라인 도표는 카드 그림과 같은 수치라 따로 만들지 않았습니다. AI 그림은 전쟁·증시·정치·사법·보안 사건 카드라 쓰지 않았습니다.<br>
+    모든 수치는 보도 기준이며 변동될 수 있습니다.
+    <!-- tracker: 2026-12-29
+         [추적 중인 스토리 현재 상태]
+         미-쿠바: 28일 새벽(ET) 아바나항 공습 · 폭탄 32발(트럼프) · 부상 1명 · 쿠바 단교 선언 · 한국 여행경보 3단계(28일 20시) — 추가 공습·사상자·유엔 반응 추적.
+         대중 칩 수출통제법: 트럼프 서명 안 함·거부권도 안 씀 → 1월 1일 자정 넘으면 서명 없이 법률(예정) — 확정·중국 대응 추적.
+         대법원장 탄핵심판: 28일 헌재 '회피 없이 9인 체제' · 29일 15시 첫 변론준비기일(정형식·정계선) — 증인 채택 결과 추적. 대학 규탄 총회 41곳(뉴스1, 28일 자정) · 29일 27곳 소집 · 31일 전국 학생회 대표자 회의.
+         29일 본회의: 일몰 법안 8건 필리버스터 중 — 처리 결과 확인.
+         클라우드 해킹: 카카오(24일)·네이버(22일)·NHN(지난달) — 피해 범위 조사 중, 결과 추적. 삼성 협력사 개인정보위 조사 중. 교보증권 992명.
+         검찰총장: 후보 4명 · 장관 제청 전.
+         코스피: 28일 5,139.09(−2.05%) · 29일 배당락.
+         미-이란: 12/5 서한(밴스·베선트) — CBS 단일, 국내 교차 확인 시 다룰 것.
+         [오늘 다룬 항목] ①미 쿠바 공습·단교 ②코스피 2.05% 급락 ③칩 법안 서명 없이 허용 ④헌재 9인 체제·대학 총회 41곳 ⑤카카오클라우드·교보증권 해킹 ⑥검찰총장 후보 4명
+         [제외] 미-이란 서한(CBS 단일) · 핀란드 러 미사일(단일) · 뉴욕증시 종가(국내 마감 기사 전) · AI 부정행위 기술사 입건(우선순위) · 본회의 결과(전) · 눈 피해 집계(기사 없음) · 원·달러 환율(상승 폭 매체별 불일치) · CBS AMD −13%(타 매체와 불일치)
+         [날씨] 서울 최저 -6°(아주경제 12/28 18:19·이데일리 12/29 05:00·뉴스1 12/28 18:00 일치) · 최고 2°(아주·이데일리) · 서울 강수 없음.
+         [검토 수정] 사실 검증 FAIL 8건 수정(피그스만·트럼프 경고 귀속 삭제, 아바나 시각, 교민 피해 표현, YTN·뉴스1 귀속, 천거 용어, ref-note) · 카드 시각 검토 3회 + 사실 수정 뒤 재확인.
+         [이미지 시도] 전 카드 전쟁·증시·정치·사법·보안 사건 성격이라 AI 금지 · 라이선스 분명한 실제 사진 없음.
+         [reel-opening: 읽는정보] 메인은 앱 전용, 릴스 없음.
+         [리서치 도구] mcp__Firecrawl__* 호출 0회.
+    -->
+  </footer>
+
+</div></body>
+</html>
