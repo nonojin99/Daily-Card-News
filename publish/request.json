@@ -2,20 +2,12 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-29_money-brief",
-   "caption": "captions/2026-12-29_money.txt",
-   "dry_run": "false",
-   "is_ai": "true",
-   "review": "required"
-  },
-  {
-   "kind": "carousel",
-   "media": "cards/2026-12/2026-12-29_health-brief",
-   "caption": "captions/2026-12-29_health.txt",
+   "media": "cards/2026-12/2026-12-30_culture-brief",
+   "caption": "captions/2026-12-30_culture.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/29 화 머니 → 헬스 캐러셀. 실물 검수 2회: 머니 1회차 FAIL 2(카드2 AI 그림 구도 반복·카드6 처마 지붕 → 다시 그림) · 헬스 1회차 FAIL 3(카드5 고기·생선, 카드4 서양식 집 → 다시 그림, 카드3 그림 교체) → 2회차 둘 다 PASS, 캡션 PASS. 승인 review.json(by agent). 12/28 AI 캐러셀 항목은 지난 날짜라 지움. 짧은판 릴스는 publish/evening/2026-12-29_money.json·_health.json(21:07)."
+ "note": "12/30 수 문화 캐러셀(06:00). 실물 검수 1회 PASS(FAIL 0, WARN: 카드3 장구로 그려짐·카드1·2 구도 유사 — 게시 지장 없음), 캡션 PASS. 승인 review.json(by agent). 12/29 머니·헬스 항목은 지난 날짜라 지움. OTT 는 09:30 루틴이 추가."
 }
