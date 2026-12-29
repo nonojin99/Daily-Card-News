@@ -4332,5 +4332,25 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18120643763162222": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-28T12:08:02+0000",
+  "snapshot_utc": "2026-12-29T17:08:01Z",
+  "age_h": 29.0,
+  "first_line": "[AI·테크] AI 비서 앱 주간 이용자 1위 '피클' 268만 명 · 새 클로드는 일부 질문을 옛 모델에 넘긴다 · SK하이닉스 HBM4E 8",
+  "metrics": {
+   "views": 27,
+   "reach": 18,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4476,
+   "ig_reels_video_view_total_time": 80578,
+   "reels_skip_rate": 66.7
+  }
  }
 }
