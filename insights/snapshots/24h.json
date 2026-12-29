@@ -4315,5 +4315,22 @@
    "ig_reels_video_view_total_time": 98354,
    "reels_skip_rate": 87.5
   }
+ },
+ "main:18423670816080133": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-27T21:12:28+0000",
+  "snapshot_utc": "2026-12-29T00:59:35Z",
+  "age_h": 27.8,
+  "first_line": "[AI·테크] AI 비서 앱 주간 이용자 1위 '피클' 268만 명 · 새 클로드 오퍼스 5.6, 사전학습·암호학 질문엔 옛 모델이 답한다 · ",
+  "metrics": {
+   "views": 8,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
