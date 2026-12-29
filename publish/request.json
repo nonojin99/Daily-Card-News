@@ -2,12 +2,20 @@
  "requests": [
   {
    "kind": "carousel",
-   "media": "cards/2026-12/2026-12-28_ai-brief",
-   "caption": "captions/2026-12-28_ai.txt",
+   "media": "cards/2026-12/2026-12-29_money-brief",
+   "caption": "captions/2026-12-29_money.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-29_health-brief",
+   "caption": "captions/2026-12-29_health.txt",
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
   }
  ],
- "note": "12/28 월 AI 캐러셀(카드 4장+표지+출처, 2·3번 AI 개념도). 실물 검수 2회: 1회차 FAIL(맥락 읽기 카드 세레브라스 → 브리프에서 삭제, 카드 4 AI 그림 → 단계 그림) · 2회차 JPG 6장 PASS·캡션 FAIL 1(카드에 없는 사실) → 캡션을 카드 글자에 맞춤. 승인 review.json(by agent). 12/27 과학 릴스 항목은 지난 날짜라 지움. AI 짧은판 릴스는 publish/evening/2026-12-28_ai.json(21:07)."
+ "note": "12/29 화 머니 → 헬스 캐러셀. 실물 검수 2회: 머니 1회차 FAIL 2(카드2 AI 그림 구도 반복·카드6 처마 지붕 → 다시 그림) · 헬스 1회차 FAIL 3(카드5 고기·생선, 카드4 서양식 집 → 다시 그림, 카드3 그림 교체) → 2회차 둘 다 PASS, 캡션 PASS. 승인 review.json(by agent). 12/28 AI 캐러셀 항목은 지난 날짜라 지움. 짧은판 릴스는 publish/evening/2026-12-29_money.json·_health.json(21:07)."
 }

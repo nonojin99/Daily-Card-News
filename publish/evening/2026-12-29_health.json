@@ -1,0 +1,3 @@
+{"requests": [
+  {"kind":"reel","media":"reels/2026-12/2026-12-29_health.mp4","caption":"captions/2026-12-29_health_reel.txt","dry_run":"false","is_ai":"true","ab":"short","review":"required"}
+], "note": "12/29 화 헬스 코너 릴스 — 페이지 전환형 짧은판 8.6초(Actions 생성), 저녁 21:07 게시 · check_reel FAIL 0 · reel-reviewer 2회차 PASS · 첫 장면은 카드1 AI 그림이 새로 생겨 '장면'(브리프 tracker 의 '읽는정보'는 그림 생성 전 기록 — 브리프를 다시 고치면 릴스 지문이 바뀌어 여기 적음)"}
