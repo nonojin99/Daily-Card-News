@@ -13,7 +13,7 @@
            KAKAO_SECRETS_PAT (선택 — 있으면 새 refresh token 을 Secret 에 자동 저장)
            MODE=run|test · TEST_MSG · WF_NAME · WF_CONCLUSION · WF_URL · WF_TITLE · STATE · GITHUB_REPOSITORY
 """
-import datetime, glob, hashlib, json, os, re, subprocess, sys
+import datetime, glob, hashlib, json, os, re, subprocess, sys, urllib.error
 
 from kakao import APP, access_token, send
 NOW = datetime.datetime.now(datetime.timezone.utc)
@@ -55,13 +55,18 @@ def main():
     except (OSError, ValueError):
         st = {}
     fails, seen = st.setdefault("fail", {}), st.setdefault("items", {})
+    pending = st.setdefault("pending_fail", {})   # 카카오 연결이 안 돼 못 보낸 ① 알림 — 다음 실행이 다시 보낸다
     msgs = []
 
     # ① 워크플로 실패
     wf, concl = os.environ.get("WF_NAME", ""), os.environ.get("WF_CONCLUSION", "")
     if wf and concl == "success":
         fails.pop(wf, None)
-    elif wf and concl == "failure":
+        pending.pop(wf, None)
+    for pwf, (ptext, plink) in list(pending.items()):
+        if pwf != wf:
+            msgs.append((ptext, plink, pwf, "fail"))
+    if wf and concl == "failure":
         last = fails.get(wf)
         if not last or NOW - datetime.datetime.fromisoformat(last) > datetime.timedelta(hours=6):
             title = os.environ.get("WF_TITLE", "").splitlines()[0][:60] if os.environ.get("WF_TITLE") else ""
@@ -94,23 +99,42 @@ def main():
                 msgs.append((text, APP, name, "outbox"))
     st["outbox"] = [n for n in sent_box if n[:10] in days]
 
+    net_err = None
     if msgs:
         try:
             at, warn = access_token()
-        except RuntimeError as e:
+            for text, link, key, kind in msgs:
+                if send(at, text + warn, link):
+                    warn = ""
+                    if kind == "fail":
+                        fails[key] = NOW.isoformat()
+                        pending.pop(key, None)
+                    elif kind == "outbox":
+                        st["outbox"].append(key)
+                    else:
+                        for k in key:
+                            seen[k]["sent"] = True
+        except RuntimeError as e:   # 토큰·키 문제 — 사람이 고쳐야 하니 실패로 끝낸다
             sys.exit(str(e))
-        for text, link, key, kind in msgs:
-            if send(at, text + warn, link):
-                warn = ""
-                if kind == "fail":
-                    fails[key] = NOW.isoformat()
-                elif kind == "outbox":
-                    st["outbox"].append(key)
-                else:
-                    for k in key:
-                        seen[k]["sent"] = True
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            # 카카오 서버 연결이 몇 분씩 안 되는 때가 있다(12/18~12/29 kauth 시간 초과 6건).
+            # 상태는 저장하고 성공으로 끝낸다 — ②③④는 '보냄' 표시가 안 됐으니 다음 실행이 다시 보내고,
+            # ①은 이벤트에서 한 번만 오므로 pending_fail 에 넣어 둔다.
+            net_err = e
+            for text, link, key, kind in msgs:
+                if kind == "fail" and key not in fails:
+                    pending[key] = [text, link]
+    if net_err is None:
+        st.pop("net_since", None)
+    else:
+        st.setdefault("net_since", NOW.isoformat())
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if net_err is not None:
+        since = datetime.datetime.fromisoformat(st["net_since"])
+        if NOW - since > datetime.timedelta(hours=6):
+            sys.exit(f"카카오 서버 연결이 {since:%m/%d %H:%M} UTC 부터 계속 안 됨: {net_err}")
+        print(f"::warning::카카오 연결 실패 — 다음 실행이 다시 보냄: {net_err}")
 
 
 if __name__ == "__main__":
