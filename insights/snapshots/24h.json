@@ -4386,5 +4386,45 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18022809059972566": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-29T12:11:31+0000",
+  "snapshot_utc": "2026-12-30T14:04:31Z",
+  "age_h": 25.9,
+  "first_line": "[💰 머니] 내년 실손보험료 평균 9.2% · 연금저축·IRP 31일까지 최대 148만 5,000원 · 숙소 일방 취소 2배 배상 💰",
+  "metrics": {
+   "views": 12,
+   "reach": 6,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2801,
+   "ig_reels_video_view_total_time": 19610,
+   "reels_skip_rate": 83.3
+  }
+ },
+ "main:18144860081507729": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-29T12:08:48+0000",
+  "snapshot_utc": "2026-12-30T14:04:31Z",
+  "age_h": 25.9,
+  "first_line": "[🩺 헬스] 12월 한랭질환자 103명, 65세 이상 60.2% · 노로바이러스 7주째 증가 · 새해 중점검역 20곳 🩺",
+  "metrics": {
+   "views": 8,
+   "reach": 6,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3806,
+   "ig_reels_video_view_total_time": 22838,
+   "reels_skip_rate": 83.3
+  }
  }
 }
