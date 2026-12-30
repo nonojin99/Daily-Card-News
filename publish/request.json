@@ -7,7 +7,15 @@
    "dry_run": "false",
    "is_ai": "true",
    "review": "required"
+  },
+  {
+   "kind": "carousel",
+   "media": "cards/2026-12/2026-12-30_ott-brief",
+   "caption": "captions/2026-12-30_ott.txt",
+   "dry_run": "false",
+   "is_ai": "true",
+   "review": "required"
   }
  ],
- "note": "12/30 수 문화 캐러셀(06:00). 실물 검수 1회 PASS(FAIL 0, WARN: 카드3 장구로 그려짐·카드1·2 구도 유사 — 게시 지장 없음), 캡션 PASS. 승인 review.json(by agent). 12/29 머니·헬스 항목은 지난 날짜라 지움. OTT 는 09:30 루틴이 추가."
+ "note": "12/30 수 문화 캐러셀(06:00). 실물 검수 1회 PASS(FAIL 0, WARN: 카드3 장구로 그려짐·카드1·2 구도 유사 — 게시 지장 없음), 캡션 PASS. 승인 review.json(by agent). 12/29 머니·헬스 항목은 지난 날짜라 지움. OTT 는 09:30 루틴이 추가. | 12/30 수 OTT 캐러셀(09:30) 추가 — 실물 검수 2회차 PASS(1회차 FAIL 2: 카드1 AI 그림 글자·실루엣 재생성, 카드2 제목 수정), 캡션 PASS, 승인 review.json(by agent)."
 }
