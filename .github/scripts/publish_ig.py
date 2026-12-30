@@ -279,7 +279,17 @@ def publish_one():
         print(f"DRY RUN — container {cid} is ready; not published (it expires in 24h).")
         return
     try:
-        pub = call("POST", f"{UID}/media_publish", creation_id=cid)
+        # 400 code 9007 / subcode 2207027 "Media ID is not available — not ready" 는 컨테이너가 FINISHED 여도 잠깐 나온다
+        # (2026-12-30 문화 캐러셀). 30초 간격으로 5번까지 다시 시도한다 — 이 오류는 게시되지 않은 상태라 중복 위험이 없다.
+        for attempt in range(1, 7):
+            try:
+                pub = call("POST", f"{UID}/media_publish", creation_id=cid)
+                break
+            except SystemExit as e2:
+                if "2207027" not in str(e2.code) or attempt == 6:
+                    raise
+                print(f"::warning::media_publish not ready (2207027) — 30초 뒤 다시 ({attempt}/5)")
+                time.sleep(30)
     except SystemExit as e:
         # 403 code 4 / subcode 2207051 "action is blocked" 인데 실제로는 몇 분 뒤 게시된 일이 두 번 있었다(2026-10-22 푸드).
         # 최근 게시물에서 같은 캡션을 찾으면 성공으로 치고, 끝내 없으면 '게시 여부 불확실'로 실패한다(README 'API 게시').
