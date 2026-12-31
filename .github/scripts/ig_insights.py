@@ -5,7 +5,7 @@
 insights/latest.json · insights/history/YYYY-MM-DD.json · insights/summary.md 로 남긴다.
 목적: 릴스 개편(첫 장면·배속·자막 등)을 감이 아니라 숫자로 비교하기.
 
-- 본계정(IG_ACCESS_TOKEN·IG_USER_ID)과, 있으면 스포츠 계정(IG_SPORTS_*)을 차례로 본다.
+- 본계정(IG_ACCESS_TOKEN·IG_USER_ID)만 본다. 스포츠 계정은 2026-11-22 종료돼 수집에서 뺐다(지난 기록은 history·snapshots 에 남아 있다).
 - 권한(instagram_business_manage_insights)이 없거나 지표 이름이 바뀌어도 멈추지 않고 오류를 기록에 남긴다
   — 첫 실행은 '가능한지 확인'이 목적이라 오류 내용이 곧 결과다. 토큰은 출력·기록하지 않는다.
 """
@@ -109,7 +109,7 @@ def snapshots():
         snap = {}
     now = datetime.datetime.now(datetime.timezone.utc)
     added = 0
-    for label, tk, uid in (("main", "IG_ACCESS_TOKEN", "IG_USER_ID"), ("sports", "IG_SPORTS_ACCESS_TOKEN", "IG_SPORTS_USER_ID")):
+    for label, tk, uid in (("main", "IG_ACCESS_TOKEN", "IG_USER_ID"),):
         t, u = os.environ.get(tk, "").strip(), os.environ.get(uid, "").strip()
         if not (t and u):
             continue
@@ -146,7 +146,7 @@ def main():
         snapshots(); return
     snapshots()
     accs = []
-    for label, tk, uid in (("main", "IG_ACCESS_TOKEN", "IG_USER_ID"), ("sports", "IG_SPORTS_ACCESS_TOKEN", "IG_SPORTS_USER_ID")):
+    for label, tk, uid in (("main", "IG_ACCESS_TOKEN", "IG_USER_ID"),):
         t, u = os.environ.get(tk, "").strip(), os.environ.get(uid, "").strip()
         if t and u:
             accs.append(account(label, t, u))
