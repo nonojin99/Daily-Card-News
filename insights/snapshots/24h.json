@@ -4480,5 +4480,22 @@
    "ig_reels_video_view_total_time": 53745,
    "reels_skip_rate": 72.2
   }
+ },
+ "main:18476201839138582": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-30T21:01:56+0000",
+  "snapshot_utc": "2026-12-31T23:27:04Z",
+  "age_h": 26.4,
+  "first_line": "[주말 액티비티] 보신각 타종 밤 11시 15분 · 첫 해 독도 7시 26분 · 호미곶 셔틀 30대 사전 예약 — 12월 31일 액티비티 브리프",
+  "metrics": {
+   "views": 15,
+   "reach": 6,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1
+  }
  }
 }
