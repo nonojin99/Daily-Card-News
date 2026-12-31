@@ -4460,5 +4460,25 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18178669135461069": {
+  "account": "main",
+  "type": "REELS",
+  "posted_utc": "2026-12-30T12:10:27+0000",
+  "snapshot_utc": "2026-12-31T17:51:09Z",
+  "age_h": 29.7,
+  "first_line": "[📺 OTT·게임] 천천히 강렬하게 넷플릭스 비영어 쇼 4위 · 기프트 8회 8.1% vs 너의 그라운드 1.1% · 해리 포터 첫 회 사흘 4",
+  "metrics": {
+   "views": 21,
+   "reach": 17,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2687,
+   "ig_reels_video_view_total_time": 53745,
+   "reels_skip_rate": 72.2
+  }
  }
 }
