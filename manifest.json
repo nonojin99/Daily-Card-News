@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T20:57:20Z",
-  "count": 454,
+  "generated": "2026-12-31T00:54:45Z",
+  "count": 455,
   "files": [
     {
       "date": "2026-12-31",
@@ -19,6 +19,15 @@
       "day": "31",
       "type": "activity",
       "path": "2026-12-31_activity-brief.html"
+    },
+    {
+      "date": "2026-12-31",
+      "month": "2026-12",
+      "year": "2026",
+      "mon": "12",
+      "day": "31",
+      "type": "food",
+      "path": "2026-12-31_food-brief.html"
     },
     {
       "date": "2026-12-30",
