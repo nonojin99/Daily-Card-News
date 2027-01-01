@@ -4497,5 +4497,22 @@
    "saved": 0,
    "total_interactions": 1
   }
+ },
+ "main:17998143363063728": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-31T01:05:18+0000",
+  "snapshot_utc": "2027-01-01T06:35:37Z",
+  "age_h": 29.5,
+  "first_line": "[🍜 푸드] 흑백요리사3 공개 닷새 앞 캐치테이블 사전 페이지 · 인천공항 첫 공식 맛집 대상은 T2 면세지역 깐풍기",
+  "metrics": {
+   "views": 19,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
