@@ -4514,5 +4514,39 @@
    "saved": 0,
    "total_interactions": 0
   }
+ },
+ "main:18147043672713937": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-31T21:13:56+0000",
+  "snapshot_utc": "2027-01-01T22:09:30Z",
+  "age_h": 24.9,
+  "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(1/2~3)에 쓸 카드만 모았어요 · 2일 수도권 아침 영하 10도 안팎 ",
+  "metrics": {
+   "views": 14,
+   "reach": 4,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1
+  }
+ },
+ "main:18153986086565553": {
+  "account": "main",
+  "type": "FEED",
+  "posted_utc": "2026-12-31T21:13:06+0000",
+  "snapshot_utc": "2027-01-01T22:09:30Z",
+  "age_h": 24.9,
+  "first_line": "[여행] 새해 첫 주말 2일(토) 수도권 아침 영하 10도 안팎, 전북 서해안 많은 곳 25㎝ 이상 눈 · 기내 보조배터리 100Wh 넘으면 승",
+  "metrics": {
+   "views": 7,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
  }
 }
