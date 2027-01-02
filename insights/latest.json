@@ -1,10 +1,10 @@
 {
- "collected_kst": "2027-01-01 17:40",
+ "collected_kst": "2027-01-02 16:59",
  "api": "https://graph.instagram.com/v23.0",
  "accounts": [
   {
    "account": "main",
-   "checked_at": "2027-01-01T08:40:01.546444Z",
+   "checked_at": "2027-01-02T07:59:06.306034Z",
    "media": [
     {
      "id": "18147043672713937",
@@ -13,7 +13,7 @@
      "permalink": "https://www.instagram.com/p/DhoKsKVFGfC/",
      "first_line": "[주말 뭐하지] 주말 계획용 요약 — 수·목·금 브리프에서 이번 주말(1/2~3)에 쓸 카드만 모았어요 · 2일 수도권 아침 영하 10도 안팎 ",
      "metrics": {
-      "views": 13,
+      "views": 14,
       "reach": 4,
       "likes": 1,
       "comments": 0,
@@ -29,7 +29,7 @@
      "permalink": "https://www.instagram.com/p/DhoKmGalA17/",
      "first_line": "[여행] 새해 첫 주말 2일(토) 수도권 아침 영하 10도 안팎, 전북 서해안 많은 곳 25㎝ 이상 눈 · 기내 보조배터리 100Wh 넘으면 승",
      "metrics": {
-      "views": 7,
+      "views": 8,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -45,7 +45,7 @@
      "permalink": "https://www.instagram.com/p/DhmAXp8kfP_/",
      "first_line": "[🍜 푸드] 흑백요리사3 공개 닷새 앞 캐치테이블 사전 페이지 · 인천공항 첫 공식 맛집 대상은 T2 면세지역 깐풍기",
      "metrics": {
-      "views": 19,
+      "views": 20,
       "reach": 5,
       "likes": 0,
       "comments": 0,
@@ -229,8 +229,8 @@
      "permalink": "https://www.instagram.com/p/Dhd3Vrnj8SW/",
      "first_line": "[AI·테크] AI 비서 앱 주간 이용자 1위 '피클' 268만 명 · 새 클로드 오퍼스 5.6, 사전학습·암호학 질문엔 옛 모델이 답한다 · ",
      "metrics": {
-      "views": 12,
-      "reach": 5,
+      "views": 13,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -267,8 +267,8 @@
      "permalink": "https://www.instagram.com/p/Dhc4n3NlYJO/",
      "first_line": "[우주·과학] 행성은 6,000개 넘게 찾았는데 위성은 확정 0개 — 웹 망원경이 약 1,500광년 밖 오리온 성운의 아기 행성 STORM 58",
      "metrics": {
-      "views": 10,
-      "reach": 4,
+      "views": 12,
+      "reach": 5,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -350,16 +350,16 @@
      "variant": "short",
      "opening": "static",
      "metrics": {
-      "views": 48,
-      "reach": 42,
+      "views": 49,
+      "reach": 43,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2392,
-      "ig_reels_video_view_total_time": 102860,
-      "reels_skip_rate": 88.1
+      "ig_reels_avg_watch_time": 2368,
+      "ig_reels_video_view_total_time": 104223,
+      "reels_skip_rate": 88.4
      }
     },
     {
